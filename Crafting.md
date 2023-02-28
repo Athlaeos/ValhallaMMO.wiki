@@ -40,9 +40,18 @@ Diamond needs to be made unstable first, as its usual crystalline structure make
 ![image](https://user-images.githubusercontent.com/35800803/221974120-3b25f1c5-135b-40f6-be47-ca010dcfdb22.png)
 
 <br>
-Likewise, Netherite being a metal also needs to be heated. However, Netherite needs much more heat to be forge-able, and a soul-campfire or blast furnace can accomplish this.<br>
-![image](https://user-images.githubusercontent.com/35800803/221976278-7a4b544c-2942-4eec-b5ec-f6ecf8462a4e.png)<br>
+Likewise, Netherite being a metal also needs to be heated. However, Netherite needs much more heat to be forge-able, and a soul-campfire or blast furnace can accomplish this.<br> 
+
+![image](https://user-images.githubusercontent.com/35800803/221976278-7a4b544c-2942-4eec-b5ec-f6ecf8462a4e.png)
 ![image](https://user-images.githubusercontent.com/35800803/221976470-cfe50934-3499-4e89-b0c0-55475c1e8fc4.png)
 
+***
 
+## Upgrading Items
+You might notice your items are, despite being of pretty good quality, are still pretty mediocre. This is because you've not finished them yet.
+
+All metallic, diamond, and stone items can be heated up and then cooled down. This tempers the item and greatly improves durability.<br>
+![image](https://user-images.githubusercontent.com/35800803/221982329-3150104c-0b2b-4013-aef3-4295ef222871.png)
+<br>Cooling is done by throwing the item into a water-filled cauldron<br>
+![image](https://user-images.githubusercontent.com/35800803/221991479-ece88dae-e564-41ca-9a68-f86718e4e627.png)
 
