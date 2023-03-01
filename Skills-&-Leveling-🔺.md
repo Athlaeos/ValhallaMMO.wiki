@@ -159,6 +159,8 @@ Requires level 20-40-60-80-100
 ***
 </details>
 
+***
+
 ## Enchanting 🎇
 **Description**<br>
 Enchanting is your proficiency in... Enchanting. The higher your skill in enchanting, the higher enchantment levels you are able to achieve and the stronger certain equipment upgrades can get. Eventually your enchantments will break vanilla boundaries.
