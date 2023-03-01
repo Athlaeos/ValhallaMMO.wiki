@@ -352,3 +352,84 @@ Your potions are 50 points stronger and you brew them 40% faster. Unlocks Potion
 Requires level 100 and all perks unlocked
 
 </details>
+
+***
+
+## Mining ⛏
+**Description**<br>
+Mining is your proficiency in resource gathering from rock and ores. The higher your skill in mining, the more resources you'll be able to extract from them. Mining also offers buffs to blast mining, making them a far more useful and beneficial method of resource gathering.
+
+**How to gain EXP**<br>
+You get experience through mining. The more rare or difficult to mine a block is, the more EXP is grants.
+
+**Special Notes**
+At level 50 you unlock an active ability called "Overdrive". When activated (which is done by sneak-left-clicking while holding a pickaxe) you can instantly mine any block breakable with a pickaxe, at the cost of hunger or health if you run out of hunger. Certain blocks, like obsidian, will consume hunger faster.
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+**Mining I-II-III-IV-V**<br>
+I: +50% increased experience from ores, 50% rare drop rate<br>
+II: 5% chance for 1 experience per block mined, 100% rare drop rate<br>
+III: +20% more drops from mining, 150% rare drop rate<br>
+IV: 10% chance for 1 experience per block mined, 200% rare drop rate, +100% experience from ores<br>
+V: 20% chance for 1 experience per block mined, +30% more drops from mining, 300% rare drop rate
+Requires level 0-20-40-60-80
+
+***
+
+**Vein Mining I**<br>
+Sneak-mining an ore vein quickly breaks the entire vein, up to 64 blocks at once<br>
+Requires level 40
+
+***
+
+**Lesser Endurance**<br>
+Your Overdrive ability cooldown is reduced from 60 seconds to 45 seconds, and drains you 33% less.<br>
+Requires level 60
+
+***
+
+**Greater Endurance**<br>
+Your Overdrive ability cooldown is reduced from 45 seconds to 30 seconds, and drains you 50% less.<br>
+Requires level 80
+
+***
+
+**Vein Miner II**<br>
+Your vein miner ability now also works on granite, andesite, diorite, calcite, and blackstone<br>
+Requires level 100
+
+***
+
+**Blast Mining**<br>
+TNT is 50% more powerful, and you take 30% less damage from it<br>
+Requires level 30
+
+***
+
+**Explosion Expert**<br>
+You unlock a recipe allowing you to craft 3 TNT at the cost of 1 extra gunpowder<br>
+Requires level 50
+
+***
+
+**Blast Efficiency I**<br>
+Blast mining grants you 20% increased drops, as well as a 100% rare drop rate<br>
+Requires level 30
+
+***
+
+**Blast Efficiency II**<br>
+Blast mining grants you 30% increased drops, as well as 300% rare drop rate<br>
+Requires level 50
+
+***
+
+**Aspect of Shiva**<br>
+TNT is twice as powerful, you are completely immune to its damage, and you may choose between Silk Touch or Fortune III to influence your explosions<br>
+Requires level 70 
+
+</details>
