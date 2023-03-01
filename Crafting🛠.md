@@ -1,4 +1,3 @@
-# Crafting 🛠
 You may have noticed many regular recipes no longer work, and the ones that do are a bit weaker. This is because they now require a little bit more work to be made.
 
 ## Crafting Tiers 🥇🥈🥉
