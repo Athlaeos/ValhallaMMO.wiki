@@ -21,7 +21,7 @@ V) Netherite: level 80<br>
 Wood, leather, and stone use the same recipes as in vanilla. <br><br>
 You now have access to new recipes for chainmail armor <br>
 ![image](https://user-images.githubusercontent.com/35800803/221968965-79ea55f9-70f8-43c2-a764-c310fa8887aa.png)
-![image](https://user-images.githubusercontent.com/35800803/221968817-250a3515-1494-42de-8ee4-4d4d9b93ad93.png)
+![image](https://user-images.githubusercontent.com/35800803/221968817-250a3515-1494-42de-8ee4-4d4d9b93ad93.png)<br>
 ![image](https://user-images.githubusercontent.com/35800803/221969079-178e41e6-33d0-4688-95f4-458ceb5085fe.png)
 ![image](https://user-images.githubusercontent.com/35800803/221969153-e5c46607-5c58-46ec-97bb-c60afa953aaf.png)
 <br><br>
