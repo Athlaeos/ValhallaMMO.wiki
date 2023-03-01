@@ -296,7 +296,6 @@ Increases alchemy potency by 20-40-60-80-100<br>
 Requires level 0-20-40-60-80
 
 Each rank unlocks various new potion recipes, rank V comes with an additional 30% bonus to brewing speed.
-<details>
 
 ***
 
