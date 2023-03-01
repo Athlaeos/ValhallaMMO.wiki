@@ -71,7 +71,27 @@ Crafting any tool or equipment. The more expensive the material and the more of 
 
 **Special Notes**<br>
 Crafting tools with materials far above your level will decrease the experience gained from it, as well as crafting with materials too far below your level. 
-<br>❗ For each tier apart, EXP is halved. (e.g. at level 40(iron/gold tier), stone and diamond are halved, wood and netherite are quartered)
+<br>❗ For each tier apart, EXP is halved. (e.g. at level 40(iron/gold tier), stone and diamond are halved, wood and netherite are quartered)<br>
+
+Equipment gets a grading when it's crafted, which is based on the quality. <br>
+Quality is determined by adding your general skill to your proficiency with a certain material. <br>
+0-49 = **Poor** <br>
+50-99 = **Decent** <br>
+100-149 = **Great** <br>
+150-199 = **Epic** <br>
+200-249 = **Legendary** <br>
+250-299 = _**Divine**_ <br>
+300+ = _**Incomprehensible**_<br>
+
+<details>
+<summary>Item Preview</summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/35800803/222124640-1578985e-9c79-4c97-b047-f659dbfadccb.png)<br>
+![image](https://user-images.githubusercontent.com/35800803/222124870-c055b2b6-b7d5-4d12-b5dc-fff296644691.png)<br>
+![image](https://user-images.githubusercontent.com/35800803/222125011-cbcaef05-b887-425c-8f61-5d06e97b39df.png)
+
+</details>
 
 **Perks**<br>
 <details>
@@ -137,4 +157,33 @@ Increases Bow & Crossbow crafting quality by 20-40-60-80-100<br>
 Requires level 20-40-60-80-100
 
 ***
+</details>
+
+## Enchanting 🎇
+**Description**<br>
+Enchanting is your proficiency in... Enchanting. The higher your skill in enchanting, the higher enchantment levels you are able to achieve and the stronger certain equipment upgrades can get. Eventually your enchantments will break vanilla boundaries.
+
+**How to gain EXP**<br>
+You get experience through enchanting items. EXP is based on the rarity of these enchantments and their level. For example, Thorns III gives far more experience than Sharpness III. 
+
+**Special Notes**<br>
+Even level 30 enchantments will have their strength greatly reduced, and so it is not recommended to level enchanting with 3rd level enchantments.<br> To save on experience, I recommend using 1st level enchantments in the early game. <br>
+
+<details>
+<summary>Enchantment Preview</summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/35800803/222126437-c2aa3ee6-8a2d-45f2-8f8f-00e3960208e4.png)<br>
+![image](https://user-images.githubusercontent.com/35800803/222126053-56559ce5-3788-41f9-96b7-594f1af530fb.png)<br>
+![image](https://user-images.githubusercontent.com/35800803/222126296-94a92fa5-b602-406e-b730-d104799fe205.png)
+
+</details>
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+
+
 </details>
