@@ -6,6 +6,6 @@
 
 \>\> Brewing
 
-\>\> Skills & Leveling
+\>\> [Skills & Leveling](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Skills-&-Leveling-%F0%9F%94%BA)
 
 \>\> Tips
