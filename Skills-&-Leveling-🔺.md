@@ -1,5 +1,9 @@
 ValhallaMMO features 12 skills natively (excluding power) you can level up.
-Each skill has a skill tree, populated with perks you can unlock to gain specific bonuses. 
+Each skill has a skill tree, populated with perks you can unlock to gain specific bonuses. <br>
+
+![image](https://user-images.githubusercontent.com/35800803/222188066-c8f26796-46c4-4dc2-8415-a342b83db394.png)
+<br>
+Use the arrows to navigate the skill tree, and clicking on a skill icon will center that skill and reveal some others sort of like a scroll bar.
 
 ***
 
@@ -257,5 +261,95 @@ Requires level 100
 **Miracle**<br>
 Your next upgrade is 50 points stronger<br>
 Requires level 100
+
+</details>
+
+***
+
+## Alchemy ⚗
+**Description**<br>
+Alchemy is your proficiency in potion brewing. The higher your skill in alchemy, the more powerful your potions are able to get. Using alchemy you can brew potions much stronger than what you can attain in vanilla, as well as completely new potion effects.
+
+**How to gain EXP**<br>
+You get experience through potion brewing. You gain experience for every potion you brew, based on how rare the ingredient is. For example, using a ghast tear rewards much more exp than rotten flesh.
+
+**Special Notes**<br>
+If you're committed to leveling alchemy you're bound to brew a lot of potions you don't need. You can quickly empty bottles if you click with them on a cauldron.<br>
+
+<details>
+<summary>Potion Preview</summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/35800803/222191627-b59a2109-297d-4db7-b911-460e602ce943.png)<br>
+![image](https://user-images.githubusercontent.com/35800803/222191825-e0c6f11c-df98-4273-9e59-326f7cee9687.png)<br>
+![image](https://user-images.githubusercontent.com/35800803/222192085-38dff632-5c04-4472-953d-2a3f52d7ffc6.png)
+
+</details>
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+**Alchemy I-II-III-IV-V**<br>
+Increases alchemy potency by 20-40-60-80-100<br>
+Requires level 0-20-40-60-80
+
+Each rank unlocks various new potion recipes, rank V comes with an additional 30% bonus to brewing speed.
+<details>
+
+***
+
+**Beginner Medicationcraft**<br>
+Beneficial potions are 20 points stronger. Unlocks potions of regeneration and instant health<br>
+Requires level 30
+
+***
+
+**Efficient Alchemist**<br>
+Brewing is 30% faster. Unlocks potions of Saturation, Strength, Fortify Armor, and Fortify Healing<br>
+Requires level 50
+
+***
+
+**Great Power**<br>
+Beneficial potions are 30 points stronger. Unlocks all fortify-type potions<br>
+Requires level 70
+
+***
+
+**Beginner Poisoncraft**<br>
+Poisons are 20 points stronger. Unlocks potions of Mining Fatigue and Strong Arm<br>
+Requires level 30
+
+***
+
+**Witchcraft**<br>
+You throw potions 50% further. Unlocks potions of Withering and Blindness<br>
+Requires level 50
+
+***
+
+**Double toil and trouble**<br>
+Poisons are 30 points stronger. You gain a 33% chance to not consume a brewing ingredient, a 20% chance to not consume thrown/drunk potions. Unlocks potion of Fragility and Curse.<br>
+Requires level 70
+
+***
+
+**The Secrets of Transmutation**<br>
+Unlocks the ability to brew Alchemic Precursor, a special type of potion capable of transmuting materials to other materials. <br>
+Requires level 90
+
+***
+
+**Magnum Opus**<br>
+Your alchemic precursor gains the ability to transmute copper to iron, iron to gold, and emerald to diamond. Also unlocks Enchanted Golden Apple recipe and Potion of Ambrosia<br>
+Requires level 100
+
+***
+
+**Ascended Alchemy**<br>
+Your potions are 50 points stronger and you brew them 40% faster. Unlocks Potion of War<br>
+Requires level 100 and all perks unlocked
 
 </details>
