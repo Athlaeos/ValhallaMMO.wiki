@@ -184,6 +184,74 @@ Even level 30 enchantments will have their strength greatly reduced, and so it i
 <summary>Click here to reveal perks</summary>
 <br>
 
+**Enchanting I-II-III-IV-V**<br>
+Increases enchanting potency by 20-40-60-80-100<br>
+Requires level 0-20-40-60-80
 
+Each rank unlocks various upgrades for items
+<details>
+<summary>Upgrade examples></summary>
+<br>
+
+![image](https://user-images.githubusercontent.com/35800803/222182589-fc728869-9625-428c-8863-c2f71a7a0342.png)
+![image](https://user-images.githubusercontent.com/35800803/222183783-9ae826b4-5d42-48d5-b227-c753fe3edfa5.png)
+
+</details>
+
+***
+
+**Essence Extraction I**<br>
+Increases enchanting potency by 40, and you gain 33% more enchanting experience<br>
+Requires level 30
+
+***
+
+**Essence Extraction II**<br>
+Gain a 25% chance to spend 50% less experience enchanting. Unlocks experience upgrade<br>
+Requires level 50
+
+***
+
+**Essence Extraction III**<br>
+Increases enchanting potency by 60, and you gain 50% more enchanting experience<br>
+Requires level 70
+
+***
+
+**Learning I**<br>
+Increases upgrading potency by 40, and skills level 5% faster<br>
+Requires level 30
+
+***
+
+**Learning II**<br>
+Your enchanting skill levels 25% faster. Unlocks learning upgrade<br>
+Requires level 50
+
+***
+
+**Learning III**<br>
+Increases upgrading potency by 60, and skills level 10% faster<br>
+Requires level 70
+
+***
+
+**Spellbinder**<br>
+Your exp refund chance increases to 50%, and you gain a 33% chance to not spend lapis while enchanting.<br>
+Additionally, your enchantments are now consistently amplified (80% chance to 100% chance)<br>
+Requires level 90
+
+***
+
+**Grand Magus**<br>
+You gain the ability to apply 2 upgrades to items instead of just 1. <br>
+Additionally, your ability to combine enchantments on the anvil increases dramatically.<br>
+Requires level 100
+
+***
+
+**Miracle**<br>
+Your next upgrade is 50 points stronger<br>
+Requires level 100
 
 </details>
