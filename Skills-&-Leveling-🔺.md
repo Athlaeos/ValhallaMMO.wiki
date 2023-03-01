@@ -433,3 +433,81 @@ TNT is twice as powerful, you are completely immune to its damage, and you may c
 Requires level 70 
 
 </details>
+
+***
+
+## Landscaping 🪓
+**Description**<br>
+Landscaping is your proficiency in terraforming and woodcutting. The higher your skill in landscaping, the more resources you'll be able to extract from the ground and forests. Landscaping also offers abilities to make building a bit less tedious and means to cut down entire trees at once. But landscaping is admittedly the most tame skill.
+
+**How to gain EXP**<br>
+You get experience through woodcutting and digging. 
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+**Forester I-II-III**<br>
+I: 5% chance for 1 experience per log broken, 50% rare drop rate<br>
+II: 10% chance for 1 experience per log broken, 150% rare drop rate<br>
+III: 20% chance for 1 experience per log broken, 300% rare drop rate<br>
+Requires level 0-40-80
+
+***
+
+**Digging I-II-III**<br>
+I: 5% chance for 1 experience per block dug, 50% rare drop rate<br>
+II: 10% chance for 1 experience per block dug, 150% rare drop rate<br>
+III: 20% chance for 1 experience per block dug, 300% rare drop rate<br>
+Requires level 0-40-80
+
+***
+
+**Felling I**<br>
+Cutting oak trees while sneaking now breaks the entire tree. Planted saplings grow slightly faster<br>
+Requires level 20
+
+***
+
+**Felling II**<br>
+Felling now also works on birch and acacia trees. Planted saplings grow even faster<br>
+Requires level 40
+
+***
+
+**Felling III**<br>
+Felling now also works on dark oak trees, and its cooldown is reduced to 5 seconds. Planted saplings grow even faster<br>
+Requires level 60
+
+***
+
+**Sustainable Woodcutting**<br>
+Broken trees immediately replant their saplings, felling now also works on jungle and spruce trees.<br>
+Requires level 80
+
+***
+
+**Exotic Wood**<br>
+Felling now works on all the nether-wood types, and its cooldown is removed. Planted saplings grow even faster.<br>
+Requires level 100
+
+***
+
+**Green Touch**<br>
+Grants the ability to convert stone-type blocks to their mossy variant and dirt to grass<br>
+Requires level 20
+
+***
+
+**Fracturing Touch**<br>
+Grants the ability to damage stone-type blocks, e.g. stone bricks to cracked stone bricks, stone to cobblestone, cobblestone to gravel.<br>
+Requires level 40
+
+***
+
+**Blazing Touch**<br>
+Grants the ability to melt certain blocks, such as sand to glass or clay to terracotta.<br>
+Requires level 60 
+
+Honestly, I don't have many ideas on what to do with this skill. If you have any ideas let me know lol
