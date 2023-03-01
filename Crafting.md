@@ -7,8 +7,8 @@ You may have noticed many regular recipes no longer work, and the ones that do a
 
 \> Before this level, tools made of these materials will be _**worse**_ than vanilla. <br>
 \> After this level, they will be _**better**_ than vanilla.<br>
-The further under this level you are, the worse items will be!<br>
-IF you invest a skill point in its respective tier, in the **/skills** menu.
+IF you invest a skill point in its respective tier, in the **/skills** menu.<br>
+The further under this level you are, the worse items will be!
 
 I) Wood/Leather: level 0<br>
 II) Stone/Chainmail: level 20<br>
