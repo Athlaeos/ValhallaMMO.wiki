@@ -405,7 +405,7 @@ Requires level 100
 ***
 
 **Blast Mining**<br>
-TNT is 50% more powerful, and you take 30% less damage from it<br>
+TNT is 50% more powerful, and you take 50% less damage from it<br>
 Requires level 30
 
 ***
