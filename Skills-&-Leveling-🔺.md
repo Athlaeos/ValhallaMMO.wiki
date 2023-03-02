@@ -657,7 +657,7 @@ Requires level 20
 ***
 
 **Toxic Blade**<br>
-Drinking poisons now coats your last weapon used in said poison. Enemies hit are inflicted with the debuff for 50% of the strength and 25% of the damage, up to 3 hits.<br>
+Drinking poisons now coats your last weapon used in said poison. Enemies hit are inflicted with the debuff for 50% of the strength and 25% of the duration, up to 3 hits.<br>
 Requires level 40
 
 ***
@@ -688,6 +688,76 @@ Requires level 40
 
 **Light Weapons Arsenal II**<br>
 Unlocks Maces for crafting. Maces benefit from increased knockback and stun chance, but reduced crit chance and slower attack speed.<br>
+Requires level 80
+
+***
+</details>
+
+***
+
+# Heavy Weapons ⚒ 
+**Description**<br>
+Heavy Weapons is your proficiency in fighting using heavy weaponry. The higher your skill in heavy weapons, the more damage you'll deal with them. Heavy weapons are the most offensive weapon class among light and heavy weapons, benefit from high damage and knockback, but suffer in terms of attack speed.
+
+**How to gain EXP**<br>
+You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them. 
+
+**Special Notes**
+"Critical strikes" are different from vanilla critical strikes. Vanilla critical strikes which are done by falling while attacking are now referred to as "Power attacks", which still do the usual 1.5x damage. Valhalla's critical strikes occur separately from this, which apply an additional damage multiplier.
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+**Heavy Weapons I-II-III-IV-V**<br>
+I: Grants a 10% critical strike chance and 10% increased knockback.<br>
+II: Critical hits now inflict bleeding, dealing dealing 1 heart of damage every 2 seconds, 3 times.<br>
+III: Unlocks the **Crushing Blow** ability. Power-attacking with heavy weapons damages all enemies in a 1.5 block radius with 50% of the damage dealt.<br>
+IV: Grants a 20% critical strike chance, and bleeding lasts 2 ticks longer.<br>
+V: Crushing Blow now does 100% of the damage dealt in a 2-block radius.
+Requires level 0-20-40-60-80
+
+***
+
+**Heavy Strikes**<br>
+Grants a 10% increase in damage and 10% light armor penetration.<br>
+Requires level 20
+
+***
+
+**Bioweapon**<br>
+Drinking poisons now coats your last weapon used in said poison. Enemies hit are inflicted with the debuff for 100% of the strength and 10% of the duration, up to 2 hits.<br>
+Requires level 40
+
+***
+
+**Shattering**<br>
+Critical strikes do 20% more damage, and you gain 10% armor penetration.<br>
+Requires level 60
+
+***
+
+**Enraged**<br>
+Your gain 10% more attack damage, 10% stun chance, and 10% armor penetration.<br>
+Requires level 80
+
+***
+
+**Chemical Warfare**<br>
+Poison-coated weapons now last for 5 hits, and the duration applies for twice as long.<br>
+Requires level 100
+
+***
+
+**Heavy Weapons Arsenal I**<br>
+Unlocks Warhammers for crafting. Warhammers benefit from increased stun chance and armor penetration, but reduced damage and crit chance.<br>
+Requires level 40
+
+***
+
+**Heavy Weapons Arsenal II**<br>
+Unlocks Spears for crafting. Spears benefit from increased reach and armor penetration, as well as dealing increased damage based on your velocity, but suffer from far slower attack speed.<br>
 Requires level 80
 
 ***
