@@ -7,7 +7,7 @@ Use the arrows to navigate the skill tree, and clicking on a skill icon will cen
 
 ***
 
-## Power 💥
+# Power 💥
 **Description**<br>
 Power represents the player's total progression through the plugin. 
 
@@ -67,7 +67,7 @@ Requires level 0-30-60
 
 ***
 
-## Smithing 🛠
+# Smithing 🛠
 **Description**<br>
 Smithing is your proficiency in tool/armor making. The higher quality equipment you make, the better their properties.<br>
 These properties can include armor value, durability, damage, attack speed, and projectile velocity. Potentially others if your server has configured it so. 
@@ -167,7 +167,7 @@ Requires level 20-40-60-80-100
 
 ***
 
-## Enchanting 🎇
+# Enchanting 🎇
 **Description**<br>
 Enchanting is your proficiency in... Enchanting. The higher your skill in enchanting, the higher enchantment levels you are able to achieve and the stronger certain equipment upgrades can get. Eventually your enchantments will break vanilla boundaries.
 
@@ -266,7 +266,7 @@ Requires level 100
 
 ***
 
-## Alchemy ⚗
+# Alchemy ⚗
 **Description**<br>
 Alchemy is your proficiency in potion brewing. The higher your skill in alchemy, the more powerful your potions are able to get. Using alchemy you can brew potions much stronger than what you can attain in vanilla, as well as completely new potion effects.
 
@@ -355,7 +355,7 @@ Requires level 100 and all perks unlocked
 
 ***
 
-## Mining ⛏
+# Mining ⛏
 **Description**<br>
 Mining is your proficiency in resource gathering from rock and ores. The higher your skill in mining, the more resources you'll be able to extract from them. Mining also offers buffs to blast mining, making them a far more useful and beneficial method of resource gathering.
 
@@ -436,7 +436,7 @@ Requires level 70
 
 ***
 
-## Landscaping 🪓
+# Landscaping 🪓
 **Description**<br>
 Landscaping is your proficiency in terraforming and woodcutting. The higher your skill in landscaping, the more resources you'll be able to extract from the ground and forests. Landscaping also offers abilities to make building a bit less tedious and means to cut down entire trees at once. But landscaping is admittedly the most tame skill.
 
