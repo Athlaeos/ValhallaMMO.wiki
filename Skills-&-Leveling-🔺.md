@@ -1,4 +1,4 @@
-ValhallaMMO features 12 skills natively (excluding power) you can level up.
+ValhallaMMO features 12 skills natively you can level up.
 Each skill has a skill tree, populated with perks you can unlock to gain specific bonuses. <br>
 
 ![image](https://user-images.githubusercontent.com/35800803/222188066-c8f26796-46c4-4dc2-8415-a342b83db394.png)
