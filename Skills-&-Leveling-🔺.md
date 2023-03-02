@@ -362,7 +362,7 @@ Mining is your proficiency in resource gathering from rock and ores. The higher 
 **How to gain EXP**<br>
 You get experience through mining. The more rare or difficult to mine a block is, the more EXP is grants.
 
-**Special Notes**
+**Special Notes**<br>
 At level 50 you unlock an active ability called "Overdrive". When activated (which is done by sneak-left-clicking while holding a pickaxe) you can instantly mine any block breakable with a pickaxe, at the cost of hunger or health if you run out of hunger. Certain blocks, like obsidian, will consume hunger faster.
 
 **Perks**<br>
@@ -524,7 +524,7 @@ Farming is your proficiency in... farming. The higher your skill in farming, the
 **How to gain EXP**<br>
 You get experience through farming, fishing, and breeding animals. 
 
-**Special Notes**
+**Special Notes**<br>
 Fishing loot can be improved further with the Luck buff, Luck of the Sea enchantment, and using certain potions and equipment upgrades.
 
 **Perks**<br>
@@ -632,7 +632,7 @@ Light Weapons is your proficiency in fighting using light weaponry. The higher y
 **How to gain EXP**<br>
 You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them. 
 
-**Special Notes**
+**Special Notes**<br>
 "Critical strikes" are different from vanilla critical strikes. Vanilla critical strikes which are done by falling while attacking are now referred to as "Power attacks", which still do the usual 1.5x damage. Valhalla's critical strikes occur separately from this, which apply an additional damage multiplier.
 
 **Perks**<br>
@@ -702,7 +702,7 @@ Heavy Weapons is your proficiency in fighting using heavy weaponry. The higher y
 **How to gain EXP**<br>
 You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them. 
 
-**Special Notes**
+**Special Notes**<br>
 "Critical strikes" are different from vanilla critical strikes. Vanilla critical strikes which are done by falling while attacking are now referred to as "Power attacks", which still do the usual 1.5x damage. Valhalla's critical strikes occur separately from this, which apply an additional damage multiplier.
 
 **Perks**<br>
@@ -772,7 +772,7 @@ Archery is your proficiency in ranged combat. The higher your skill in archery, 
 **How to gain EXP**<br>
 You get experience for every shot you hit, which further increases based on the damage you dealt with that shot AND the distance between you and the target. 
 
-**Special Notes**
+**Special Notes**<br>
 Damage is further influenced by your distance from the target, so short-ranged shorts do much less damage than long-ranged sniper shots.
 The Infinity enchantment is nerfed, making it so you deal 30% less damage with normal arrows. Custom arrows are not preserved with infinity, but it does provide an increased chance to not consume ammo.
 Ammo preserved using the "decreased ammo consumption" stat cannot be picked up again.
