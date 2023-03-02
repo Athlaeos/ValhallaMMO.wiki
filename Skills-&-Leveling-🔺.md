@@ -762,3 +762,92 @@ Requires level 80
 
 ***
 </details>
+
+***
+
+# Archery 🏹 
+**Description**<br>
+Archery is your proficiency in ranged combat. The higher your skill in archery, the more damage you'll deal with bows and crossbows and the more accurate you can shoot. Archery is one of the hardest classes to get started in due to decreased accuracy, but offer some of the highest damage numbers once leveled.
+
+**How to gain EXP**<br>
+You get experience for every shot you hit, which further increases based on the damage you dealt with that shot AND the distance between you and the target. 
+
+**Special Notes**
+Damage is further influenced by your distance from the target, so short-ranged shorts do much less damage than long-ranged sniper shots.
+The Infinity enchantment is nerfed, making it so you deal 30% less damage with normal arrows. Custom arrows are not preserved with infinity, but it does provide an increased chance to not consume ammo.
+Ammo preserved using the "decreased ammo consumption" stat cannot be picked up again.
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+**Archery I-II-III-IV-V**<br>
+I: Grants 1.5 points more accuracy, significantly improving your aim.<br>
+II: Grants a 10% chance to not consume ammo, and arrows deal 5% more damage for every 10 blocks they travel.<br>
+III: Grants 1.5 points more accuracy, and your arrows deal 10% more damage.<br>
+IV: The damage penalty from infinity-shot arrows is halved, and you gain a 20% chance to not consume ammo.<br>
+V: Arrows deal 20% more damage, as well as an extra 5% damage for every 10 blocks they travel.
+Requires level 0-20-40-60-80
+
+***
+
+**Primitive Fletching**<br>
+Unlocks Stone Arrows recipe.<br>
+Requires level 20
+
+***
+
+**Medieval Arrows**<br>
+Unlocks Copper Arrows and Gold Arrows recipe.<br>
+Requires level 40
+
+***
+
+**Modern Arrows**<br>
+Unlocks Iron Arrows and Carbon Arrows recipe.<br>
+Requires level 60
+
+***
+
+**Mystic Arrows**<br>
+Unlocks Diamond Arrows and Enderic Arrows recipe.<br>
+Requires level 80
+
+***
+
+**Unholy Arrows**<br>
+Unlocks a range of powerful, deadly arrows:<br>
+\> Incendiary Arrows. Lights the hit target, as well as a surrounding area, on fire.<br>
+\> Explosive Arrows. Creates an explosion on landing. Arrow cannot be recovered. <br>
+\> Lightning Arrows. Summons a lightning strike on landing if it rains. <br>
+\> Netherite Arrows. 5 base damage, 5 piercing. <br>
+\> Unholy Arrows. 3 base damage, 1 piercing, voids immunity frames.
+Requires level 100
+
+***
+
+**Shadow Archer**<br>
+Shooting an enemy that's looking away guarantees a critical hit, dealing 130% damage. This also briefly stuns the target.<br>
+Requires level 60
+
+***
+
+**Deadly Shot**<br>
+Critical hits deal double damage, and stun the enemy for 3x longer.<br>
+Requires level 80
+
+***
+
+**Charged Shot I**<br>
+Unlocks the Charged Shot ability. Shift-right-clicking while holding a bow grants you 3 charges of charged shot. Each following shot gains 30% speed, having improved knockback and piercing 1 target. Has a 30 second cooldown<br>
+Requires level 60
+
+***
+
+**Charged Shot II**<br>
+Charged Shot gains 2 more charges and each shot flies at maximum speed regardless of how far drawn back your bow is. Its cooldown is reduced to 20 seconds and pierces 1 additional target.<br>
+Requires level 80
+
+***
+</details>
