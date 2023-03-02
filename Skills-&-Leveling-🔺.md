@@ -511,3 +511,114 @@ Grants the ability to melt certain blocks, such as sand to glass or clay to terr
 Requires level 60 
 
 Honestly, I don't have many ideas on what to do with this skill. If you have any ideas let me know lol
+
+</details>
+
+
+***
+
+# Farming 🌾
+**Description**<br>
+Farming is your proficiency in... farming. The higher your skill in farming, the more food you'll be able to extract from crops and the more valuables you can find while fishing. Farming also incentivizes flower cultivation as flowers now drop rare and useful potion ingredients.
+
+**How to gain EXP**<br>
+You get experience through farming, fishing, and breeding animals. 
+
+**Special Notes**
+Fishing loot can be improved further with the Luck buff, Luck of the Sea enchantment, and using certain potions and equipment upgrades.
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+**Gardener**<br>
+Grants a 10% chance for 1 experience per crop harvested<br>
+Requires level 0
+
+***
+
+**Cultivator**<br>
+Grants a 25% chance for crops to immediately grow 1 stage when planted. Vegetarian food feeds 30% more.<br>
+Requires level 20
+
+***
+
+**Botanist**<br>
+Grants a 100% rare drop multiplier, and a 20% chance for 1 experience per crop harvested<br>
+Requires level 40
+
+***
+
+**Green Thumb**<br>
+Right clicking a crop instantly harvests and replants the crop, and crops have a 75% chance to immediately grow a stage. Additionally, vegetarian food feeds 40% more. <br>
+Requires level 60
+
+***
+
+**Exotic Botanist**<br>
+Grants a 300% rare drop multiplier, a 30% chance for 1 experience per crop harvested, and crops always grow at least 1 stage when planted as well as a 25% chance to grow a second stage.<br>
+Requires level 60
+
+***
+
+**Aspect of Demeter**<br>
+Grants the Ultra Harvest ability, which allows you to harvest up to 128 crops instantly if harvesting a crop while sneaking<br>
+Requires level 100
+
+***
+
+**Masterful Botany**<br>
+Chance for crops to immediately grow a second stage is increased to 75%, increases crop drop rate to 2.5x, and grants a 40% chance to drop 1 experience per crop harvested.<br>
+Requires level 100
+
+***
+
+**Amateur Husbandry**<br>
+You gain 30% more experience from animal breeding, meats feed you 30% more, and animals grow up 10% faster<br>
+Requires level 20
+
+***
+
+**Butcher Skills**<br>
+Grants 50% increased drops from animals, and you deal double damage against them.<br>
+Requires level 40
+
+***
+
+**Experienced Husbandry**<br>
+You gain double experience from animal breeding, meats feed you 40% more, and animals grow up twice as fast.<br>
+Requires level 60
+
+***
+
+**Beekeeping**<br>
+Bees will never be aggressive towards you, and hives have a 50% chance to be harvested again<br>
+Requires level 40 
+
+***
+
+**Hobby Fisherman**<br>
+You gain 30% more experience from catching fish, fish feeds you 30% more, and you catch fish 10% faster.<br>
+Requires level 20
+
+***
+
+**Improved Bait**<br>
+Your catches improve in quality by 0.5, and you catch fish 20% faster.<br>
+Requires level 40
+
+***
+
+**Magnetic Hook**<br>
+Your catches improve in quality by 1.5, fish feeds you 40% more, and you catch fish 30% faster.<br>
+Requires level 60
+
+***
+
+**Enchanted Bait**<br>
+Your catches improve in quality by 2.5 and you catch fish twice as fast.<br>
+Requires level 80
+
+***
+</details>
