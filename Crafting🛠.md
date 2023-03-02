@@ -1,6 +1,6 @@
 You may have noticed many regular recipes no longer work, and the ones that do are a bit weaker. This is because they now require a little bit more work to be made.
 
-## Crafting Tiers 🥇🥈🥉
+# Crafting Tiers 🥇🥈🥉
 
 ❗ **Each "tier" of materials has an intended _smithing_ level of usage.**<br>
 
@@ -16,7 +16,7 @@ IV) Diamond: level 60<br>
 V) Netherite: level 80<br>
 
 ***
-## Custom Recipes 🛠
+# Custom Recipes 🛠
 Wood, leather, and stone use the same recipes as in vanilla. <br><br>
 You now have access to new recipes for chainmail armor <br>
 ![image](https://user-images.githubusercontent.com/35800803/221968965-79ea55f9-70f8-43c2-a764-c310fa8887aa.png)
@@ -48,7 +48,7 @@ Likewise, Netherite being a metal also needs to be heated. However, Netherite ne
 
 ***
 
-## Upgrading Items ⚔
+# Upgrading Items ⚔
 You might notice your items are, despite being of pretty good quality, are still pretty mediocre. This is because you've not finished them yet.
 
 All metallic, diamond, and stone items can be heated up and then cooled down. This tempers the item and greatly improves durability.<br>
