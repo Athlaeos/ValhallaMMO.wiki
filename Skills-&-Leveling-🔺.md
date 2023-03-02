@@ -622,3 +622,73 @@ Requires level 80
 
 ***
 </details>
+
+***
+
+# Light Weapons ⚔ 
+**Description**<br>
+Light Weapons is your proficiency in fighting using light weaponry. The higher your skill in light weapons, the more damage you'll deal with them. Light weapons are the most defensive weapon class among light and heavy weapons, benefit from high attack speed, but suffer in terms of damage especially against armored targets.
+
+**How to gain EXP**<br>
+You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them. 
+
+**Special Notes**
+"Critical strikes" are different from vanilla critical strikes. Vanilla critical strikes which are done by falling while attacking are now referred to as "Power attacks", which still do the usual 1.5x damage. Valhalla's critical strikes occur separately from this, which apply an additional damage multiplier.
+
+**Perks**<br>
+<details>
+<summary>Click here to reveal perks</summary>
+<br>
+
+**Light Weapons I-II-III-IV-V**<br>
+I: Grants a 10% critical strike chance and 10% increased attack speed.<br>
+II: Critical hits now inflict bleeding, dealing dealing 1 heart of damage every 2 seconds, 3 times.<br>
+III: Unlocks the **Parry** ability. Right-clicking with a light weapon in guards you for 0.33 seconds. If you are melee attacked during this time, you stun and weaken the enemy and your damage taken is halve. If you get hit briefly after the guard ends, you get weakened instead.<br>
+IV: Grants a 20% critical strike chance, and bleeding lasts 2 ticks longer.<br>
+V: Parry now fully blocks damage, guards you for 0.5 seconds, and has its cooldown reduced from 6 seconds to 2 seconds.
+Requires level 0-20-40-60-80
+
+***
+
+**Swift Strikes**<br>
+Grants a 10% increase in attack speed and enemies hit are immune for 10% less time.<br>
+Requires level 20
+
+***
+
+**Toxic Blade**<br>
+Drinking poisons now coats your last weapon used in said poison. Enemies hit are inflicted with the debuff for 50% of the strength and 25% of the damage, up to 3 hits.<br>
+Requires level 40
+
+***
+
+**Weak Spot**<br>
+Critical strikes deal 20% more damage, and you gain 5 points of light armor penetration.<br>
+Requires level 60
+
+***
+
+**Frenzy**<br>
+Your gain 10% more attack speed, enemies are immune for 10% less time, and you gain 15% extra knockback.<br>
+Requires level 80
+
+***
+
+**Witchblade**<br>
+Poison-coated weapons now last for 10 hits, and the duration applies for twice as long.<br>
+Requires level 100
+
+***
+
+**Light Weapons Arsenal I**<br>
+Unlocks Daggers for crafting. Daggers benefit from increased critical strike chance and high attack speed, but reduced reach and no knockback.<br>
+Requires level 40
+
+***
+
+**Light Weapons Arsenal II**<br>
+Unlocks Maces for crafting. Maces benefit from increased knockback and stun chance, but reduced crit chance and slower attack speed.<br>
+Requires level 80
+
+***
+</details>
