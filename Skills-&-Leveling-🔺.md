@@ -276,6 +276,16 @@ You get experience through potion brewing. You gain experience for every potion 
 **Special Notes**<br>
 If you're committed to leveling alchemy you're bound to brew a lot of potions you don't need. You can quickly empty bottles if you click with them on a cauldron.<br>
 
+Potions get a grading when it's brewed, which is based on the quality. <br>
+Quality is determined by adding your general skill to your proficiency with either beneficial potions or poisons. <br>
+0-49 = **Rancid** <br>
+50-99 = **Tainted** <br>
+100-149 = **Dirty** <br>
+150-199 = **Cloudy** <br>
+200-249 = **Clear** <br>
+250-299 = _**Refined**_ <br>
+300+ = _**Pure**_<br>
+
 <details>
 <summary>Potion Preview</summary>
 <br>
