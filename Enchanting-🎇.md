@@ -2,7 +2,7 @@ Enchanting works mostly the same as in vanilla, except you may see your enchantm
 
 **NOTE** Unlike Alchemy, there are no limitations in which enchantments you can and can't get. There are certain item upgrades related to enchanting, though, which do need to be unlocked.
 
-# Why do my enchantments suck?
+# Why are my enchantments so weak?
 Quite simple, you haven't leveled [Enchanting](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Skills-&-Leveling-%F0%9F%94%BA#enchanting-) enough yet. 
 
 Your skill in enchanting determines how many levels are added or removed from your enchantments. This also affects the anvil, as you won't be able to combine enchantments to get higher levels either. 
