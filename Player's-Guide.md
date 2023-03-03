@@ -4,7 +4,7 @@
 
 \>\> [Enchanting](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Enchanting-%F0%9F%8E%87)
 
-\>\> Brewing
+\>\> [Brewing](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Brewing-%E2%9A%97)
 
 \>\> [Skills & Leveling](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Skills-&-Leveling-%F0%9F%94%BA)
 
