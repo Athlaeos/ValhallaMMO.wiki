@@ -1,6 +1,6 @@
 # Getting Started as a Player
 
-\>\> [Crafting](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Crafting)
+\>\> [Crafting](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Crafting%F0%9F%9B%A0)
 
 \>\> Enchanting
 
