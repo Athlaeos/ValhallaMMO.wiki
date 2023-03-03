@@ -2,7 +2,7 @@ You may have noticed many regular recipes no longer work, and the ones that do a
 
 # Crafting Tiers 🥇🥈🥉
 
-❗ **Each "tier" of materials has an intended _smithing_ level of usage.**<br>
+❗ **Each "tier" of materials has an intended [_smithing_](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Skills-&-Leveling-%F0%9F%94%BA#smithing-) level of usage.**<br>
 
 \> Before this level, tools made of these materials will be _**worse**_ than vanilla. <br>
 \> After this level, they will be _**better**_ than vanilla.<br>
