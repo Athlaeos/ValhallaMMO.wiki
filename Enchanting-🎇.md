@@ -129,7 +129,7 @@ Increases Digging drops and rare drops<br>
 
 ***
 
-**Upgrade of Digging**: <br>
+**Upgrade of Immunity**: <br>
 ![image](https://user-images.githubusercontent.com/35800803/222707639-90b3a873-9f1b-4aa7-9c18-44459f5108fc.png)<br>
 Increases immunity frames after taking damage<br>
 **For boots only**
