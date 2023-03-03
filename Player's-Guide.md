@@ -2,7 +2,7 @@
 
 \>\> [Crafting](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Crafting%F0%9F%9B%A0)
 
-\>\> Enchanting
+\>\> [Enchanting](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Enchanting-%F0%9F%8E%87)
 
 \>\> Brewing
 
