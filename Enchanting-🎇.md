@@ -136,14 +136,6 @@ Increases immunity frames after taking damage<br>
 
 ***
 
-**Upgrade of Digging**: <br>
-![image](https://user-images.githubusercontent.com/35800803/222707446-a8b0cf77-3da7-41ab-b3fd-e72136f2c6c1.png)<br>
-Increases Digging drops and rare drops<br>
-**For leggings only**
-<<Values are off in this picture, fixed by the time this wiki goes live>>
-
-***
-
 
 
 
