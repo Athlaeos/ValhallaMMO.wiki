@@ -8,4 +8,4 @@
 
 \>\> [Skills & Leveling](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Skills-&-Leveling-%F0%9F%94%BA)
 
-\>\> Tips
+\>\> [Tips](https://github.com/Athlaeos/ValhallaMMO_open/wiki/Tips-%F0%9F%93%9D)
