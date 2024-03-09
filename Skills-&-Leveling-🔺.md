@@ -5,6 +5,9 @@ Each skill has a skill tree, populated with perks you can unlock to gain specifi
 <br>
 Use the arrows to navigate the skill tree, and clicking on a skill icon will center that skill and reveal some others sort of like a scroll bar.
 
+Each skill (except power) has an additional perk that allows you to reset that skill. In exchange you get some permanent stats for that skill and you get your skill points refunded, but also have EXP gain for that skill reduced a bit so your next run will be a bit harder. This also allows for a higher power level since you get to level skills again. <br>
+This is known as New Game+ (NG)
+
 ***
 
 # Power 💥
@@ -152,8 +155,8 @@ Enchanting is your proficiency in... Enchanting. The higher your skill in enchan
 You get experience through enchanting items. EXP is based on the rarity of these enchantments and their level. For example, Thorns III gives far more experience than Sharpness III. Additionally, you get experience for each EXP orb you spent. 
 
 **Tips**<br>
-Even level 30 enchantments will have their strength greatly reduced, and so it is not recommended to level enchanting with 3rd level enchantments.<br> 
-To save on experience, I recommend using 1st level enchantments in the early game. <br>
+Even level 30 enchantments will have their strength greatly reduced, and so it is not recommended to level enchanting with 3rd level enchantments in the early game.<br> 
+To save on experience, I recommend using 1st-2nd level enchantments until around level 50-ish. <br>
 
 **Perks**<br>
 <details>
