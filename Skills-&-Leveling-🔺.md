@@ -79,7 +79,7 @@ Crafting any tool or equipment. The more expensive the material and the more of 
 Crafting tools with materials far above your level will decrease the experience gained from it, as well as crafting with materials too far below your level. 
 <br>❗ For each tier apart, EXP is halved. (e.g. at level 40(iron/gold tier), stone and diamond are halved, wood and netherite are quartered)<br>
 
-**Tips**
+**Tips**<br>
 Smithing is an resource-expensive skill to level up, but the first levels go by fast. To reach level 40 (iron/gold tier) you need approximately 1 stack of logs and 3 stacks of cobblestone, spent on crafting tools. 
 
 **Perks**<br>
@@ -189,6 +189,7 @@ Increases exp orb gain by 50%, and skill experience gain by 15%. Unlocks Hexblad
 Hexblade is an active ability that converts part of your melee damage dealt to elemental damage. Your melee damage is reduced by 40%, and that damage is converted to 1.5x elemental damage. You can choose between Necrotic and Radiant damage.<br>
 Necrotic damage is ineffective against undead, but effective against everything else.<br>
 Radiant damage is extremely effective against undead, effective against nether creatures, but ineffective to everything else.<br>
+Hexblade is activated by pressing your switch-hand key while holding a weapon. <br>
 Requires level 60
 
 ***
@@ -292,158 +293,142 @@ Requires level 100
 Mining is your proficiency in resource gathering from rock and ores. The higher your skill in mining, the more resources you'll be able to extract from them. Mining also offers buffs to blast mining, making them a far more useful and beneficial method of resource gathering.
 
 **How to gain EXP**<br>
-You get experience through mining. The more rare or difficult to mine a block is, the more EXP is grants.
-
-**Special Notes**<br>
-At level 50 you unlock an active ability called "Overdrive". When activated (which is done by sneak-left-clicking while holding a pickaxe) you can instantly mine any block breakable with a pickaxe, at the cost of hunger or health if you run out of hunger. Certain blocks, like obsidian, will consume hunger faster.
+You get experience through mining, specifically how many drops you get from a block. The more rare or difficult to mine a drop is, the more EXP it grants. Since EXP is based off of the drop amounts, using fortune will also grant you a lot more EXP. Using silk touch will grant about 2x drop EXP instead.
 
 **Perks**<br>
 <details>
 <summary>Click here to reveal perks</summary>
 <br>
 
-**Mining I-II-III-IV-V**<br>
-I: +50% increased experience from ores, 50% rare drop rate<br>
-II: 5% chance for 1 experience per block mined, 100% rare drop rate<br>
-III: +20% more drops from mining, 150% rare drop rate<br>
-IV: 10% chance for 1 experience per block mined, 200% rare drop rate, +100% experience from ores<br>
-V: 20% chance for 1 experience per block mined, +30% more drops from mining, 300% rare drop rate
-Requires level 0-20-40-60-80
+**Brittle Rock**<br>
+Increases mining speed by 10%, and you gain 0.1 experience orbs per block mined.<br>
+Requires level 0
 
 ***
 
-**Vein Mining I**<br>
-Sneak-mining an ore vein quickly breaks the entire vein, up to 64 blocks at once<br>
+**Spelunking**<br>
+Increases mining drops by 10%, mining luck by 1, and cooking speed by 25%<br>
+Mining luck increases rare custom drops from stone and such, but the default configuration has none, so this stat might not do anything for you.<br>
+Requires level 20
+
+***
+
+**Dwarven Aptitude**<br>
+Increases mining speed by 20%, and experience orbs dropped from blocks by 0.2. Unlocks Drilling ability<br>
+Drilling is activated with shift-right-click while holding a pickaxe. It increases mining speed by 200%, lasts for 10 seconds, and has a 1 minute cooldown. 
 Requires level 40
 
 ***
 
-**Lesser Endurance**<br>
-Your Overdrive ability cooldown is reduced from 60 seconds to 45 seconds, and drains you 33% less.<br>
+**Vein Extraction**<br>
+Increases mining drops by 20%, mining luck by 3, and cooking speed by 25%. Unlocks Vein Mining<br>
+Vein Mining is an active ability that allows you to mine an entire vein instantly. Sneak while breaking an ore block to activate.<br>
 Requires level 60
 
 ***
 
-**Greater Endurance**<br>
-Your Overdrive ability cooldown is reduced from 45 seconds to 30 seconds, and drains you 50% less.<br>
+**Demolist**<br>
+Increases TNT explosion radius and TNT damage resistance by 50%. Increases blasting drops by 20%<br>
+Requires level 40
+
+***
+
+**Earthshaker**<br>
+Doubles the effects from Demolist, and unlocks a recipe allowing you to craft 3 TNT at the cost of 1<br>
+Requires level 60
+
+***
+
+**Enchanted Explosives**<br>
+You may choose between Silk Touch or Fortune II to enchant all your TNT with<br>
+Requires level 70 Mining AND Enchanting
+
+***
+
+**Earthsplitter**<br>
+Increases Drilling speed bonus to 500%, and its cooldown is halved. You gain double the EXP orbs from mining, and 25% cooking speed<br>
 Requires level 80
 
 ***
 
-**Vein Miner II**<br>
-Your vein miner ability now also works on granite, andesite, diorite, calcite, and blackstone<br>
+**Aspect of Kali**<br>
+Vein Miner is now capable of vein-mining Andesite, Granite, Diorite, and similar stone-type blocks (but not stone or deepslate), and its drops are now instantly transferred to your inventory. Increases cooking speed by another 25%<br>
 Requires level 100
 
 ***
-
-**Blast Mining**<br>
-TNT is 50% more powerful, and you take 50% less damage from it<br>
-Requires level 30
-
-***
-
-**Explosion Expert**<br>
-You unlock a recipe allowing you to craft 3 TNT at the cost of 1 extra gunpowder<br>
-Requires level 50
-
-***
-
-**Blast Efficiency I**<br>
-Blast mining grants you 20% increased drops, as well as a 100% rare drop rate<br>
-Requires level 30
-
-***
-
-**Blast Efficiency II**<br>
-Blast mining grants you 30% increased drops, as well as 300% rare drop rate<br>
-Requires level 50
-
-***
-
-**Aspect of Shiva**<br>
-TNT is twice as powerful, you are completely immune to its damage, and you may choose between Silk Touch or Fortune III to influence your explosions<br>
-Requires level 70 
-
 </details>
 
 ***
 
-# Landscaping 🪓
+# Woodcutting 🪓
 **Description**<br>
-Landscaping is your proficiency in terraforming and woodcutting. The higher your skill in landscaping, the more resources you'll be able to extract from the ground and forests. Landscaping also offers abilities to make building a bit less tedious and means to cut down entire trees at once. But landscaping is admittedly the most tame skill.
+The higher your skill in woodcutting, the more resources you'll be able to extract from forests. Woodcutting also enables you to build more cheaply and rewards you with golden and crystal apples.
 
 **How to gain EXP**<br>
-You get experience through woodcutting and digging. 
+You get experience through woodcutting. 
 
 **Perks**<br>
 <details>
 <summary>Click here to reveal perks</summary>
 <br>
 
-**Forester I-II-III**<br>
-I: 5% chance for 1 experience per log broken, 50% rare drop rate<br>
-II: 10% chance for 1 experience per log broken, 150% rare drop rate<br>
-III: 20% chance for 1 experience per log broken, 300% rare drop rate<br>
-Requires level 0-40-80
+**Novice Woodcutting**<br>
+Speeds up woodcutting by 10% and logs drop 0.1 experience orbs per block<br>
+Requires level 0
 
 ***
 
-**Digging I-II-III**<br>
-I: 5% chance for 1 experience per block dug, 50% rare drop rate<br>
-II: 10% chance for 1 experience per block dug, 150% rare drop rate<br>
-III: 20% chance for 1 experience per block dug, 300% rare drop rate<br>
-Requires level 0-40-80
-
-***
-
-**Felling I**<br>
-Cutting oak trees while sneaking now breaks the entire tree. Planted saplings grow slightly faster<br>
+**Golden Leaves**<br>
+Leaves gain a small chance to drop golden applies, and logs drop 0.1 more experience orbs per block<br>
 Requires level 20
 
 ***
 
-**Felling II**<br>
-Felling now also works on birch and acacia trees. Planted saplings grow even faster<br>
+**Deforestation I**<br>
+Unlocks Tree-Capitator for small trees (<8 log trees)<br>
+Has a cooldown of 10 seconds<br>
 Requires level 40
 
 ***
 
-**Felling III**<br>
-Felling now also works on dark oak trees, and its cooldown is reduced to 5 seconds. Planted saplings grow even faster<br>
+**Deforestation II**<br>
+Tree-Capitator now works on medium trees (<32 log trees)<br>
+Has a cooldown of 7 seconds<br>
 Requires level 60
 
 ***
 
-**Sustainable Woodcutting**<br>
-Broken trees immediately replant their saplings, felling now also works on jungle and spruce trees.<br>
+**Deforestation III**<br>
+Tree-Capitator now works on large trees (<128 log trees)<br>
+Has a cooldown of 3 seconds<br>
 Requires level 80
 
 ***
 
-**Exotic Wood**<br>
-Felling now works on all the nether-wood types, and its cooldown is removed. Planted saplings grow even faster.<br>
+**Arborist**<br>
+Speeds up woodcutting by 20%, and logs drop 0.3 more experience orbs per block, and planted saplings grow twice as fast<br>
+Requires level 80
+
+***
+
+**Crystal Leaves**<br>
+Leaves gain a small chance to drop crystal applies, and drop golden apples more frequently.<br>
+Crystal applies grant Haste II, Speed Boost II, Luck I, and a +50 increase to Smithing, Alchemy, and Enchanting.<br>
 Requires level 100
 
 ***
 
-**Green Touch**<br>
-Grants the ability to convert stone-type blocks to their mossy variant and dirt to grass<br>
-Requires level 20
+**Carpentry**<br>
+Most wood-related crafting recipes have their outputs increased a lot<br>
+Requires level 60
 
 ***
 
-**Fracturing Touch**<br>
-Grants the ability to damage stone-type blocks, e.g. stone bricks to cracked stone bricks, stone to cobblestone, cobblestone to gravel.<br>
-Requires level 40
+**Active Lifestyle**<br>
+Increases food value of most foods and health regeneration by 30%, as well as reduces hunger consumption also by 30%<br>
+Requires level 50 Woodcutting AND Digging
 
 ***
-
-**Blazing Touch**<br>
-Grants the ability to melt certain blocks, such as sand to glass or clay to terracotta.<br>
-Requires level 60 
-
-Honestly, I don't have many ideas on what to do with this skill. If you have any ideas let me know lol
-
 </details>
 
 
