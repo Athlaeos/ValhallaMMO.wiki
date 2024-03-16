@@ -5,6 +5,8 @@ Each skill has a skill tree, populated with perks you can unlock to gain specifi
 <br>
 Use the arrows to navigate the skill tree, and clicking on a skill icon will center that skill and reveal some others sort of like a scroll bar.
 
+# NewGame+
+
 Each skill (except power) has an additional perk that allows you to reset that skill. In exchange you get some permanent stats for that skill and you get your skill points refunded, but also have EXP gain for that skill reduced a bit so your next run will be a bit harder. This also allows for a higher power level since you get to level skills again. <br>
 This is known as New Game+ (NG)
 
@@ -12,59 +14,17 @@ This is known as New Game+ (NG)
 
 # Power 💥
 **Description**<br>
-Power represents the player's total progression through the plugin. 
+Power represents the player's total progression through ValhallaMMO. 
 
 **How to gain EXP**<br>
-Leveling any skill other than power gives you some power experience.
+Leveling any skill other than Power gives you some power experience.
 
 **Special Notes**<br>
-Leveling up in power is the only way to get **Skill Points**, which are needed to unlock perks. 
+Leveling up in Power is the only way to get **Skill Points**, which are needed to unlock perks. 
 ((unless your server has implemented alternative methods to get skill points))
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
-
-**Vitality I-II-III**<br>
-Increases MAX HP by 2-3-5<br>
-Requires level 0-30-60
-
-***
-
-**Iron Skin I-II-III**<br>
-Increases Armor by 2-3-5<br>
-Requires level 0-30-60
-
-***
-
-**Divine Favor I-II-III**<br>
-Increases Luck by 0.2-0.3-0.5<br>
-Requires level 0-30-60
-
-***
-
-**Restoration I-II-III**<br>
-Increases Health Regeneration by 20%-30%-50%<br>
-Requires level 0-30-60
-
-***
-
-**Physique I-II-III**<br>
-Increases damage dealt by 5%-7.5%-12.5%<br>
-Requires level 0-30-60
-
-***
-
-**Looter I-II-III**<br>
-Increases mob drops by 20%-30%-50%<br>
-Requires level 0-30-60
-
-***
-
-**Ambition I-II-III**<br>
-Increases cooldown reduction by 10%-15%-25%<br>
-Requires level 0-30-60
+The Power skill mostly just offers generic stat improvements, such as Luck, Damage, Health Regeneration, etc.
 
 </details>
 
@@ -80,70 +40,14 @@ Crafting any tool or equipment. The more expensive the material and the more of 
 
 **Special Notes**<br>
 Crafting tools with materials far above your level will decrease the experience gained from it, as well as crafting with materials too far below your level. 
-<br>❗ For each tier apart, EXP is halved. (e.g. at level 40(iron/gold tier), stone and diamond are halved, wood and netherite are quartered)<br>
+<br>❗ For each "tier" apart, EXP is halved. (e.g. at level 40(iron/gold tier), stone and diamond are halved, wood and netherite are quartered)<br>
+The only exception to this rule is that at level 80(netherite tier), diamond equipment does NOT halve in value.
 
 **Tips**<br>
-Smithing is an resource-expensive skill to level up, but the first levels go by fast. To reach level 40 (iron/gold tier) you need approximately 1 stack of logs and 3 stacks of cobblestone, spent on crafting tools. 
+Smithing is a resource-expensive skill to level up, but the first levels go by fast. To reach level 40 (iron/gold tier) you need approximately 1 stack of logs and 3 stacks of cobblestone, spent on crafting tools. (Lite configuration)
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
-
-**Craftsman**<br>
-Increases Tier I (wood/leather) crafting quality by 50<br>
-Requires level 0
-
-***
-
-**Apprentice Blacksmith**<br>
-Increases Tier II (stone/chainmail) crafting quality by 50<br>
-Requires level 20
-
-***
-
-**Blacksmith**<br>
-Increases Tier III (iron/gold) crafting quality by 50<br>
-Requires level 40
-
-***
-
-**Crystalsmith**<br>
-Increases Tier IV (diamond) crafting quality by 50<br>
-Requires level 60
-
-***
-
-**Hellforge**<br>
-Increases Tier V (netherite) crafting quality by 50<br>
-Requires level 80
-
-***
-
-**Durin's Blessing**<br>
-Increases the quality of anything you make by 50<br>
-Requires level 100
-
-***
-
-**Marine Smithing**<br>
-Unlocks Trident recipe<br>
-Requires level 70
-
-***
-
-**Exotic Smithing**<br>
-Unlocks Elytra recipe<br>
-Requires level 90
-
-***
-
-**Advanced Fletching**<br>
-Increases bow/crossbow crafting quality by 50<br>
-Requires level 50 in Smithing AND Archery
-
-***
-</details>
+In the Lite configuration Smithing only offers generic quality improvements for your crafted equipment, as well as a couple new recipes. Leveling Smithing allows you to craft your own Tridents and Elytras. 
 
 ***
 
@@ -152,142 +56,47 @@ Requires level 50 in Smithing AND Archery
 Enchanting is your proficiency in... Enchanting. The higher your skill in enchanting, the higher enchantment levels you are able to achieve. Eventually your enchantments will break vanilla boundaries.
 
 **How to gain EXP**<br>
-You get experience through enchanting items. EXP is based on the rarity of these enchantments and their level. For example, Thorns III gives far more experience than Sharpness III. Additionally, you get experience for each EXP orb you spent. 
+You get experience through enchanting items. EXP is based on the rarity of these enchantments and their level. For example, Thorns III gives far more experience than Sharpness III. <br>
+You also get higher experience for higher levels. For example, getting Sharpness I three times rewards less EXP than getting Sharpness III in 1 go. <br>
+Lastly, you get experience for each EXP orb you spent. 
+
+**Special Notes**<br>
+Enchanting experience is reduced greatly if you kill a lot of hyper-farmable mobs, such as Endermen, Guardians, Zombified Piglins. <br>
+I am aware there are other farms that avoid this debuff, I haven't implemented a better fix for it yet. 
 
 **Tips**<br>
 Even level 30 enchantments will have their strength greatly reduced, and so it is not recommended to level enchanting with 3rd level enchantments in the early game.<br> 
 To save on experience, I recommend using 1st-2nd level enchantments until around level 50-ish. <br>
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Enchanting offers general skill improvements allowing you to get higher enchantments, as well as some utility stats like Experience Consumption Reduction (spend less EXP while enchanting), Lapis Consumption Reduction, Skill EXP Increase, Experience Orb Increase, etc.<br><br>
 
-**Runic Focus**<br>
-Increases enchanting potency by 20<br>
-Requires level 0
-
-***
-
-**Stable Conduit**<br>
-Reduces exp orb consumption by 10%, and lapis lazuli consumption by 20%<br>
-Requires level 20
-
-***
-
-**Mental Focus**<br>
-Increases exp orb gain by 30%, and skill experience gain by 5%<br>
-Requires level 20
-
-***
-
-**Pure Conduit**<br>
-Reduces exp orb consumption by 10%, lapis lazuli consumption by 30%, and you gain 20 more enchanting potency<br>
-Requires level 40
-
-***
-
-**Hexblade**<br>
-Increases exp orb gain by 50%, and skill experience gain by 15%. Unlocks Hexblade ability<br>
-Hexblade is an active ability that converts part of your melee damage dealt to elemental damage. Your melee damage is reduced by 40%, and that damage is converted to 1.5x elemental damage. You can choose between Necrotic and Radiant damage.<br>
-Necrotic damage is ineffective against undead, but effective against everything else.<br>
-Radiant damage is extremely effective against undead, effective against nether creatures, but ineffective to everything else.<br>
-Hexblade is activated by pressing your switch-hand key while holding a weapon. <br>
-Requires level 60
-
-***
-
-**Arcane Fortitude**<br>
-Increases your enchanting potency by 30 and reduces exp orb consumption by 10%. You may choose between damage or protection enchantments to boost by +1 levels<br>
-Requires level 40
-
-***
-
-**Archmage**<br>
-Increases your enchanting potency by 30, and you may pick between Unbreaking or Looting enchantments to boost by +2 levels, or Fortune by +1 levels<br>
-Requires level 80
-
-***
-
-**Divine Nexus**<br>
-Increases your enchanting potency by 50, and you may pick between utility, defensive, or offensive enchantments to boost by +1 levels<br>
-Requires level 100
-
-***
-</details>
+Abilities:<br>
+\> Hexblade<br>
+Usage: Swap Hand while holding a weapon to toggle<br>
+Description: Converts a fraction of your damage into higher, elemental damage. The damage type can be chosen and switched at a later time. Each hit with Hexblade active will cost a small amount of experience orbs<br>
 
 ***
 
 # Alchemy ⚗
 **Description**<br>
-Alchemy is your proficiency in potion brewing. The higher your skill in alchemy, the more powerful your potions are able to get. Using alchemy you can brew potions much stronger than what you can attain in vanilla.
+Alchemy is your proficiency in potion brewing. The higher your skill in alchemy, the more powerful your potions are able to get. Using alchemy you can brew potions much stronger than what you can attain in vanilla.<br>
+The Lite configuration also offers two new potion recipes for two other vanilla potion effects: Health Boost and Haste.<br>
+Health Boost = Awkward Potion + Sweet Berries<br>
+Haste = Awkward Potion + Nether Quartz<br>
 
 **How to gain EXP**<br>
-You get experience through potion brewing. You gain experience for every potion you brew, based on how rare the ingredient is. For example, using a ghast tear rewards much more exp than sugar.
+You get experience through potion brewing. You gain experience for every potion you brew, based on how rare the ingredient is. For example, using a ghast tear rewards much more exp than sugar. This process may be automated using hoppers, as long as the person last having placed- or interacted with the brewing stand is online. <br>
 
 **Special Notes**<br>
 If you're committed to leveling alchemy you're bound to brew a lot of potions you don't need. You can quickly empty bottles if you click with them on a cauldron.<br>
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Alchemy offers potion quality increases, brewing speed, ingredient consumption reduction, splash potion and lingering potion buffs, throwing speed, etc.<br>
 
-**Stable Burn**<br>
-Increases brewing speed by 20%<br>
-Requires level 0
-
-***
-
-**Potent Ingredients**<br>
-Grants a 20% chance to not spend ingredients during brewing<br>
-Requires level 20
-
-***
-
-**Volatile Poisons**<br>
-Increases poison brewing skill by 20, indirect hits with splash potions become 30% stronger<br>
-Requires level 40
-
-***
-
-**Chemical Artillery**<br>
-Increases poison brewing skill by 30, indirect hits with splash potions become 30% stronger, lingering potions gain 50% duration and radius, and you throw potions 50% harder.<br>
-Requires level 60
-
-***
-
-**Effective Catalysts**<br>
-Increases beneficial potion brewing skill by 20, and increases brewing speed by 40%<br>
-Requires level 40
-
-***
-
-**Exotic Ingredients**<br>
-Increases beneficial potion brewing skill by 30, and increases the chance to not spend ingredients by 30%. Unlocks Haste and Health Boost potion recipes.<br>
-Haste requires Nether Quartz into awkward potions.<br>
-Health Boost requires sweet berries into awkward potions.<br>
-Requires level 60
-
-***
-
-**Mighty Mixtures**<br>
-You gain the ability to combine potions, at a slight reduction in duration.<br>
-Requires level 80
-
-***
-
-**Prima Materia**<br>
-Increases potion brewing skill by 100, and unlocks Draught of Midas brewing recipe<br>
-Draught of Midas is a splash potion that, when thrown on specific blocks, transmutes them to different types.<br>
-Crops and logs switch to different types<br>
-Sand, Gravel, Grass, and other ground blocks are transmuted to different types<br>
-Iron transmutes to Gold<br>
-Emerald transmutes to Diamond<br>
-Requires level 100
-
-***
-</details>
+Abilities:<br>
+\> Potion Merging<br>
+Usage: 
 
 ***
 
