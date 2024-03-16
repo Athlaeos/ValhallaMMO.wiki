@@ -49,6 +49,10 @@ Smithing is a resource-expensive skill to level up, but the first levels go by f
 **Perks**<br>
 In the Lite configuration Smithing only offers generic quality improvements for your crafted equipment, as well as a couple new recipes. Leveling Smithing allows you to craft your own Tridents and Elytras. 
 
+[[Classic, Plus, and Immersive]]<br>
+These configuration presets also allow you to tinker your tools further by improving its stats or adding certain upgrades to them.<br>
+Tinkering also grants more Smithing EXP based on the expensiveness of the ingredient
+
 ***
 
 # Enchanting 🎇
@@ -66,15 +70,15 @@ I am aware there are other farms that avoid this debuff, I haven't implemented a
 
 **Tips**<br>
 Even level 30 enchantments will have their strength greatly reduced, and so it is not recommended to level enchanting with 3rd level enchantments in the early game.<br> 
-To save on experience, I recommend using 1st-2nd level enchantments until around level 50-ish. <br>
+To save on experience, I recommend using 1st-2nd level enchantments until around level 50-ish.
 
 **Perks**<br>
-Enchanting offers general skill improvements allowing you to get higher enchantments, as well as some utility stats like Experience Consumption Reduction (spend less EXP while enchanting), Lapis Consumption Reduction, Skill EXP Increase, Experience Orb Increase, etc.<br><br>
+Enchanting offers general skill improvements allowing you to get higher enchantments, as well as some utility stats like Experience Consumption Reduction (spend less EXP while enchanting), Lapis Consumption Reduction, Skill EXP Increase, Experience Orb Increase, etc.
 
 Abilities:<br>
 \> Hexblade<br>
 Usage: Swap Hand while holding a weapon to toggle<br>
-Description: Converts a fraction of your damage into higher, elemental damage. The damage type can be chosen and switched at a later time. Each hit with Hexblade active will cost a small amount of experience orbs<br>
+Description: Converts a fraction of your damage into higher, elemental damage. The damage type can be chosen and switched at a later time. Each hit with Hexblade active will cost a small amount of experience orbs
 
 ***
 
@@ -83,20 +87,21 @@ Description: Converts a fraction of your damage into higher, elemental damage. T
 Alchemy is your proficiency in potion brewing. The higher your skill in alchemy, the more powerful your potions are able to get. Using alchemy you can brew potions much stronger than what you can attain in vanilla.<br>
 The Lite configuration also offers two new potion recipes for two other vanilla potion effects: Health Boost and Haste.<br>
 Health Boost = Awkward Potion + Sweet Berries<br>
-Haste = Awkward Potion + Nether Quartz<br>
+Haste = Awkward Potion + Nether Quartz
 
 **How to gain EXP**<br>
-You get experience through potion brewing. You gain experience for every potion you brew, based on how rare the ingredient is. For example, using a ghast tear rewards much more exp than sugar. This process may be automated using hoppers, as long as the person last having placed- or interacted with the brewing stand is online. <br>
+You get experience through potion brewing. You gain experience for every potion you brew, based on how rare the ingredient is. For example, using a ghast tear rewards much more exp than sugar. This process may be automated using hoppers, as long as the person last having placed- or interacted with the brewing stand is online. 
 
 **Special Notes**<br>
-If you're committed to leveling alchemy you're bound to brew a lot of potions you don't need. You can quickly empty bottles if you click with them on a cauldron.<br>
+If you're committed to leveling alchemy you're bound to brew a lot of potions you don't need. You can quickly empty bottles if you click with them on a cauldron.
 
 **Perks**<br>
-Alchemy offers potion quality increases, brewing speed, ingredient consumption reduction, splash potion and lingering potion buffs, throwing speed, etc.<br>
+Alchemy offers potion quality increases, brewing speed, ingredient consumption reduction, splash potion and lingering potion buffs, throwing speed, etc.
 
 Abilities:<br>
 \> Potion Merging<br>
-Usage: 
+Usage: In your inventory, drag and drop a potion onto another with right-click.<br> 
+Description: Potion merge allows you, as the name implies, to combine the effects of two potions into one. The potion will suffer a small reduction in duration when this is done.
 
 ***
 
@@ -108,67 +113,16 @@ Mining is your proficiency in resource gathering from rock and ores. The higher 
 You get experience through mining, specifically how many drops you get from a block. The more rare or difficult to mine a drop is, the more EXP it grants. Since EXP is based off of the drop amounts, using fortune will also grant you a lot more EXP. Using silk touch will grant about 2x drop EXP instead.
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Mining offers drop multipliers, mining speed, furnace cooking speed, TNT blasting power, vein mining, drilling, etc. 
 
-**Brittle Rock**<br>
-Increases mining speed by 10%, and you gain 0.1 experience orbs per block mined.<br>
-Requires level 0
+Abilities:<br>
+\>Vein Mining<br>
+Usage: Sneak while mining an ore block<br>
+Description: Instantly mines a single cluster of blocks. Blocks must be touching on their faces, edges, or corners to be considered connected. 
 
-***
-
-**Spelunking**<br>
-Increases mining drops by 10%, mining luck by 1, and cooking speed by 25%<br>
-Mining luck increases rare custom drops from stone and such, but the default configuration has none, so this stat might not do anything for you.<br>
-Requires level 20
-
-***
-
-**Dwarven Aptitude**<br>
-Increases mining speed by 20%, and experience orbs dropped from blocks by 0.2. Unlocks Drilling ability<br>
-Drilling is activated with shift-right-click while holding a pickaxe. It increases mining speed by 200%, lasts for 10 seconds, and has a 1 minute cooldown. 
-Requires level 40
-
-***
-
-**Vein Extraction**<br>
-Increases mining drops by 20%, mining luck by 3, and cooking speed by 25%. Unlocks Vein Mining<br>
-Vein Mining is an active ability that allows you to mine an entire vein instantly. Sneak while breaking an ore block to activate.<br>
-Requires level 60
-
-***
-
-**Demolist**<br>
-Increases TNT explosion radius and TNT damage resistance by 50%. Increases blasting drops by 20%<br>
-Requires level 40
-
-***
-
-**Earthshaker**<br>
-Doubles the effects from Demolist, and unlocks a recipe allowing you to craft 3 TNT at the cost of 1<br>
-Requires level 60
-
-***
-
-**Enchanted Explosives**<br>
-You may choose between Silk Touch or Fortune II to enchant all your TNT with<br>
-Requires level 70 Mining AND Enchanting
-
-***
-
-**Earthsplitter**<br>
-Increases Drilling speed bonus to 500%, and its cooldown is halved. You gain double the EXP orbs from mining, and 25% cooking speed<br>
-Requires level 80
-
-***
-
-**Aspect of Kali**<br>
-Vein Miner is now capable of vein-mining Andesite, Granite, Diorite, and similar stone-type blocks (but not stone or deepslate), and its drops are now instantly transferred to your inventory. Increases cooking speed by another 25%<br>
-Requires level 100
-
-***
-</details>
+\>Drilling<br>
+Usage: Sneak and right-click while holding a pickaxe<br>
+Description: Briefly grants you a significant boost to mining speed. Has a cooldown
 
 ***
 
@@ -177,182 +131,46 @@ Requires level 100
 The higher your skill in woodcutting, the more resources you'll be able to extract from forests. Woodcutting also enables you to build more cheaply and rewards you with golden and crystal apples.
 
 **How to gain EXP**<br>
-You get experience through woodcutting. 
+You get experience through woodcutting and stripping logs.<
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Woodcutting offers drop multipliers, woodcutting speed, more/better wood block recipes, tree capitator, rare drops from leaves, etc.<
 
-**Novice Woodcutting**<br>
-Speeds up woodcutting by 10% and logs drop 0.1 experience orbs per block<br>
-Requires level 0
-
-***
-
-**Golden Leaves**<br>
-Leaves gain a small chance to drop golden applies, and logs drop 0.1 more experience orbs per block<br>
-Requires level 20
-
-***
-
-**Deforestation I**<br>
-Unlocks Tree-Capitator for small trees (<8 log trees)<br>
-Has a cooldown of 10 seconds<br>
-Requires level 40
-
-***
-
-**Deforestation II**<br>
-Tree-Capitator now works on medium trees (<32 log trees)<br>
-Has a cooldown of 7 seconds<br>
-Requires level 60
-
-***
-
-**Deforestation III**<br>
-Tree-Capitator now works on large trees (<128 log trees)<br>
-Has a cooldown of 3 seconds<br>
-Requires level 80
-
-***
-
-**Arborist**<br>
-Speeds up woodcutting by 20%, and logs drop 0.3 more experience orbs per block, and planted saplings grow twice as fast<br>
-Requires level 80
-
-***
-
-**Crystal Leaves**<br>
-Leaves gain a small chance to drop crystal applies, and drop golden apples more frequently.<br>
-Crystal applies grant Haste II, Speed Boost II, Luck I, and a +50 increase to Smithing, Alchemy, and Enchanting.<br>
-Requires level 100
-
-***
-
-**Carpentry**<br>
-Most wood-related crafting recipes have their outputs increased a lot<br>
-Requires level 60
-
-***
-
-**Active Lifestyle**<br>
-Increases food value of most foods and health regeneration by 30%, as well as reduces hunger consumption also by 30%<br>
-Requires level 50 Woodcutting AND Digging
-
-***
-</details>
-
+Abilities:<br>
+\>Tree Capitator<br>
+Usage: Sneak while cutting the base of a tree<br>
+Description: Instantly cuts down a tree, and rapidly decays its leaves afterwards.
 
 ***
 
 # Farming 🌾
 **Description**<br>
-Farming is your proficiency in... farming. The higher your skill in farming, the more food you'll be able to extract from crops and the more valuables you can find while fishing. Farming also incentivizes flower cultivation as flowers now drop rare and useful potion ingredients.
+Farming is your proficiency in farming and lifestock keeping. The higher your skill in farming, the more food you'll be able to extract from crops and animals. 
 
 **How to gain EXP**<br>
-You get experience through farming, fishing, and breeding animals. 
-
-**Special Notes**<br>
-Fishing loot can be improved further with the Luck buff, Luck of the Sea enchantment, and using certain potions and equipment upgrades.
+You get experience through farming and breeding animals. Like Mining, EXP is based on the drops of your crops/animals and not the destroying/killing of them, so the Looting and Fortune enchantments will help you get more EXP.
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Farming offers drop multipliers, experience orb drops, damage vs animals, beekeeping buffs, instant harvesting, etc.
 
-**Gardener**<br>
-Grants a 10% chance for 1 experience per crop harvested<br>
-Requires level 0
+Abilities:<br>
+\>Instant Harvest
+Usage: Right-click on a crop<br>
+Description: A quality-of-life perk that allows you to harvest and replant a crop without having to break it
 
-***
-
-**Cultivator**<br>
-Grants a 25% chance for crops to immediately grow 1 stage when planted. Vegetarian food feeds 30% more.<br>
-Requires level 20
+\>Field Harvest:<br>
+Usage: Sneak-right-click on a crop<br>
+Description: Harvests a large field of crops almost instantly
 
 ***
 
-**Botanist**<br>
-Grants a 100% rare drop multiplier, and a 20% chance for 1 experience per crop harvested<br>
-Requires level 40
+# Fishing 🐟
+**Description**<br>
+Fishing is your proficiency i- do I really need to explain this any more? The higher the skill the faster you fish, the more you catch, the less junk you fish up, etc. 
 
-***
+**
 
-**Green Thumb**<br>
-Right clicking a crop instantly harvests and replants the crop, and crops have a 75% chance to immediately grow a stage. Additionally, vegetarian food feeds 40% more. <br>
-Requires level 60
-
-***
-
-**Exotic Botanist**<br>
-Grants a 300% rare drop multiplier, a 30% chance for 1 experience per crop harvested, and crops always grow at least 1 stage when planted as well as a 25% chance to grow a second stage.<br>
-Requires level 60
-
-***
-
-**Aspect of Demeter**<br>
-Grants the Ultra Harvest ability, which allows you to harvest up to 128 crops instantly if harvesting a crop while sneaking<br>
-Requires level 100
-
-***
-
-**Masterful Botany**<br>
-Chance for crops to immediately grow a second stage is increased to 75%, increases crop drop rate to 2.5x, and grants a 40% chance to drop 1 experience per crop harvested.<br>
-Requires level 100
-
-***
-
-**Amateur Husbandry**<br>
-You gain 30% more experience from animal breeding, meats feed you 30% more, and animals grow up 10% faster<br>
-Requires level 20
-
-***
-
-**Butcher Skills**<br>
-Grants 50% increased drops from animals, and you deal double damage against them.<br>
-Requires level 40
-
-***
-
-**Experienced Husbandry**<br>
-You gain double experience from animal breeding, meats feed you 40% more, and animals grow up twice as fast.<br>
-Requires level 60
-
-***
-
-**Beekeeping**<br>
-Bees will never be aggressive towards you, and hives have a 50% chance to be harvested again<br>
-Requires level 40 
-
-***
-
-**Hobby Fisherman**<br>
-You gain 30% more experience from catching fish, fish feeds you 30% more, and you catch fish 10% faster.<br>
-Requires level 20
-
-***
-
-**Improved Bait**<br>
-Your catches improve in quality by 0.5, and you catch fish 20% faster.<br>
-Requires level 40
-
-***
-
-**Magnetic Hook**<br>
-Your catches improve in quality by 1.5, fish feeds you 40% more, and you catch fish 30% faster.<br>
-Requires level 60
-
-***
-
-**Enchanted Bait**<br>
-Your catches improve in quality by 2.5 and you catch fish twice as fast.<br>
-Requires level 80
-
-***
-</details>
-
-***
+*** 
 
 # Light Weapons ⚔ 
 **Description**<br>
