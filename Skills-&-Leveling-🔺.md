@@ -131,7 +131,24 @@ Description: Briefly grants you a significant boost to mining speed. Has a coold
 The higher your skill in woodcutting, the more resources you'll be able to extract from forests. Woodcutting also enables you to build more cheaply and rewards you with golden and crystal apples.
 
 **How to gain EXP**<br>
-You get experience through woodcutting and stripping logs.<
+You get experience through woodcutting and stripping logs.
+
+**Perks**<br>
+Woodcutting offers drop multipliers, woodcutting speed, more/better wood block recipes, tree capitator, rare drops from leaves, etc.<
+
+Abilities:<br>
+\>Tree Capitator<br>
+Usage: Sneak while cutting the base of a tree<br>
+Description: Instantly cuts down a tree, and rapidly decays its leaves afterwards.
+
+***
+
+# Digging 🌍
+**Description**<br>
+The higher your skill in digging, the more resources you'll be able to extract from grounds and sands. Digging also enables an alternative method of getting certain non-renewable resources, and much more accessible archaeology.
+
+**How to gain EXP**<br>
+You get experience through digging and archaeology.
 
 **Perks**<br>
 Woodcutting offers drop multipliers, woodcutting speed, more/better wood block recipes, tree capitator, rare drops from leaves, etc.<
@@ -168,7 +185,12 @@ Description: Harvests a large field of crops almost instantly
 **Description**<br>
 Fishing is your proficiency i- do I really need to explain this any more? The higher the skill the faster you fish, the more you catch, the less junk you fish up, etc. 
 
-**
+**How to gain EXP**<br>
+You get experience by fishing. EXP is based on the rarity of the catch.
+
+**Perks**<br>
+Fishing offers luck, speed, experience orb multipliers, equipment fishing and salvaging.<br>
+Fished equipment is typically not of great quality, but can be salvaged as an alternative means for renewable resources.
 
 *** 
 
