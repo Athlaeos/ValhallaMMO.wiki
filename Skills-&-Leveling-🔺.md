@@ -39,8 +39,8 @@ These properties can include armor value, durability, damage, attack speed, and 
 Crafting any tool or equipment. The more expensive the material and the more of it spent, the more EXP you get.
 
 **Special Notes**<br>
-Crafting tools with materials far above your level will decrease the experience gained from it, as well as crafting with materials too far below your level. 
-<br>❗ For each "tier" apart, EXP is halved. (e.g. at level 40(iron/gold tier), stone and diamond are halved, wood and netherite are quartered)<br>
+Crafting tools with materials far above your level will decrease the experience gained from it, as well as crafting with materials too far below your level. <br>
+❗ For each "tier" apart, EXP is halved. (e.g. at level 40(iron/gold tier), stone and diamond are halved, wood and netherite are quartered)<br>
 The only exception to this rule is that at level 80(netherite tier), diamond equipment does NOT halve in value.
 
 **Tips**<br>
@@ -65,7 +65,7 @@ You also get higher experience for higher levels. For example, getting Sharpness
 Lastly, you get experience for each EXP orb you spent. 
 
 **Special Notes**<br>
-Enchanting experience is reduced greatly if you kill a lot of hyper-farmable mobs, such as Endermen, Guardians, Zombified Piglins. <br>
+❗ Enchanting experience is reduced greatly if you kill a lot of hyper-farmable mobs, such as Endermen, Guardians, Zombified Piglins. <br>
 I am aware there are other farms that avoid this debuff, I haven't implemented a better fix for it yet. 
 
 **Tips**<br>
@@ -196,71 +196,26 @@ Fished equipment is typically not of great quality, but can be salvaged as an al
 
 # Light Weapons ⚔ 
 **Description**<br>
-Light Weapons is your proficiency in fighting using light weaponry. The higher your skill in light weapons, the more damage you'll deal with them. Light weapons are the most defensive weapon class among light and heavy weapons, benefit from high attack speed, but suffer in terms of damage especially against armored targets.
+Light Weapons is your proficiency in fighting using light weaponry. The higher your skill in light weapons, the more damage you'll deal with them. Light weapons are the most defensive weapon class among light and heavy weapons, benefit from high attack speed, but lower damage.
 
 **How to gain EXP**<br>
-You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them. 
+You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them or how much you kill. <br>
+❗ Repeatedly getting experience in the same area (chunk) greatly reduces experience gained after a certain amount of times. This is to nerf mob farms. This counter is chunk-specific, and resets after server restarts.
 
 **Special Notes**<br>
-"Critical strikes" are different from vanilla critical strikes. Vanilla critical strikes which are done by falling while attacking are now referred to as "Power attacks", which still do the usual 1.5x damage. Valhalla's critical strikes occur separately from this, which apply an additional damage multiplier.
+"Critical strikes" are different from vanilla critical strikes. Vanilla critical strikes which are done by falling while attacking are now referred to as "Power Attacks", which still do the usual 1.5x damage. Valhalla's critical strikes occur separately from this, which apply an additional damage multiplier.
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Light Weapons offer parrying, damage, critical strikes, immunity reduction, weapon coating, etc.
 
-**Light Weapons I-II-III-IV-V**<br>
-I: Grants a 10% critical strike chance and 10% increased attack speed.<br>
-II: Critical hits now inflict bleeding, dealing dealing 1 heart of damage every 2 seconds, 3 times.<br>
-III: Unlocks the **Parry** ability. Right-clicking with a light weapon in guards you for 0.33 seconds. If you are melee attacked during this time, you stun and weaken the enemy and your damage taken is halve. If you get hit briefly after the guard ends, you get weakened instead.<br>
-IV: Grants a 20% critical strike chance, and bleeding lasts 2 ticks longer.<br>
-V: Parry now fully blocks damage, guards you for 0.5 seconds, and has its cooldown reduced from 6 seconds to 2 seconds.
-Requires level 0-20-40-60-80
+Abilities:<br>
+\> Parry<br>
+Usage: Right-Click while holding a light weapon<br>
+Description: After activation, if you get hit by a melee attack or projectile in a brief period after activation, you reduce (or negate) the damage you took and stun your attacker (if melee parried)
 
-***
-
-**Swift Strikes**<br>
-Grants a 10% increase in attack speed and enemies hit are immune for 10% less time.<br>
-Requires level 20
-
-***
-
-**Toxic Blade**<br>
-Drinking poisons now coats your last weapon used in said poison. Enemies hit are inflicted with the debuff for 50% of the strength and 25% of the duration, up to 3 hits.<br>
-Requires level 40
-
-***
-
-**Weak Spot**<br>
-Critical strikes deal 20% more damage, and you gain 5 points of light armor penetration.<br>
-Requires level 60
-
-***
-
-**Frenzy**<br>
-Your gain 10% more attack speed, enemies are immune for 10% less time, and you gain 15% extra knockback.<br>
-Requires level 80
-
-***
-
-**Witchblade**<br>
-Poison-coated weapons now last for 10 hits, and the duration applies for twice as long.<br>
-Requires level 100
-
-***
-
-**Light Weapons Arsenal I**<br>
-Unlocks Daggers for crafting. Daggers benefit from increased critical strike chance and high attack speed, but reduced reach and no knockback.<br>
-Requires level 40
-
-***
-
-**Light Weapons Arsenal II**<br>
-Unlocks Maces for crafting. Maces benefit from increased knockback and stun chance, but reduced crit chance and slower attack speed.<br>
-Requires level 80
-
-***
-</details>
+\>Weapon Coating<br>
+Usage: Drag-and-drop a potion onto a light weapon in your inventory using right-click<br>
+Description: Applies the given potion effect to the weapon, allowing it to inflict damaged entities with said potion effect for a couple of hits. Effects are greatly reduced in duration. 
 
 ***
 
@@ -269,157 +224,42 @@ Requires level 80
 Heavy Weapons is your proficiency in fighting using heavy weaponry. The higher your skill in heavy weapons, the more damage you'll deal with them. Heavy weapons are the most offensive weapon class among light and heavy weapons, benefit from high damage and knockback, but suffer in terms of attack speed.
 
 **How to gain EXP**<br>
-You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them. 
+You get experience by dealing damage to enemies. Experience is based on the damage you deal, not the amount of times you hit them or how much you kill. <br>
+❗ Repeatedly getting experience in the same area (chunk) greatly reduces experience gained after a certain amount of times. This is to nerf mob farms. This counter is chunk-specific, and resets after server restarts.
 
 **Special Notes**<br>
 "Critical strikes" are different from vanilla critical strikes. Vanilla critical strikes which are done by falling while attacking are now referred to as "Power attacks", which still do the usual 1.5x damage. Valhalla's critical strikes occur separately from this, which apply an additional damage multiplier.
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Heavy weapons offer enhanced power attacks, damage, critical strikes, armor penetration, weapon coating, etc. 
 
-**Heavy Weapons I-II-III-IV-V**<br>
-I: Grants a 10% critical strike chance and 10% increased knockback.<br>
-II: Critical hits now inflict bleeding, dealing dealing 1 heart of damage every 2 seconds, 3 times.<br>
-III: Unlocks the **Crushing Blow** ability. Power-attacking with heavy weapons damages all enemies in a 1.5 block radius with 50% of the damage dealt.<br>
-IV: Grants a 20% critical strike chance, and bleeding lasts 2 ticks longer.<br>
-V: Crushing Blow now does 100% of the damage dealt in a 2-block radius.
-Requires level 0-20-40-60-80
-
-***
-
-**Heavy Strikes**<br>
-Grants a 10% increase in damage and 10% light armor penetration.<br>
-Requires level 20
-
-***
-
-**Bioweapon**<br>
-Drinking poisons now coats your last weapon used in said poison. Enemies hit are inflicted with the debuff for 100% of the strength and 10% of the duration, up to 2 hits.<br>
-Requires level 40
-
-***
-
-**Shattering**<br>
-Critical strikes do 20% more damage, and you gain 10% armor penetration.<br>
-Requires level 60
-
-***
-
-**Enraged**<br>
-Your gain 10% more attack damage, 10% stun chance, and 10% armor penetration.<br>
-Requires level 80
-
-***
-
-**Chemical Warfare**<br>
-Poison-coated weapons now last for 5 hits, and the duration applies for twice as long.<br>
-Requires level 100
-
-***
-
-**Heavy Weapons Arsenal I**<br>
-Unlocks Warhammers for crafting. Warhammers benefit from increased stun chance and armor penetration, but reduced damage and crit chance.<br>
-Requires level 40
-
-***
-
-**Heavy Weapons Arsenal II**<br>
-Unlocks Spears for crafting. Spears benefit from increased reach and armor penetration, as well as dealing increased damage based on your velocity, but suffer from far slower attack speed.<br>
-Requires level 80
-
-***
-</details>
+Abilities:<br>
+\>Weapon Coating<br>
+Usage: Drag-and-drop a potion onto a heavy weapon in your inventory using right-click<br>
+Description: Applies the given potion effect to the weapon, allowing it to inflict damaged entities with said potion effect for a couple of hits. Effects are greatly reduced in duration. 
 
 ***
 
 # Archery 🏹 
 **Description**<br>
-Archery is your proficiency in ranged combat. The higher your skill in archery, the more damage you'll deal with bows and crossbows and the more accurate you can shoot. Archery is one of the hardest classes to get started in due to decreased accuracy, but offer some of the highest damage numbers once leveled.
+Archery is your proficiency in ranged combat. The higher your skill in archery, the more damage you'll deal with bows and crossbows and the more accurate you can shoot. Archery is one of the hardest classes to get started in due to decreased accuracy, but offer some of the highest ranged damage numbers once leveled.
 
 **How to gain EXP**<br>
-You get experience for every shot you hit, which further increases based on the damage you dealt with that shot AND the distance between you and the target. 
+You get experience for every shot you hit, which further increases based on the damage you dealt with that shot AND the distance between you and the target. <br>
+❗ Repeatedly getting experience in the same area (chunk) greatly reduces experience gained after a certain amount of times. This is to nerf mob farms. This counter is chunk-specific, and resets after server restarts.
 
 **Special Notes**<br>
 Damage is further influenced by your distance from the target, so short-ranged shorts do much less damage than long-ranged sniper shots.
-The Infinity enchantment is nerfed, making it so you deal 30% less damage with normal arrows. Custom arrows are not preserved with infinity, but it does provide an increased chance to not consume ammo.
-Ammo preserved using the "decreased ammo consumption" stat cannot be picked up again.
+The Infinity enchantment is nerfed, making it so you deal 30% less damage with normal arrows. Custom arrows are not preserved with infinity, but it does provide an increased chance to not consume ammo. <br>
+Ammo preserved using the "decreased ammo consumption" stat cannot be picked up again.<br>
+When "ammo consumption reduction" is applied on a crossbow, it instantly reloads. This may be done up to 3 times in a row unless you have additional "crossbow magazine" stats. 
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Archery gives access to damage, accuracy, critical strikes, custom arrow recipes, ammo reduction, charged shots, etc.
 
-**Archery I-II-III-IV-V**<br>
-I: Grants 1.5 points more accuracy, significantly improving your aim.<br>
-II: Grants a 10% chance to not consume ammo, and arrows deal 5% more damage for every 10 blocks they travel.<br>
-III: Grants 1.5 points more accuracy, and your arrows deal 10% more damage.<br>
-IV: The damage penalty from infinity-shot arrows is halved, and you gain a 20% chance to not consume ammo.<br>
-V: Arrows deal 20% more damage, as well as an extra 5% damage for every 10 blocks they travel.
-Requires level 0-20-40-60-80
-
-***
-
-**Primitive Fletching**<br>
-Unlocks Stone Arrows recipe.<br>
-Requires level 20
-
-***
-
-**Medieval Arrows**<br>
-Unlocks Copper Arrows and Gold Arrows recipe.<br>
-Requires level 40
-
-***
-
-**Modern Arrows**<br>
-Unlocks Iron Arrows and Carbon Arrows recipe.<br>
-Requires level 60
-
-***
-
-**Mystic Arrows**<br>
-Unlocks Diamond Arrows and Enderic Arrows recipe.<br>
-Requires level 80
-
-***
-
-**Unholy Arrows**<br>
-Unlocks a range of powerful, deadly arrows:<br>
-\> Incendiary Arrows. Lights the hit target, as well as a surrounding area, on fire.<br>
-\> Explosive Arrows. Creates an explosion on landing. Arrow cannot be recovered. <br>
-\> Lightning Arrows. Summons a lightning strike on landing if it rains. <br>
-\> Netherite Arrows. 5 base damage, 5 piercing. <br>
-\> Unholy Arrows. 3 base damage, 1 piercing, voids immunity frames.
-Requires level 100
-
-***
-
-**Shadow Archer**<br>
-Shooting an enemy that's looking away guarantees a critical hit, dealing 130% damage. This also briefly stuns the target.<br>
-Requires level 60
-
-***
-
-**Deadly Shot**<br>
-Critical hits deal double damage, and stun the enemy for 3x longer.<br>
-Requires level 80
-
-***
-
-**Charged Shot I**<br>
-Unlocks the Charged Shot ability. Shift-right-clicking while holding a bow grants you 3 charges of charged shot. Each following shot gains 30% speed, having improved knockback and piercing 1 target. Has a 30 second cooldown<br>
-Requires level 60
-
-***
-
-**Charged Shot II**<br>
-Charged Shot gains 2 more charges and each shot flies at maximum speed regardless of how far drawn back your bow is. Its cooldown is reduced to 20 seconds and pierces 1 additional target.<br>
-Requires level 80
-
-***
-</details>
+Abilities:<br>
+Usage: Shift-Left click with a (cross)bow<br>
+Description: Grants you a number of charges. Shooting an arrow spends a charge and grants the shot additional damage, velocity, piercing, knockback, or other buffs.
 
 ***
 
