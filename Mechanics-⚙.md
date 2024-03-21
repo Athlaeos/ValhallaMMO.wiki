@@ -1,6 +1,33 @@
 All (or most) of ValhallaMMO's mechanics laid out. If there's any missing you'd like to know about, let me know!
 
+### Mob Stats 🧟‍♀️
+Defined in [mob_stats.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/mob_stats.yml)
+
+First some custom damage types and their effectiveness
+
+**Radiant ☀**<br>
+Deals 2x damage against undead, and 1.5x damage against nether mobs, but 0x damage against everything else. 
+
+**Necrotic 🦴**<br>
+Deals 1x damage against everything BUT undead, and 50% less damage against nether mobs. 
+
+***
+
+**Scaling**<br>
+Spawned mobs scale with the level of the average of all surrounding players. They're given a level up to 5 levels away from the local average.<br>
+Mobs gain increased stats based on their given level.<br>
+Armor: `0.2 * level` >>> 10 armor every 50 levels<br>
+Damage: `-0.2 + (0.023 * level)` >>> -30% damage initially, increases up to +200% at lv100<br>
+Health: `-0.3 + (0.033 * level)` >>> -30% health initially, increases up to +300% at lv100<br>
+Armor Penetration: `0.005 * level` >>> up to 50% armor penetration at lv100<br>
+Crit Chance: `0.005 * level` >>> up to 50% crit chance at lv100<br>
+Crit Damage: `0.5` >>> critical hits by mobs do 50% more damage
+
+***
+
 ### Damage 💥
+Defined in [config.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/config.yml)
+
 Damage taken is defined by the following formula
 ```
 damageTaken * (1 - typeResistance) * (1 - trueResistance)
@@ -35,12 +62,4 @@ Armor cannot reduce damage taken to below 10% of the original damage taken, so t
 The damage you take after all those calculations is then further reduced by your aforementioned resistances. 
 
 ***
-
-### Damage Types 🔥
-
-**Radiant**<br>
-Deals 2x damage against undead, and 1.5x damage against nether mobs, but 0x damage against everything else. 
-
-**Necrotic**<br>
-Deals 1x damage against everything BUT undead, and 50% less damage against nether mobs. 
 
