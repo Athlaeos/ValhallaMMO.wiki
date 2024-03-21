@@ -16,12 +16,20 @@ Deals 1x damage against everything BUT undead, and 50% less damage against nethe
 **Scaling**<br>
 Spawned mobs scale with the level of the average of all surrounding players. They're given a level up to 5 levels away from the local average.<br>
 Mobs gain increased stats based on their given level.<br>
-Armor: `0.2 * level` >>> 10 armor every 50 levels<br>
-Damage: `-0.2 + (0.023 * level)` >>> -30% damage initially, increases up to +200% at lv100<br>
-Health: `-0.3 + (0.033 * level)` >>> -30% health initially, increases up to +300% at lv100<br>
-Armor Penetration: `0.005 * level` >>> up to 50% armor penetration at lv100<br>
-Crit Chance: `0.005 * level` >>> up to 50% crit chance at lv100<br>
-Crit Damage: `0.5` >>> critical hits by mobs do 50% more damage
+
+| Stat | Scaling | Description |
+| --- | --- | --- |
+| Armor | `0.2 * level` | 10 armor every 50 levels<br>
+| Damage | `-0.2 + (0.023 * level)` | -30% damage initially, increases up to +200% at lv100<br>
+| Health | `-0.3 + (0.033 * level)` | -30% health initially, increases up to +300% at lv100<br>
+| Armor Penetration | `0.005 * level` | up to 50% armor penetration at lv100<br>
+| Crit Chance | `0.005 * level` | up to 50% crit chance at lv100<br>
+| Crit Damage | `0.5` | critical hits by mobs do 50% more damage
+
+Additional Scalings
+| Mob Type | Stat | Scaling | Description |
+| --- | --- | --- | --- |
+| Zombie | Fire Resistance<br>Poison Resistance<br>Bleeding Resistance | -0.5<br>0.5<br>0.5 | +50% Fire Damage Taken<br>-50%Poison Damage Taken<br>-50% Bleeding Damage Taken |
 
 ***
 
@@ -56,6 +64,8 @@ Effective HP being the amount of raw damage you can take before death. <br>
 If you have 10 hearts of health and have 10 armor, that means you can take 20 hearts of health in damage before dying. 20 armor would make that 30 health, 30 armor 40 health, etc. Each 15 armor is an extra HP bar worth of damage you can take.
 
 Damage is further reduced by toughness, a flat 0.15 damage reduction for each point of toughness you have. That means that with 10 armor toughness, 4 damage is reduced to 2.5. That makes armor toughness especially effective against low damage hits, but rather ineffective against high damage hits. 
+
+Armor can be reduced by enemy armor penetration. This can be flat penetration or % penetration, flat penetration reducing your armor by a static amount and % penetration reducing your armor by a fraction of itself. 5 flat penetration would reduce your 10 armor to 5, and 10% penetration would reduce 10 armor to 9. 
 
 Armor cannot reduce damage taken to below 10% of the original damage taken, so there is an armor cap of 150 armor (ignoring toughness)
 
