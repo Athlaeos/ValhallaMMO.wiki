@@ -29,7 +29,7 @@ Mobs gain increased stats based on their given level.<br>
 Additional Scalings
 | Mob Type | Stat | Scaling | Description |
 | --- | --- | --- | --- |
-| Zombie | Fire Resistance<br>Poison Resistance<br>Bleeding Resistance | `-0.5`<br>`0.5`<br>`0.5` | +50% Fire Damage Taken<br>-50%Poison Damage Taken<br>-50% Bleeding Damage Taken |
+| Zombie<br>(and related) | Fire Resistance<br>Poison Resistance<br>Bleeding Resistance | `-0.5`<br>`0.5`<br>`0.5` | +50% Fire Damage Taken<br>-50%Poison Damage Taken<br>-50% Bleeding Damage Taken |
 
 ***
 
