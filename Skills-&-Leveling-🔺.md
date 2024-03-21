@@ -49,7 +49,7 @@ Smithing is a resource-expensive skill to level up, but the first levels go by f
 **Perks**<br>
 In the Lite configuration Smithing only offers generic quality improvements for your crafted equipment, as well as a couple new recipes. Leveling Smithing allows you to craft your own Tridents and Elytras. 
 
-[[Classic, Plus, and Immersive]]<br>
+### ❗ Classic, Plus, and Immersive<br>
 These configuration presets also allow you to tinker your tools further by improving its stats or adding certain upgrades to them.<br>
 Tinkering also grants more Smithing EXP based on the expensiveness of the ingredient
 
