@@ -258,6 +258,7 @@ When "ammo consumption reduction" is applied on a crossbow, it instantly reloads
 Archery gives access to damage, accuracy, critical strikes, custom arrow recipes, ammo reduction, charged shots, etc.
 
 Abilities:<br>
+\> Charged Shot<br>
 Usage: Shift-Left click with a (cross)bow<br>
 Description: Grants you a number of charges. Shooting an arrow spends a charge and grants the shot additional damage, velocity, piercing, knockback, or other buffs.
 
@@ -268,73 +269,18 @@ Description: Grants you a number of charges. Shooting an arrow spends a charge a
 Light Armor represents how well you are able to protect yourself using less protective, but lighter armor. Light Armor doesn't slow you down as much as Heavy Armor and is better for the player that prefers staying mobile and being able to get away from situations easier, but is less effective against damage protection. 
 
 **How to gain EXP**<br>
-You gain EXP for every point of damage you take. This is before mitigations, so having an increased armor value does not decrease EXP. You gain additional EXP for every second you're in combat, and this exp is granted when leaving combat. All this experience is multiplied by the amount of pieces of light armor you're wearing. 
+You gain EXP for every point of damage you take. This is before mitigations, so having an increased armor value does not decrease EXP. You gain a slight EXP multiplier bonus for each point of armor of the type you have. You gain additional EXP for every second you're in combat, and this exp is granted when leaving combat. All this experience is multiplied by the amount of pieces of light armor you're wearing. 
 
 **Special Notes**<br>
 By default, light armor slows you down for 3.75% per piece, or 15% with a full set. This movement speed penalty can be reduced, or removed entirely, through perk investment. Light armor does not provide any additional protections beyond armor value. 
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
+Light Armor provides armor bonusses, dodge chance, hunger consumption reduction, set bonusses, Adrenaline, etc.
 
-**Adrenaline I-II-III-IV-V**<br>
-I: Unlocks the Adrenaline passive ability. When your health reaches 20% or below, you gain a temporary Speed and Jump Boost buff. 20 minute cooldown.<br>
-II: Adrenaline now also gives you Regeneration, and the cooldown is reduced to 16 minutes<br>
-III: Adrenaline now grants you Speed II and Jump Boost II, and the cooldown is reduced to 12 minutes<br>
-IV: Adrenaline now grants you Regeneration II, and the cooldown is reduced to 8 minutes<br>
-V: Adrenaline now grants you Speed III and Jump Boost III, and the cooldown is reduced to 4 minutes. Additionally, Adrenaline now activates when your health reaches below 30% HP<br>
-Requires level 0-20-40-60-80
-
-***
-
-**Comfortable Fit**<br>
-While wearing a full set of light armor, you lose hunger 20% slower<br>
-Requires level 20
-
-***
-
-**Spatial Awareness**<br>
-While wearing a full set of light armor, you gain a 10% dodge chance. Whenever you dodge, you avoid an attack completely.<br>
-Requires level 40
-
-***
-
-**Improvisation**<br>
-You now only need to wear 3 pieces of light armor to benefit from Set Bonusses<br>
-Requires level 60
-
-***
-
-**Fleeting**<br>
-Light armor weighs significantly less, and slows you down half as much<br>
-Requires level 20
-
-***
-
-**Custom Fit**<br>
-Light armor becomes 20% more protective if you're wearing a full set of it<br>
-Requires level 40
-
-***
-
-**Unhindered**<br>
-Light armor no longer slows you down<br>
-Requires level 60
-
-***
-
-**Dragonskin**<br>
-While wearing a full set of light armor, you become immune against Withering and Poisoning<br>
-Requires level 80
-
-***
-
-**Coat of Warding**<br>
-Light armor now provides you with 10% magic damage resistance per piece. Additionally, you become immune against Mining Fatigue<br>
-Requires level 100
-
-</details>
+Abilities:<br>
+\>Adrenaline<br>
+Usage: Passive<br>
+Description: When your health hits a certain percentage threshold, Adrenaline is triggered, granting you various buffs that help you escape and recoup. 
 
 ***
 
@@ -343,72 +289,20 @@ Requires level 100
 Heavy Armor represents how well you are able to protect yourself using highly protective, but heavier armor. Heavy Armor significantly slows you down but is much better for the player that prefers staying in battle and dealing as much damage as they can, but will put you at a disadvantage should you ever need to retreat. 
 
 **How to gain EXP**<br>
-You gain EXP for every point of damage you take. This is before mitigations, so having an increased armor value does not decrease EXP. You gain additional EXP for every second you're in combat, and this exp is granted when leaving combat. All this experience is multiplied by the amount of pieces of heavy armor you're wearing. 
+You gain EXP for every point of damage you take. This is before mitigations, so having an increased armor value does not decrease EXP. You gain a slight EXP multiplier bonus for each point of armor of the type you have. You gain additional EXP for every second you're in combat, and this exp is granted when leaving combat. All this experience is multiplied by the amount of pieces of heavy armor you're wearing. 
 
 **Special Notes**<br>
-By default, heavy armor slows you down for 7.5% per piece, or 30% with a full set. This movement speed penalty can be reduced through perk investment. Heavy armor provides an additional 5% projectile damage reduction, 2.5% melee damage reduction, 5% knockback reduction and 5% bleeding damage reduction for every piece of heavy armor worn.
+By default, heavy armor slows you down for 7.5% per piece, or 30% with a full set. This movement speed penalty can be reduced through perk investment. Heavy armor provides an additional 5% projectile damage reduction, 2.5% melee damage reduction,  5% explosion resistance, 5% knockback reduction and 7.5% crit chance resistance for every piece of heavy armor worn.
 
 **Perks**<br>
-<details>
-<summary>Click here to reveal perks</summary>
-<br>
 
-**Rage I-II-III-IV-V**<br>
-I: Unlocks the Rage passive ability. When your health reaches 20% or below, you gain a temporary Strength and Haste buff. 20 minute cooldown.<br>
-II: Rage now also gives you Absorption, and the cooldown is reduced to 16 minutes<br>
-III: Rage now grants you Strength II and Haste II, and the cooldown is reduced to 12 minutes<br>
-IV: Rage now grants you Absorption II, and the cooldown is reduced to 8 minutes<br>
-V: Rage now grants you Strength III and Haste III, and the cooldown is reduced to 4 minutes. Additionally, Rage now activates when your health reaches below 30% HP<br>
-Requires level 0-20-40-60-80
 
-***
+**Perks**<br>
+Heavy Armor provides armor bonusses, damage reflection, health regeneration, set bonusses, Rage, etc.
 
-**Battle-Hardened**<br>
-While wearing a full set of heavy armor, your healing is amplified by 10%<br>
-Requires level 20
-
-***
-
-**Knight in Shining Armor**<br>
-While wearing a full set of heavy armor, you gain a 10% chance to reflect 30% of the damage dealt. This damage is considered magic damage.<br>
-Requires level 40
-
-***
-
-**Titan**<br>
-You now only need to wear 3 pieces of heavy armor to benefit from Set Bonusses<br>
-Requires level 60
-
-***
-
-**Invigorate**<br>
-Heavy armor weighs significantly less, and slows you down 2/3rds as much<br>
-Requires level 20
-
-***
-
-**Juggernaut**<br>
-Heavy armor becomes 20% more protective if you're wearing a full set of it<br>
-Requires level 40
-
-***
-
-**Unburdened**<br>
-Heavy armor slows you down 1/3rds as much<br>
-Requires level 60
-
-***
-
-**Unstoppable**<br>
-While wearing a full set of heavy armor, you become immune against Slowness and Weakness<br>
-Requires level 80
-
-***
-
-**Extreme Insulation**<br>
-Heavy armor now provides you with 7.5% magic and fire damage resistance per piece. Additionally, you become immune against Nausea and Blindness<br>
-Requires level 100
-
-</details>
+Abilities:<br>
+\>Rage<br>
+Usage: Passive<br>
+Description: When your health hits a certain percentage threshold, Rage is triggered, granting you various buffs that help you fight even more effectively and stay in battle longer. 
 
 ***
