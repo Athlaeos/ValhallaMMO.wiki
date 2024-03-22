@@ -90,7 +90,7 @@
 | Shield Disarming | Game Ticks | `0` (0s) | Shield disabling duration after hitting |
 | Life Steal | Scalar | `0.0` | The fraction of damage dealt converted to healing for the attacker | 
 
-# Parry 🤺
+## Parry 🤺
 
 | Stat | Type | Default | Description |
 | --- | --- | --- | --- |
