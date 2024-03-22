@@ -245,3 +245,75 @@ See [Foods](https://github.com/Athlaeos/ValhallaMMO/wiki/Foods-%F0%9F%A5%AA)
 | Stat | Type | Default | Description |
 | --- | --- | --- | --- |
 | Butchery Drops | Scalar | `1.0` | Multiplies butchery drops | 
+| Farming Drops | Scalar | `1.0` | Multiplies farming drops | 
+| Farming Luck | Value | `0.0` | Additional luck for custom farming drops if they're affected by luck |
+| Farming EXP | Scalar | `1.0` | Multiplies Farming Skill EXP | 
+
+## Mining ⛏
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Mining Drops | Scalar | `0.7` | Multiplies mining drops |
+| Mining Luck | Value | `0.0` | Additional luck for custom mining drops if they're affected by luck |
+| Blasting Drops | Scalar | `1.0` | Multiplies drops for blocks broken by TNT |
+| Blasting Luck | Value | `0.0` | Additional luck for custom blasting drops if they're affected by luck |
+| Mining EXP | Scalar | `1.0` | Multiplies Mining Skill EXP |
+
+## Digging ⚒
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Digging Drops | Scalar | `1.0` | Multiplies digging drops |
+| Digging Luck | Value | `0.0` | Additional luck for custom digging drops, granting a rare chance to drop metal nuggets, diamonds, bones, and others |
+| Archaeology Luck | Value | `0.0` | Additional luck for custom archaeology drops if they're affected by luck |
+| Digging EXP | Scalar | `1.0` | Multiplies Digging Skill EXP |
+
+## Woodcutting 🪓
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Woodcutting Drops | Scalar | `1.0` | Multiplies woodcutting drops |
+| Woodcutting Luch | Value | `0.0` | Additional luck for custom woodcutting drops, which currently just means you sometimes get golden apples or crystal apples from leaves |
+| Woodcutting EXP | Scalar | `1.0` | Multiplies Woodcutting Skill EXP |
+
+
+## Fishing 🎣
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Fishing EXP | Scalar | `1.0` | Multiplies Fishing Skill EXP |
+
+
+## Archery 🏹
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Archery EXP | Scalar | `1.0` | Multiplies Archery Skill EXP |
+
+
+## Light Armor ⚔
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Light Armor EXP | Scalar | `1.0` | Multiplies Light Armor Skill EXP |
+
+
+## Heavy Armor ⚒
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Heavy Armor EXP | Scalar | `1.0` | Multiplies Heavy Armor Skill EXP |
+
+
+## Light Weapons ⚔
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Light Weapons EXP | Scalar | `1.0` | Multiplies Light Weapons Skill EXP |
+
+
+## Heavy Weapons ⚒
+
+| Stat | Type | Default | Description |
+| --- | --- | --- | --- |
+| Heavy Weapons EXP | Scalar | `1.0` | Multiplies Heavy Weapons Skill EXP |
