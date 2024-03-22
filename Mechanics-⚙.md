@@ -1,6 +1,7 @@
 All (or most) of ValhallaMMO's mechanics laid out. If there's any missing you'd like to know about, let me know!
 
 ## Luck 🍀
+Effectiveness defined in [config.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/config.yml)<br>
 Luck got an overhaul with the plugin!
 
 Each point of luck you have grants you *1 re-roll* with most things related to RNG for a favorable outcome.<br>
@@ -24,6 +25,17 @@ For negative luck, the chance for success is (chance<sup>luck</sup> )<br>
 For positive luck, the chance for success if (1 - (1 - chance)<sup>luck</sup> )
 
 To see which stats are affected by luck, check the [stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats) page
+
+***
+
+## Bleeding 🩸
+Tick rates defined in [config.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/config.yml)
+
+Bleeding is a status effect that may be inflicted. It has a **Chance to inflict**, **Duration**, and **Tick Damage**. <br>
+When bleeding is inflicted it deals **Tick Damage** amount of damage every 40 ticks. Bleeding damage ignores armor.
+
+When bleeding is inflicted while a target is already bleeding, the duration is refreshed and the tick rate speeds up by 5 ticks, up to 4 times. <br>
+So if bleeding is inflicted 5 times in a short enough time, the victim will bleed twice as fast. 
 
 ***
 
