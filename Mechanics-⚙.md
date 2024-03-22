@@ -26,6 +26,8 @@ For positive luck, the chance for success if (1 - (1 - chance)<sup>luck</sup> )
 
 To see which stats are affected by luck, check the [stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats) page
 
+Due to how much effect it has on various parts of the game, Luck is one of the most powerful stats to get
+
 ***
 
 ## Bleeding 🩸
