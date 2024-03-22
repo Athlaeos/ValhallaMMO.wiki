@@ -44,6 +44,14 @@ So if bleeding is inflicted 5 times in a short enough time, the victim will blee
 ## Mob Stats 🧟‍♂️
 Defined in [mob_stats.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/mob_stats.yml)
 
+**Radiant Damage**<br>
+Can be seen as "Smite" damage, though the Smite enchantment does not deal radiant damage.<br>
+Deals 2x damage against undead and 1.5x damage to nether mobs, but 0x damage to everything else.
+
+**Necrotic Damage**<br>
+The "Wither" debuff now deals necrotic damage.<br>
+Deals 1x damage against everything, except 0.5x damage to nether mobs and 0x damage to undead.
+
 **Scaling**<br>
 Spawned mobs scale with the level of the average of all surrounding players. They're given a level up to 5 levels away from the local average.<br>
 Mobs gain increased stats based on their given level.<br>
