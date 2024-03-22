@@ -1,6 +1,33 @@
 All (or most) of ValhallaMMO's mechanics laid out. If there's any missing you'd like to know about, let me know!
 
-### Mob Stats 🧟‍♀️
+## Luck 🍀
+Luck got an overhaul with the plugin!
+
+Each point of luck you have grants you *1 re-roll* with most things related to RNG for a favorable outcome.<br>
+For example, if you fail a 20% chance to critically hit, you get another 20% chance to do it again!<br>
+The opposite, however, is also true. Where negative luck means if you succeed you get 1 re-roll in favor of a negative outcome.
+| -2 Luck | -1 Luck | Base Chance | 1 Luck | 2 Luck |
+| --- | --- | --- | --- | --- |
+| ***0.0125%*** | ***0.25%*** | 5% | 9.7% | 14.2% | 
+| ***0.1%*** | ***1%*** | 10% | 19% | 27.1% | 
+| ***0.33%*** | ***2.25%*** | 15% | 27.7% | 38.5% | 
+| ***0.8%*** | ***4%*** | 20% | 36% | 48.8% | 
+| ***2.7%*** | ***9%*** | 30% | 51% | 65.7% | 
+| ***6.4%*** | ***16%*** | 40% | 64% | 74.4% | 
+| ***12.5%*** | ***25%*** | 50% | 75% | 87.5% | 
+| ***21.6%*** | ***36%*** | 60% | 84% | 93.6% | 
+| ***34.4%*** | ***49%*** | 70% | 91% | 97.3% | 
+| ***51.2%*** | ***64%*** | 80% | 96% | 99.2% | 
+| ***72.9%*** | ***81%*** | 90% | 99% | 99.9% | 
+
+For negative luck, the chance for success is (chance<sup>luck</sup> )<br>
+For positive luck, the chance for success if (1 - (1 - chance)<sup>luck</sup> )
+
+To see which stats are affected by luck, check the [stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats) page
+
+***
+
+## Mob Stats 🧟‍♀️
 Defined in [mob_stats.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/mob_stats.yml)
 
 First some custom damage types and their effectiveness
@@ -30,10 +57,28 @@ Additional Scalings
 | Mob Type | Stat | Scaling | Description |
 | --- | --- | --- | --- |
 | Zombie<br>(and related) | Fire Resistance<br>Poison Resistance<br>Bleeding Resistance | `-0.5`<br>`0.5`<br>`0.5` | +50% Fire Damage Taken<br>-50%Poison Damage Taken<br>-50% Bleeding Damage Taken |
+| Drowned<br>(inherits Zombie stats) | Fire Resistance | `0` | No weakness to fire |
+| Husk<br>(inherits Zombie stats) | Fire Resistance | `0.3` | -30% Fire Damage Taken |
+| Skeleton | Fire Resistance<br>Melee Resistance<br>Explosion Resistance<br>Falling Resistance<br>Poison Resistance<br>Bleeding Resistance | `-1`<br>`-0.5`<br>`-1`<br>`-1`<br>`1`<br>`1` | +100% Fire Damage Taken<br>+50% Melee Damage Taken<br>+100% Explosion Damage Taken<br>+100% Fall Damage Taken<br>Immune to Poison Damage<br>Immune to Bleeding Damage |
+| Wither Skeleton | Poison Resistance<br>Bleeding Resistance | `1`<br>`1` | Immune to Poison Damage<br>Immune to Bleeding Damage |
+| Spider | Poison Resistance | `0.5` | -50% Poison Damage Taken |
+| Cave Spider | Poison Resistance<br>Melee Resistance | `1`<br>`-0.5` | Immune to Poison Damage<br>+50% Melee Damage Taken |
+
+Bosses gain increased level and stat scalings<br>
+(Yes, I'm aware some of these mobs are not officially bosses)
+| Boss Type | Stat | Scaling | Description |
+| --- | --- | --- | --- |
+| Ender Dragon | Level<br>Health<br>Projectile Resistance<br>Fire Resistance<br>Poison Resistance<br>Magic Resistance<br>Armor Penetration (%) | `2 * level`<br>`0.015 * level`<br>`0.5`<br>`1`<br>`0.7`<br>`0.7`<br>`0.5` | Double the local level<br>+300% HP at lv200<br>-50% Projectile Damage Taken<br>Immune to Fire Damage<br>-70% Poison Damage Taken<br>-70% Magic Damage Taken<br>50% Armor Ignored on attacks |
+| Warden | Level<br>Health<br>Projectile Resistance<br>Necrotic Resistance<br>Armor Penetration (%) | `1.25 * level`<br>`0.008 * level`<br>`0.5`<br>`0.5`<br>`0.75` | 1.25x the local level<br>+100% HP at lv125<br>-50% Projectile Damage Taken<br>-50% Necrotic Damage Taken<br>75% Armor Ignored on attacks |
+| Wither | Level<br>Health<br>Projectile Resistance<br>Fire Resistance<br>Poison Resistance<br>Bleeding Resistance<br>Explosion Resistance<br>Armor Penetration (%) | `1.25 * level`<br>`0.016 * level`<br>`0.5`<br>`1`<br>`1`<br>`1`<br>`1`<br>`0.5` | 1.25x the local level<br>+200% HP at lv125<br>-50% Projectile Damage Taken<br>Immune to fire damage<br>Immune to poison damage<br>Immune to bleeding damage<br>Immune to explosion damage<br>50% Armor Ignored on attacks |
+| Elder Guardian | Level<br>Health<br>Armor Penetration | `1.25 * level`<br>`0.008 * level`<br>`0.5` | 1.25x the local level<br>+100% HP at lv125<br>50% Armor Ignored on attacks |
+
+
+In exchange, leveled mobs drop extra EXP orbs according to `0.02 * level` (+200% dropped EXP orbs at lv100)
 
 ***
 
-### Damage 💥
+## Damage 💥
 Defined in [config.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/config.yml)
 
 Damage taken is defined by the following formula
