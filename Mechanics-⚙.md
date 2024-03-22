@@ -41,6 +41,9 @@ So if bleeding is inflicted 5 times in a short enough time, the victim will blee
 
 ***
 
+## Mob Stats 🧟‍♂️
+Defined in [mob_stats.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/mob_stats.yml)
+
 **Scaling**<br>
 Spawned mobs scale with the level of the average of all surrounding players. They're given a level up to 5 levels away from the local average.<br>
 Mobs gain increased stats based on their given level.<br>
