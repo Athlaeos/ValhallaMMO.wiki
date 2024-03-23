@@ -31,6 +31,7 @@ The Power skill mostly just offers generic stat improvements, such as Luck, Dama
 ***
 
 # Smithing 🛠
+See [Indepth Smithing](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Smithing)
 **Description**<br>
 Smithing is your proficiency in tool/armor making. The higher quality equipment you make, the better their properties.<br>
 These properties can include armor value, durability, damage, attack speed, and projectile velocity. Potentially others if your server has configured it so. 
