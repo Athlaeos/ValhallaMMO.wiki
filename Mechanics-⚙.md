@@ -1,5 +1,37 @@
 All (or most) of ValhallaMMO's mechanics laid out. If there's any missing you'd like to know about, let me know!
 
+## Custom Weapons 🗡
+**Rapiers** (light) <br>
+- 🟢 Very high attack speed
+- 🟢 High armor penetration
+- 🟢 High immunity reduction
+- 🔴 No knockback
+- 🔴 Very low damage
+
+**Daggers** (light) <br>
+- 🟢 High attack speed
+- 🟢 High critical strike chance 
+- 🔴 Low attack reach
+
+**Maces** (light) <br>
+- 🟢 Stun chance
+- 🟠 Deals (slightly lower) bludgeoning damage (good against armored targets)
+
+**Greataxes** (heavy) <br>
+- 🟢 Very high damage
+- 🟢 High critical strike chance
+- 🔴 Very low attack speed
+
+**Warhammers** (heavy) <br> 
+- 🟢 Stun chance
+- 🟠 Deals high bludgeoning damage
+- 🟠 High knockback
+
+**Spears** (heavy) <br>
+- 🟢 High attack reach
+- 🟢 Deals increased damage the faster you approach the target while attacking
+- 🔴 Low damage for a heavy weapon
+
 ## Luck 🍀
 Effectiveness defined in [config.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/config.yml)<br>
 Luck got an overhaul with the plugin!
