@@ -58,7 +58,7 @@ The item's neutral quality as mentioned above is an indicator when your crafted 
 | --- | --- | --- | 
 | Armor | 1-1.5x armor from `neutral`-300 quality |  |
 | Toughness | 1-2x toughness from `neutral`-300 quality |  |
-| Attack Damage | +0-4 damage from `neutral`-300 quality | For rapiers this is +0-2 and for greataxes this is +0-6 instead |
+| Attack Damage | +0-4 damage from `neutral`-300 quality | For rapiers this is +0-2 and for greataxes this is +0-6 instead. See [Custom Weapons](https://github.com/Athlaeos/ValhallaMMO/wiki/Mechanics-%E2%9A%99#custom-weapons-) |
 | Attack Speed | +0-0.2 attack speed from `neutral`-300 quality | For greataxes this is +0-0.1 instead, and rapiers have no attack speed scaling |
 | Dig Speed | +0-50% digging speed from `neutral`-300 quality |  |
 | Bludgeoning Damage | +0-3.5 damage from `neutral`-300 quality | For warhammers this is +0-4 instead |
