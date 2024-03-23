@@ -32,7 +32,7 @@ The quality tooltip is determined based on how much the item's quality differs f
 The 90-quality wooden pickaxe would be "Great", because +40 is more than 30 but less than 60. <br>
 For an item to be considered "Peerless" it needs to be at least 150 quality above its neutral quality, meaning that a Peerless wooden pickaxe is far less impressive than a Peerless netherite pickaxe as the wooden pickaxe only needs 200 quality whereas a netherite pickaxe needs 320. 
 
-## So, how do you gain Smithing quality?
+## How to gain Smithing quality
 Leveling up grants you `1.5` Smithing quality to your items, up to 150 at level 100.
 
 The Smithing skill tree (see /skills) has perks each granting `+50` quality to a specific material.
@@ -50,3 +50,16 @@ Leveling Woodcutting eventually grants you access to Crystal Apples, which give 
 If EnchantsSquared happens to be installed, it adds the "Forgemaster" enchantment which (at max level 3) grants another `+50` Smithing quality.
 
 That means you can accumulate a total of `450` Smithing quality assuming the default configuration. The plugin was balanced around 300 being the assumed max, so you can get some pretty overpowered stuff doing this. 
+
+## The impact of Smithing quality on items
+The item's neutral quality as mentioned above is an indicator when your crafted items do not receive buffs or debuffs for their quality. The only exception to this is netherite, which will have the same scaling as diamond equipment.
+
+| Stat | Scaling Description | Exceptions |
+| --- | --- | --- | 
+| Armor | 1-1.5x armor from `neutral`-300 quality |  |
+| Toughness | 1-2x toughness from `neutral`-300 quality |  |
+| Attack Damage | +0-4 damage from `neutral`-300 quality | For rapiers this is +0-2 and for greataxes this is +0-6 instead |
+| Attack Speed | +0-0.2 attack speed from `neutral`-300 quality | For greataxes this is +0-0.1 instead, and rapiers have no attack speed scaling |
+| Dig Speed | +0-50% digging speed from `neutral`-300 quality |  |
+| Bludgeoning Damage | +0-3.5 damage from `neutral`-300 quality | For warhammers this is +0-4 instead |
+| Knockback Resistance | 1-2x resistance from `neutral`-300 quality |  |
