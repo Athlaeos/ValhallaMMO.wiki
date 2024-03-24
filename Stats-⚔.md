@@ -140,7 +140,7 @@
 | Sprint Speed | Scalar | `1.0` | Multiplies sprinting speed |
 | Dig Speed | Scalar | `1.0` | Multiplies block breaking speed | 
 | Fishing Luck | Value | `0.0` | Increases luck while fishing | 
-| Fishing Speed | Scalar | `0.0` | Speeds up fishing. `speed = baseSpeed * (1 / 1 + value) |
+| Fishing Speed | Scalar | `0.0` | Speeds up fishing. `speed = baseSpeed * (1 / 1 + value)` |
 | Explosion Power | Scalar | `1.0` | Acts as a multiplier on TNT explosions lit off by you |
 
 ## Food 🥩
