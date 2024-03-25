@@ -24,18 +24,18 @@ Duration and amplifier ranges will always be from 0-300 quality.
 
 ## How to gain Alchemy quality
 
-Leveling up grants you 1.5 Alchemy quality to your potions, up to 150 at level 100.
+Leveling up grants you `1.5` Alchemy quality to your potions, up to `150` at level 100.
 
-The Alchemy skill tree (see /skills) has one perk granting +50 generic quality, and four perks each granting a total of +50 to beneficial potion quality and poison quality, adding up to +100 for buffs/debuffs.
+The Alchemy skill tree (see /skills) has one perk granting `+50` generic quality, and four perks each granting a total of `+50` to beneficial potion quality and poison quality, adding up to `+100` for buffs/debuffs.
 
 The only potion effect types *not* affected by buff/debuff quality are BAD_OMEN, SLOW_FALLING, and GLOWING, since they are neutral effects.
 
-So leveling to 100 alone grants you a total of 250 Alchemy quality, but there are ways to push past this.
+So leveling to 100 alone grants you a total of `250` Alchemy quality, but there are ways to push past this.
 
-You can reset Alchemy and enter NewGame+, granting you a permanent +50 quality per loop, for a total of +100 should you choose to do this twice.
+You can reset Alchemy and enter NewGame+, granting you a permanent `+50` quality per loop, for a total of +100 should you choose to do this twice.
 
-Leveling Woodcutting eventually grants you access to Crystal Apples, which give you +50 Alchemy quality (among other things) for 30 seconds when eaten.
+Leveling Woodcutting eventually grants you access to Crystal Apples, which give you `+50` Alchemy quality (among other things) for 30 seconds when eaten.
 
-If EnchantsSquared happens to be installed, it adds the "Alchemic Fortitude" enchantment which (at max level 3) grants another +50 Alchemy quality.
+If EnchantsSquared happens to be installed, it adds the "Alchemic Fortitude" enchantment which (at max level 3) grants another `+50` Alchemy quality.
 
-That means you can accumulate a total of 450 Alchemy quality assuming the default configuration. The plugin was balanced around 300 being the assumed max, so you can get some pretty overpowered potions doing this.
+That means you can accumulate a total of `450` Alchemy quality assuming the default configuration. The plugin was balanced around 300 being the assumed max, so you can get some pretty overpowered potions doing this.
