@@ -6,4 +6,6 @@
 
 # Admin Info
 
+### [Resource Pack](https://github.com/Athlaeos/ValhallaMMO/wiki/Default-Resource-Pack-%F0%9F%8E%A8)
+
 # API
