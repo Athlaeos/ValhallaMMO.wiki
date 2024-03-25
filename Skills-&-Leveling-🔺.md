@@ -85,6 +85,7 @@ Description: Converts a fraction of your damage into higher, elemental damage. T
 ***
 
 # Alchemy ⚗
+See [Indepth Alchemy](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Alchemy)<br><br><br>
 **Description**<br>
 Alchemy is your proficiency in potion brewing. The higher your skill in alchemy, the more powerful your potions are able to get. Using alchemy you can brew potions much stronger than what you can attain in vanilla.<br>
 The Lite configuration also offers two new potion recipes for two other vanilla potion effects: Health Boost and Haste.<br>
