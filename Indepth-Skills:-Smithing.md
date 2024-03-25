@@ -33,7 +33,7 @@ The 90-quality wooden pickaxe would be "Great", because +40 is more than 30 but 
 For an item to be considered "Peerless" it needs to be at least 150 quality above its neutral quality, meaning that a Peerless wooden pickaxe is far less impressive than a Peerless netherite pickaxe as the wooden pickaxe only needs 200 quality whereas a netherite pickaxe needs 320. 
 
 ## How to gain Smithing quality
-Leveling up grants you `1.5` Smithing quality to your items, up to 150 at level 100.
+Leveling up grants you `1.5` Smithing quality to your items, up to `150` at level 100.
 
 The Smithing skill tree (see /skills) has perks each granting `+50` quality to a specific material.
 
