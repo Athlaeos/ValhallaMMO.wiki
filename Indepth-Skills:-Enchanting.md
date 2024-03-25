@@ -16,24 +16,24 @@ At 120 quality all enchantments are back to vanilla strengths/
 | Frost Walker | `1/120 * quality - 1` | -1 | 120 |
 | Impaling | `2/120 * quality - 2` | -2 | 60 |
 | Knockback | `1/120 * quality - 1` | -1 | 120 |
-| Fortune | `2/120 * quality - 2` | -1 | 120 |
-| Looting | `2/120 * quality - 2` | -1 | 120 |
-| Loyalty | `2/120 * quality - 2` | -1 | 120 |
+| Fortune | `1/120 * quality - 1` | -1 | 120 |
+| Looting | `1/120 * quality - 1` | -1 | 120 |
+| Loyalty | `1/120 * quality - 1` | -1 | 120 |
 | Luck of the Sea | `2/120 * quality - 2` | -2 | 60 |
 | Lure | `2/120 * quality - 2` | -2 | 60 |
 | Respiration | `2/120 * quality - 2` | -2 | 60 |
 | Piercing | `2/120 * quality - 2` | -2 | 60 |
-| Protection | `2/120 * quality - 2` | -1 | 120 |
-| Projectile Protection | `2/120 * quality - 2` | -1 | 120 |
-| Blast Protection | `2/120 * quality - 2` | -1 | 120 |
-| Fire Protection | `2/120 * quality - 2` | -1 | 120 |
-| Feather Falling | `2/120 * quality - 2` | -1 | 120 |
-| Quick Charge | `2/120 * quality - 2` | -1 | 120 |
+| Protection | `1/120 * quality - 1` | -1 | 120 |
+| Projectile Protection | `1/120 * quality - 1` | -1 | 120 |
+| Blast Protection | `1/120 * quality - 1` | -1 | 120 |
+| Fire Protection | `1/120 * quality - 1` | -1 | 120 |
+| Feather Falling | `1/120 * quality - 1` | -1 | 120 |
+| Quick Charge | `1/120 * quality - 1` | -1 | 120 |
 | Riptide | `2/120 * quality - 2` | -2 | 60 |
-| Soul Speed | `2/120 * quality - 2` | -1 | 120 |
-| Sweeping Edge | `2/120 * quality - 2` | -1 | 120 |
-| Thorns | `2/120 * quality - 2` | -1 | 120 |
-| Swift Sneak | `2/120 * quality - 2` | -1 | 120 |
+| Soul Speed | `1/120 * quality - 1` | -1 | 120 |
+| Sweeping Edge | `1/120 * quality - 1` | -1 | 120 |
+| Thorns | `1/120 * quality - 1` | -1 | 120 |
+| Swift Sneak | `1/120 * quality - 1` | -1 | 120 |
 
 This means that when you first start playing, every efficiency enchantment you get for example will be 2 levels weaker than it would have been in vanilla, and every 60 enchanting quality you get afterwards will further increase your efficiency levels by 1. 
 
