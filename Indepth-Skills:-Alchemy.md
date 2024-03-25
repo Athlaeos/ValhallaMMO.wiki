@@ -10,8 +10,8 @@ Duration and amplifier ranges will always be from 0-300 quality.
 | Water Breathing 🤿 | `2:00-6:00` | `6:00-18:00` | N/A |  |
 | Night Vision 👁 | `2:00-6:00` | `6:00-18:00` | N/A |  |
 | Strength ⚔ | `I-II 1:30-4:00` | `I-II 4:00-12:00` | `II-IV 0:45-2:00` |  |
-| Haste ⛏ | `I-II 1:30-4:00` | `I-II 4:00-12:00` | `II-IV 0:45-2:00` | Non-Vanilla potion recipe<br>Nether Quartz + Awkward Potion |
-| Health Boost 💖 | `I-II 1:30-4:00` | `I-II 4:00-12:00` | `II-IV 0:45-2:00` | Non-Vanilla potion recipe<br>Sweet Berries + Awkward Potion |
+| Haste ⛏ | `I-II 1:30-4:00` | `I-II 4:00-12:00` | `II-IV 0:45-2:00` | Brewed with<br>- Nether Quartz<br>- Awkward Potion |
+| Health Boost 💖 | `I-II 1:30-4:00` | `I-II 4:00-12:00` | `II-IV 0:45-2:00` | Brewed with<br>- Sweet Berries<br>- Awkward Potion |
 | Invisibility 🕶 | `1:30-4:00` | `4:00-12:00` | N/A |  |
 | Slowness ❄ | `I-II 1:00-3:00` | `I-II 3:00-8:00` | N/A |  |
 | Weakness 🚬 | `I-II 1:00-2:00` | `I-II 1:30-4:30` | N/A |  |
