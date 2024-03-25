@@ -28,7 +28,7 @@ Leveling up grants you `1.5` Alchemy quality to your potions, up to `150` at lev
 
 The Alchemy skill tree (see /skills) has one perk granting `+50` generic quality, and four perks each granting a total of `+50` to beneficial potion quality and poison quality, adding up to `+100` for buffs/debuffs.
 
-The only potion effect types *not* affected by buff/debuff quality are BAD_OMEN, SLOW_FALLING, and GLOWING, since they are neutral effects.
+The only potion effect types *not* affected by buff/debuff quality are BAD_OMEN, SLOW_FALLING, and GLOWING, since they are neutral effects. Because of this, the max quality for these effects will be lower than the others.
 
 So leveling to 100 alone grants you a total of `250` Alchemy quality, but there are ways to push past this.
 
