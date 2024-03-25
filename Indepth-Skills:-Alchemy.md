@@ -39,3 +39,26 @@ Leveling Woodcutting eventually grants you access to Crystal Apples, which give 
 If EnchantsSquared happens to be installed, it adds the "Alchemic Fortitude" enchantment which (at max level 3) grants another `+50` Alchemy quality.
 
 That means you can accumulate a total of `450` Alchemy quality assuming the default configuration. The plugin was balanced around 300 being the assumed max, so you can get some pretty overpowered potions doing this.
+
+## Transmutation
+Transmutation is done by brewing Draught of Midas, which is brewed using a Nether Star + Awkward Potion.<br>
+It's a splash potion that changes block materials when thrown. It transmutes everything in a 2-block radius and only transmutes blocks that are touching air. 
+
+Reactions:<br>
+- `Oak Log > Birch Log > Spruce Log > Dark Oak Log > Jungle Log > Acacia Log > Oak Log` (same with planks, woods)
+- `Crimson Stem > Warped Stem > Crimson Stem`
+- `Stone > Copper Ore > Iron Ore`
+- `Redstone Block > Lapis Lazuli Block > Redstone Block`
+- `Brown Mushroom > Red Mushroom > Brown Mushroom`
+- `Crimson Fungus > Warped Fungus > Crimson Fungus`
+- `Wheat > Potatoes > Carrots > Beetroots > Wheat`
+- `Melon > Pumpkin > Melon`
+- `Dirt > Sand > Red Sand > Gravel > Clay > Dirt`
+- `Grass Block > Mycelium > Grass Block`
+- `Grass > Warped Roots > Crimson roots > Grass`
+- `Netherrack > Coarse Dirt > Netherrack`
+- `Cobblestone > Mossy Cobblestone > Cobblestone` 
+- `Obsidian > Crying Obsidian > Obsidian`
+- `Torch > Soul Torch > Torch`
+- `Copper Block > Iron Block > Gold Block` (same with ores and raw ore blocks)
+- `Emerald Block > Diamond Block > Emerald Block` (same with ores)
