@@ -57,6 +57,7 @@ Tinkering also grants more Smithing EXP based on the expensiveness of the ingred
 ***
 
 # Enchanting 🎇
+See [Indepth Enchanting](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Enchanting)<br><br><br>
 **Description**<br>
 Enchanting is your proficiency in... Enchanting. The higher your skill in enchanting, the higher enchantment levels you are able to achieve. Eventually your enchantments will break vanilla boundaries.
 
