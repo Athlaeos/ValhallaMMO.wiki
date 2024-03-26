@@ -56,4 +56,6 @@ Each button determines the properties of this recipe<br>
 `Writable book in purple outline` = Dynamic item modifier button. Dynamic item modifiers are functions which edit an item's properties. This is the backbone of ValhallaMMO's custom item modification system
 </details>
 
+### Brewing recipes
+
 
