@@ -1,3 +1,6 @@
+Welcome to the ValhallaMMO Wiki!<br>
+I'm still writing this wiki, more information will be posted as time goes on! The player section is more or less done, though
+
 # Player Info
 
 ### 🤺[Skills](https://github.com/Athlaeos/ValhallaMMO/wiki/Skills-&-Leveling-%F0%9F%94%BA)<br>
