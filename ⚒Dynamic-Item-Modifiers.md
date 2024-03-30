@@ -64,3 +64,20 @@ Modifiers may be applied on individual held items using `/val modify <modifier> 
 | `transform_chainmail` |  Changes the item's material to be that of chainmail, and resets its default stats accordingly | 
 | `transform_leather` |  Changes the item's material to be that of leather, and resets its default stats accordingly | 
 | `requirement_add_<skill>` | Adds a skill level requirement to the item. If the level requirement is not met, the item's stats will be greatly diminished |
+| `arrow_behavior_antigrav` | When applied on arrows, makes them antigravity | 
+| `arrow_behavior_dragonball` | When applied on arrows, turns them into a dragon fireball when shot |
+| `arrow_behavior_explosive` | When applied on arrows, makes them explode on hit | 
+| `arrow_behavior_very_explosive` | When applied on arrows, makes them explode several times on hit | 
+| `arrow_behavior_immunityvoid` | When applied on arrows, makes them remove immunity frames on hit | 
+| `arrow_behavior_incendiary` | When applied on arrows, makes them light an area on fire on hit | 
+| `arrow_behavior_largefireball` | When applied on arrows, turns them into a large fireball when shot | 
+| `arrow_behavior_lightning` | When applied on arrows, makes them spawn lightning on hit | 
+| `arrow_behavior_smallfireball` | When applied on arrows, turns them into a small fireball when shot | 
+| `arrow_behavior_teleportation` | When applied on arrows, makes them teleport the shooter to the hit location | 
+| `alchemy_tags_add` | Adds the given alchemy tags to the item. Alchemy tags may be used for condition checks or to add lore flavor text to the item |
+| `alchemy_tags_require` | Requires the item to have all or some of the given tags, otherwise the recipe is cancelled |
+| `alchemy_tags_forbid` | Requires the item to not have all or any of the given tags, otherwise the recipe is cancelled |
+| `alchemy_tags_remove` | Removes the given alchemy tags from the item |
+| `alchemy_tags_clear` | Removes all alchemy tags from the item |
+| `invert_potion_effects` | Converts the given potion effects found on the item into another potion effect |
+| `chocolate_milk_from_milk` | Converts milk to chocolate milk |
