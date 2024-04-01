@@ -101,10 +101,11 @@ Modifiers may be applied on individual held items using `/val modify <modifier> 
 
 
 ## Attributes
-Each attribute adds the following modifiers. See [Attributes](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%9B%A0Custom-Item-Attributes) for a list<br>
+Each attribute adds the following modifiers. See [Attributes](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%9B%A0Custom-Item-Attributes) for a list<br><br>
+\<attribute\> should be the attribute IN LOWER CASE <<not like this<br>
 | ID | Description |
 | --- | --- |
-| `attribute_add_<attribute>` | Adds the given attribute as default stat to the item |
+| `attribute_add_<attribute>` | Adds the given attribute as default stat to the item.  |
 | `attribute_remove_<attribute>` | Removes the given attribute from the item |
 | `attribute_scale_<attribute>` | Scales the given attribute according to one of the player's skills. Default value remains unchanged, only the actualized stat changes |
 
