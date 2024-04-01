@@ -12,5 +12,6 @@ I'm still writing this wiki, more information will be posted as time goes on! Th
 
 ### 🎨[Resource Pack](https://github.com/Athlaeos/ValhallaMMO/wiki/Default-Resource-Pack-%F0%9F%8E%A8)
 ### 🧰[Recipes Management](https://github.com/Athlaeos/ValhallaMMO/wiki/Making-custom-recipes)
+### 🛠[Dynamic Item Modifiers](https://github.com/Athlaeos/ValhallaMMO/wiki/%E2%9A%92Dynamic-Item-Modifiers)
 
 # API
