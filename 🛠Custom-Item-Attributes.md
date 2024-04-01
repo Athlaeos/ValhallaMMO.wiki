@@ -1,5 +1,7 @@
 The plugin adds a whole lot of custom attributes for items. Here they're listed
 
+For many of these stats it will be helpful to know what they do, which you can check out [Stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats-%E2%9A%94) for more info
+
 | ID | Type | Description |
 | --- | --- | --- |
 | `BOW_STRENGTH` | Scalar | Adds velocity to shot arrows. Works on bows and crossbows |
@@ -14,7 +16,7 @@ The plugin adds a whole lot of custom attributes for items. Here they're listed
 | `BLEED_DURATION` | Game Ticks | Affects bleeding duration of bleeds applied by you |
 | `CRIT_CHANCE` | Chance | Grants you a chance to inflict a critical hit |
 | `CRIT_DAMAGE` | Scalar | Affects the bonus damage of critical hits inflicted by you |
-| `ARMOR_PENETRATION_FLAT` | Value | Grants you armor penetration. See [Stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats-%E2%9A%94) for more info |
+| `ARMOR_PENETRATION_FLAT` | Value | Grants you armor penetration |
 | `LIGHT_ARMOR_PENETRATION_FLAT` | Value | Grants you light armor penetration |
 | `HEAVY_ARMOR_PENETRATION_FLAT` | Value | Grants you heavy armor penetration |
 | `ARMOR_PENETRATION_FRACTION` | Scalar | Grants you fractional armor penetration |
