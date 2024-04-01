@@ -79,7 +79,13 @@ Modifiers may be applied on individual held items using `/val modify <modifier> 
 | `alchemy_tags_forbid` | Requires the item to not have all or any of the given tags, otherwise the recipe is cancelled |
 | `alchemy_tags_remove` | Removes the given alchemy tags from the item |
 | `alchemy_tags_clear` | Removes all alchemy tags from the item |
-| `invert_potion_effects` | Converts the given potion effects found on the item into another potion effect |
+| `potion_type_forbid_<type>` | Forbids a specific potion type from being used. Valid types are `thick`, `awkward`, `water`, `mundane` |
+| `potion_type_require_<type>` | Requires a specific potion type to be used. Valid types are `thick`, `awkward`, `water`, `mundane` |
+| `potion_type_set` | Sets the potion type of the potion |
+| `transmutation_potion` | Converts the potion to Draught of Midas (See [Alchemy](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Alchemy)) |
+| `potion_amplifier_scale` | Scales the amplifier(s) of the potion's potion effects according to player skill |
+| `potion_duration_scale` | Scales the duration(s) of the potion's potion effects according to player skill |
+| `potion_effect_convert` | Converts the given potion effects found on the item into another potion effect |
 | `chocolate_milk_from_milk` | Converts milk to chocolate milk |
 | `reward_item` | Rewards the player with an item |
 | `reward_money` | Rewards the player with an amount of money |
