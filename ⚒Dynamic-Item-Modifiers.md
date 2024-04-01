@@ -110,7 +110,8 @@ Each attribute adds the following modifiers. See [Attributes](https://github.com
 | `attribute_scale_<attribute>` | Scales the given attribute according to one of the player's skills. Default value remains unchanged, only the actualized stat changes |
 
 ## Potion Effects
-Each potion effect adds the following modifiers. See [Potion Effects]() for a list<br>
+Each potion effect adds the following modifiers. See [Potion Effects]() for a list<br><br>
+\<effect\> should be the potion effect IN LOWER CASE <<not like this<br>
 | ID | Description |
 | --- | --- |
 | `potion_effect_add_<effect>` | Adds the given potion effect as default effect to the item |
