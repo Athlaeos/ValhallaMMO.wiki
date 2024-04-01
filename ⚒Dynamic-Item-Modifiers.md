@@ -81,3 +81,30 @@ Modifiers may be applied on individual held items using `/val modify <modifier> 
 | `alchemy_tags_clear` | Removes all alchemy tags from the item |
 | `invert_potion_effects` | Converts the given potion effects found on the item into another potion effect |
 | `chocolate_milk_from_milk` | Converts milk to chocolate milk |
+| `reward_item` | Rewards the player with an item |
+| `reward_money` | Rewards the player with an amount of money |
+| `reward_vanilla_experience` | Rewards the player with an amount of experience orbs |
+| `food_nullify_effects` | When applied to food, nullifies any potion effect it would normally give (e.g. Golden Apples, Rotten Flesh) |
+| `food_type` | Changes the food class of the item, overriding its hardcoded value. See [Foods](https://github.com/Athlaeos/ValhallaMMO/wiki/Foods-%F0%9F%A5%AA) |
+| `food_value` | Changes how many hunger points eating this food will restore |
+| `food_saturation` | Changes how many saturation points eating this food will restore |
+| `bait_power` | Adds a `bait power` tag to the item. When fishing this bait is consumed, and grants that catch fishing luck equal to the amount of bait power the item had (to be expanded upon in the future) |
+| `armor_set` | Sets an `armor set` tag to the item. Armor sets are defined in `/val armorsets`. When wearing a full set of armor with matching armor set tags the player receives stat buffs according to what's defined with the armor set |
+| `custom_durability_set` | Sets the custom max durability of the item (I don't think this needs to exist because a duplicate exists but here we are lol) |
+| `custom_durability_remove` | Removes any custom durability from the item |
+
+
+## Attributes
+Each attribute adds the following modifiers. See [Attributes]() for a list<br>
+| ID | Description |
+| --- | --- |
+| `attribute_add_<attribute>` | Adds the given attribute as default stat to the item |
+| `attribute_remove_<attribute>` | Removes the given attribute from the item |
+| `attribute_scale_<attribute>` | Scales the given attribute according to one of the player's skills. Default value remains unchanged, only the actualized stat changes |
+
+## Potion Effects
+Each potion effect adds the following modifiers. See [Potion Effects]() for a list<br>
+| ID | Description |
+| --- | --- |
+| `potion_effect_add_<effect>` | Adds the given potion effect as default effect to the item |
+| `permanent_effect_add_<effect>` | Permanent potion effects are effects that are repeatedly applied on the player, making them virtually permanent as long as the player possesses the item. Only registered for vanilla potion effects, as most custom potion effects have an attribute stat doing the same thing |
