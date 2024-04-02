@@ -49,6 +49,8 @@ For many of these stats it will be helpful to know what they do, which you can c
 | `FREEZING_RESISTANCE` | Scalar | Affects how much freezing damage you take |
 | `RADIANT_RESISTANCE` | Scalar | Affects how much radiant damage you take |
 | `NECROTIC_RESISTANCE` | Scalar | Affects how much necrotic damage you take |
+| `CRIT_CHANCE_RESISTANCE` | Scalar | When an enemy attacks you, their crit chance is multiplied according to your resistance to it (50% resistance is half crit chance, 100% resistance is crit immunity) |
+| `CRIT_DAMAGE_RESISTANCE` | Scalar | When an enemy attacks you with a critical hit, the bonus damage they get from this crit is multiplied according to your resistance to it. <br>Assume enemy has 50% crit damag (crits deal 150% damage), 50% resistance would reduce 150% damage to 125% damage and 100% resistance would reduce it to 100% (normal) damage |
 | `DODGE_CHANCE` | Chance | Grants you a chance to avoid damage completely | 
 | `HEALING_BONUS` | Scalar | Multiplies your health regeneration |
 | `FOOD_CONSUMPTION` | Scalar | When negative, decreases hunger loss. When positive, makes you hungrier |
@@ -80,3 +82,56 @@ For many of these stats it will be helpful to know what they do, which you can c
 | `DAMAGE_TAKEN` | Scalar | Affects how much damage you take. Behaves as a negative DAMAGE_RESISTANCE |
 | `REFLECT_CHANCE` | Chance | Grants you a chance to reflect damage taken back to the attacker |
 | `REFLECT_FRACTION` | Scalar | Affects how much of the damage you take is reflected back to the attacker, if REFLECT_CHANCE procs |
+| `GENERIC_LUCK` | Configurable | Vanilla luck attribute, affects RNG proc rates and loot drops |
+| `GENERIC_ARMOR` | Configurable | Vanilla armor attribute |
+| `GENERIC_ARMOR_TOUGHNESS` | Configurable | Vanilla armor toughness attribute |
+| `GENERIC_ATTACK_DAMAGE` | Configurable | Vanilla attack damage attribute |
+| `GENERIC_ATTACK_SPEED` | Configurable | Vanilla attack speed attribute |
+| `GENERIC_KNOCKBACK_RESISTANCE` | Configurable | Vanilla knockback resistance attribute |
+| `GENERIC_MAX_HEALTH` | Configurable | Vanilla max health attribute |
+| `GENERIC_MOVEMENT_SPEED` | Configurable | Vanilla movement speed attribute |
+| `GENERIC_SCALE` | Configurable | (1.20.5+) Vanilla scale attribute |
+| `GENERIC_BLOCK_INTERACTION_RANGE` | Configurable | (1.20.5+) Vanilla block reach attribute |
+| `GENERIC_STEP_HEIGHT` | Configurable | (1.20.5+) Vanilla step height attribute |
+| `GENERIC_GRAVITY` | Configurable | (1.21+) Vanilla gravity attribute |
+| `GENERIC_SAFE_FALL_DISTANCE` | Configurable | (1.21+) Vanilla safe fall distance attribute |
+| `GENERIC_FALL_DAMAGE_MULTIPLIER` | Configurable | (1.21+) Vanilla fall damage multiplier attribute. Virtually identical to fall damage resistance |
+| `SNEAK_MOVEMENT_SPEED_BONUS` | Scalar | Movement speed multiplier while sneaking |
+| `SPRINT_MOVEMENT_SPEED_BONUS` | Scalar | Movement speed multiplier while sprinting |
+| `DAMAGE_EXPLOSION` | Scalar | Multiplier for explosion damage dealt |
+| `DAMAGE_FIRE` | Scalar | Multiplier for fire damage dealt |
+| `DAMAGE_MAGIC` | Scalar | Multiplier for magic damage dealt |
+| `DAMAGE_POISON` | Scalar | Multiplier for poison damage dealt |
+| `DAMAGE_BLUDGEONING` | Scalar | Multiplier for bludgeoning damage dealt |
+| `DAMAGE_LIGHTNING` | Scalar | Multiplier for lightning damage dealt |
+| `DAMAGE_FREEZING` | Scalar | Multiplier for freezing damage dealt |
+| `DAMAGE_RADIANT` | Scalar | Multiplier for radiant damage dealt |
+| `DAMAGE_NECROTIC` | Scalar | Multiplier for necrotic damage dealt |
+| `COOKING_SPEED` | Scalar | Affects speed at which items are cooked in a furnace |
+| `JUMP_HEIGHT` | Scalar | Multiplier for jump height (does not work with negative value) |
+| `JUMPS` | Value | (Should be whole number) Allows you to multi-jump |
+| `EXTRA_EXPLOSION_DAMAGE` | Value | Applies extra explosion damage with attacks |
+| `EXTRA_FIRE_DAMAGE` | Value | Applies extra fire damage with attacks |
+| `EXTRA_MAGIC_DAMAGE` | Value | Applies extra magic damage with attacks |
+| `EXTRA_POISON_DAMAGE` | Value | Applies extra poison damage with attacks |
+| `EXTRA_BLUDGEONING_DAMAGE` | Value | Applies extra bludgeoning damage with attacks |
+| `EXTRA_LIGHTNING_DAMAGE` | Value | Applies extra lightning damage with attacks |
+| `EXTRA_FREEZING_DAMAGE` | Value | Applies extra freezing damage with attacks |
+| `EXTRA_RADIANT_DAMAGE` | Value | Applies extra radiant damage with attacks |
+| `EXTRA_NECROTIC_DAMAGE` | Value | Applies extra necrotic damage with attacks |
+| `DURABILITY_MULTIPLIER` | Scalar | When positive, provides a chance not to spend durability similar to how the Unbreaking enchantment works, effectively giving you the `value` more durability usage out of any item |
+| `ENTITY_DROPS` | Scalar | Multiplier for mob drops. Does not multiply everything, there's an item whitelist in config.yml |
+| `ENTITY_RARE_DROPS` | Value | Acts as additional luck to affect drops when killing mobs |
+| `LIGHT_ARMOR` | Value | Specifically grants light armor |
+| `HEAVY_ARMOR` | Value | Specifically grants heavy armor |
+| `LAPIS_SAVE_CHANCE` | Chance | Grants a chance to not spend lapis lazuli while enchanting |
+| `ENCHANTING_REFUND_CHANCE` | Chance | Grants a chance to have exp orbs refunded during enchanting |
+| `ENCHANTING_REFUND_FRACTION` | Scalar | Determines how much spent exp orbs are refunded during enchanting should Enchanting Refund Chance proc |
+| `LINGERING_DURATION_MULTIPLIER` | Scalar | Multiplies how long lingering potion clouds stay on the ground |
+| `LINGERING_RADIUS_MULTIPLIER` | Scalar | Multiplies the radius of lingering potion clouds. Radius also affects how many times it can be absorbed by entities |
+| `SPLASH_INTENSITY_MINIMUM` | Scalar | Adds(or subtracts) to the minimum intensity of potions depending on distance to potion |
+| `DIG_SPEED` | Scalar | Multiplies your digging speed |
+| `CROSSBOW_MAGAZINE` | Value | Adds to how many times a crossbow can be instantly reloaded consecutively |
+| `ATTACK_REACH_MULTIPLIER` | Value | Affects your melee attack reach |
+| `SHIELD_DISARMING` | Game Ticks | Affects for how long you'll be disabling a shielding target's shield for |
+| `LIFE_STEAL` | Scalar | Takes your damage dealt, multiplies it by your life steal value, and heals you for that amount |
