@@ -15,6 +15,8 @@ This difference may not immediately mean a whole lot to you, but it essentially 
 
 | Property | Description |
 | --- | --- |
+|  |  |
+| The following stats are all defined with numbers |  |
 | `spendableSkillPoints` | The amount of skill points the player has gotten to spend |
 | `spentSkillPoints` | The amount of skill points the player has spent, the amount the player actually has available will be `spendableSkillPoints - spentSkillPoints` |
 | `spendablePrestigePoints` | The amount of prestige points the player has gotten to spend |
@@ -22,7 +24,6 @@ This difference may not immediately mean a whole lot to you, but it essentially 
 | `redeemableLevelTokens` | The amount of "wild card" level tokens the player can redeem to get levels in any skill |
 | `redeemableExperience` | The amount of "wild card" experience tokens the player can redeem to get experience in any level |
 | `itemCounterLimit` | Arbitrary stat that can be used to apply conditions to items. View [Dynamic Item Modifiers](https://github.com/Athlaeos/ValhallaMMO/wiki/%E2%9A%92Dynamic-Item-Modifiers) (ctrl+f on "counter") |
-|  |  |
 | `allSkillEXPMultiplier` | Allows more or less skill EXP gain for all skills |
 | `healthBonus` | Max health |
 | `healthMultiplier` | Multiplier on max health |
@@ -35,6 +36,118 @@ This difference may not immediately mean a whole lot to you, but it essentially 
 | `armorMultiplierBonus` | Multiplier on armor |
 | `toughnessBonus` | Natural toughness (always applied without having to wear armor) |
 | `attackReachBonus` | Attack reach |
-| `
+| `attackReachMultiplier` | Multiplier on attack reach (includes base attack reach of 3) |
+| `blockReachBonus` | Block reach (1.20.5+) |
+| `stepHeightBonus` | Step height (1.20.5+) |
+| `scaleMultiplier` | Physical size multiplier (1.20.5+) |
+| `gravity` | Gravity multiplier (1.21+) |
+| `safeFallingDistance` | Safe falling distance (1.21+) |
+| `attackDamageBonus` | Base attack damage (adds damage to all melee attacks) |
+| `fireDamageBonus` | Fire damage added on attacks |
+| `explosionDamageBonus` | Explosion damage added on attacks |
+| `poisonDamageBonus` | Poison damage added on attacks |
+| `bludgeoningDamageBonus` | Bludgeoning damage added on attacks |
+| `magicDamageBonus` | Magic damage added on attacks |
+| `radiantDamageBonus` | Radiant damage added on attacks |
+| `necroticDamageBonus` | Necrotic damage added on attacks |
+| `freezingDamageBonus` | Freezing damage added on attacks |
+| `lightningDamageBonus` | Lightning damage added on attacks |
+| `powerAttackDamageMultiplier` | Power attack damage multiplier (attacking while falling) |
+| `powerAttackFraction` | Fraction of power attack damage dealt to all entities within the radius |
+| `powerAttackRadius` | Radius in which entities have to be to gain extra damage from power attacks |
+| `attackDamageMultiplier` | Multiplier to all damage dealt (including ranged) |
+| `meleeAttackDamageMultiplier` | Multiplier to melee damage dealt |
+| `rangedAttackDamageMultiplier` | Multiplier to all ranged damage dealt |
+| `unarmedAttackDamageMultiplier` | Multiplier to all melee unarmed damage dealt |
+| `magicDamageMultiplier` | Multiplier to all magic damage dealt |
+| `fireDamageMultiplier` | Multiplier to all fire damage dealt |
+| `poisonDamageMultiplier` | Multiplier to all poison damage dealt |
+| `bludgeoningDamageMultiplier` | Multiplier to all bludgeoning damage dealt |
+| `radiantDamageMultiplier` | Multiplier to all magic radiant dealt |
+| `necroticDamageMultiplier` | Multiplier to all magic necrotic dealt |
+| `freezingDamageMultiplier` | Multiplier to all magic freezing dealt |
+| `lightningDamageMultiplier` | Multiplier to all magic lightning dealt |
+| `explosionDamageMultiplier` | Multiplier to all magic explosion dealt |
+| `attackSpeedBonus` | Despite being called "bonus", this is an attack speed multiplier |
+| `attackKnockbackBonus` | Likewise, this is an attack knockback multiplier |
+| `luckBonus` | Luck |
+| `healthRegenerationBonus` | Health regeneration multiplier |
+| `hungerSaveChance` | Chance to not spend hunger |
+| `damageResistance` | Damage resistance |
+| `meleeResistance` | Melee damage resistance |
+| `projectileResistance` | Projectile damage resistance |
+| `fireResistance` | Fire damage resistance |
+| `bludgeoningResistance` | Bludgeoning damage resistance |
+| `explosionResistance` | Explosion damage resistance |
+| `magicResistance` | Magic damage resistance |
+| `poisonResistance` | Poison damage resistance |
+| `radiantResistance` | Radiant damage resistance |
+| `necroticResistance` | Necrotic damage resistance |
+| `freezingResistance` | Freezing damage resistance |
+| `lightningResistance` | Lightning damage resistance |
+| `fallDamageResistance` | Fall damage resistance |
+| `critChanceResistance` | Crit chance resistance (reduces chance for enemy to crit you) |
+| `critDamageResistance` | Crit damage resistance (reduces bonus damage from enemy on crit) |
+| `cooldownReduction` | Ability cooldown reduction |
+| `craftingTimeReduction` | Crafting time reduction for immersive recipes |
+| `cookingSpeedBonus` | Furnace(and all similar like campfires and blast furnace) cooking speed multiplier |
+| `immunityFrameBonus` | Immunity frames received when taking damage |
+| `immunityFrameMultiplier` | Multiplier to immunity frames received when taking damage |
+| `stunResistance` | Stun duration resistance |
+| `bleedResistance` | Bleed damage resistance |
+| `stunChance` | Chance to stun on attack |
+| `stunDurationBonus` | Duration of stun when applied on enemy |
+| `critChance` | Chance to inflict critical hit on attack |
+| `critDamage` | Damage multiplier of critical hits |
+| `bleedChance` | Chance to inflict bleeding on attack |
+| `bleedDamage` | Damage dealt by bleed ticks |
+| `bleedDuration` | Duration of bleeding when applied on enemy |
+| `durabilityMultiplier` | Multiplier to effective durability on all equipment |
+| `entityDropMultiplier` | Drop multiplier when killing mobs (item whitelist defined in config.yml) |
+| `entityRareDropMultiplier` | Acts as luck to affect drops when killing mobs |
+| `dodgeChance` | Chance to avoid damage completely |
+| `reflectChance` | Chance to reflect damage back to attacker |
+| `reflectFraction` | Fraction of damage reflected back to attacker when `reflectChance` procs |
+| `jumpHeightBonus` | Jump height multiplier |
+| `jumpBonus` | Multi-jumps |
+| `crossbowMagazine` | Max amount of times a crossbow can be instantly reloaded if "ammo save chance" procs multiple times |
+| `parryEffectiveDuration` | Duration for parry in which an attack can be successfully parried |
+| `parryVulnerableDuration` | Duration for parry in which an attack will debuff you if the effectiveness duration is expired |
+| `parryEnemyDebuffDuration` | Duration of debuff applied to enemies when successfully parrying one of their attacks |
+| `parrySelfDebuffDuration` | Duration of debuff applied to you when you fail a parry |
+| `parryCooldown` | Cooldown of parry after having attempted it |
+| `parryCooldownSuccessReduction` | Cooldown reduced off of the parry cooldown if having successfully parried an attack |
+| `parryDamageReduction` | Damage reduction of successfully parried attacks |
+| `shieldDisarming` | Duration to disable shields for after hitting shielded enemies |
+| `lifeSteal` | Multiplier of damage dealt returned as healing for the attacker |
+| `dismountChance` | Chance to forcefully dismount an enemy riding something |
+| `foodBonusVegetable` | Food multiplier for vegetables (see [Foods](https://github.com/Athlaeos/ValhallaMMO/wiki/Foods-%F0%9F%A5%AA) |
+| `foodBonusSeasoning` | Food multiplier for seasonings |
+| `foodBonusAlcoholic` | Food multiplier for alcoholic foods |
+| `foodBonusBeverage` | Food multiplier for beverages |
+| `foodBonusSpoiled` | Food multiplier for spoiled foods |
+| `foodBonusSeafood` | Food multiplier for seafood |
+| `foodBonusMagical` | Food multiplier for magical foods |
+| `foodBonusSweet` | Food multiplier for sweets |
+| `foodBonusGrain` | Food multiplier for grain-based foods |
+| `foodBonusFruit` | Food multiplier for fruits |
+| `foodBonusNuts` | Food multiplier for nuts |
+| `foodBonusDairy` | Food multiplier for dairy products |
+| `foodBonusMeat` | Food multiplier for meats |
+| `foodBonusFats` | Food multiplier for fats |
+|  |  |
+| The following stats are defined with booleans (true/false) |  |
+| `badFoodImmune` | Whether you are immune to spoiled foods or not (rotten flesh, poisonous potato, etc.) |
+| `miningAffinityWater` | Whether you can mine blocks at regular speeds while in water |
+| `miningAffinityAir` | Whether you can mine blocks at regular speeds while not on ground |
+|  |  |
+| The following stats are defined with strings (phrases, words) | When they can't be granted as a list directly (such as through commands) strings are to be separated with `;` |
+| `unlockedPerks` | The perks the player has unlocked |
+| `fakeUnlockedPerks` | Any perk listed here will appear unlocked, but without any actual benefit |
+| `permanentlyLockedPerks` | Any perk listed here will not be unlockable to the player |
+| `unlockedRecipes` | For recipes that aren't "unlocked for everyone", they must be here to be craftable |
+| `unlockedBlockConversions` | "block interact conversions" unlocked |
+| `permanentPotionEffects` | Any potion effect listed here will be permanently and repeatedly applied to the player. Effects must be listed as POTIONEFFECT:AMPLIFIER, such as INCREASE_DAMAGE:2 for Strength III |
+
 
 </details>
