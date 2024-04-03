@@ -4,7 +4,8 @@ ValhallaMMO features a lot of placeholders. Many of them are generated automatic
 Each stat in each profile is converted to a placeholder with the following format:<br>
 `%<profiletype>_<stat>%`<br>
 Where \<profiletype\> is usually the `name of the profile + "profile"` with all underscores removed, such as `smithingprofile` or `lightweaponsprofile`.<br>
-\<stat\> is going to be one of the stats the profile possesses, in lowercase, listed [here](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%A4%B8%E2%80%8D%E2%99%82%EF%B8%8FPlayer-Attributes). 
+\<stat\> is going to be one of the stats the profile possesses, in lowercase, listed [here](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%A4%B8%E2%80%8D%E2%99%82%EF%B8%8FPlayer-Attributes). <br>
+Alternatively, you can use `/<skill>` ingame (such as /smithing) to view a complete list of these same stats you can use
  
 Each profile also has `%<profiletype>_next_level%` and `%<profiletype>_next_level_exp%`. 
 
