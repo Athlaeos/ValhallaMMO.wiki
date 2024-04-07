@@ -73,6 +73,14 @@ So if bleeding is inflicted 5 times in a short enough time, the victim will blee
 
 ***
 
+## Parrying 🤺
+Parrying is an active ability unlocked as one of the perks in the Light Weapons skill. It is activated by using `right-click` while holding a (light) weapon. <br>
+For a short time after activation, if you get hit by a melee or ranged attack you'll deflect this attack, take reduced damage, and debuff the enemy for having successfully parried their attack (unless ranged).<br>
+These debuffs by default include slowness, weakness, and reduced armor.<br>
+However, if you get hit shortly after said duration, you are debuffed instead.
+
+***
+
 ## Mob Stats 🧟‍♂️
 Defined in [mob_stats.yml](https://github.com/Athlaeos/ValhallaMMO/blob/master/core/src/main/resources/mob_stats.yml)
 
