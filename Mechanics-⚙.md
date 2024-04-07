@@ -56,7 +56,7 @@ The opposite, however, is also true. Where negative luck means if you succeed yo
 For negative luck, the chance for success is (chance<sup>luck</sup> )<br>
 For positive luck, the chance for success if (1 - (1 - chance)<sup>luck</sup> )
 
-To see which stats are affected by luck, check the [stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats-%E2%9A%94) page
+To see which stats are affected by luck, check the [stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats-%E2%9A%94) page (look for 🍀)
 
 Due to how much effect it has on various parts of the game, Luck is one of the most powerful stats to get
 
