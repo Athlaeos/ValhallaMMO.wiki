@@ -13,6 +13,8 @@ Each profile also has `%<profiletype>_next_level%` and `%<profiletype>_next_leve
 The `%stat_source_<stat>%` placeholder can be used to grab the *total* value of any stat. Stats are in lowercase but do *not* have their underscores removed. Usable stats are listed in [System Stats]()
 
 ## Rigid Placeholders
+Predefined hardcoded placeholders.
+
 - `%skillpoints%` Shows how many usable skill points the player has
 - `%prestigepoints%` Shows how many usable prestige points the player has
 - `%difficulty_regional%` Shows the calculated area difficulty, the level mobs will be when they spawn near you. Rounded to 1 decimal
