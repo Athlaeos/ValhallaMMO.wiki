@@ -1,5 +1,5 @@
 | Stat | Type | Default | Description |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | `GLOBAL_EXP_GAIN` | Scalar | `1.0` | Skill experience multiplier |
 | `ARMOR_TOTAL` | Value | `0.0` | Total armor value, after all multiplication bonuses. Any value added to this is ignored by multipliers |
 | `TOTAL_LIGHT_ARMOR` | Value | `0.0` | Total light armor, after multiplication bonuses. Any value added to this is ignored by multipliers |
