@@ -1,3 +1,5 @@
+System stats are ValhallaMMO's way of collecting stats from players and entities. These are the stat sources that can be used in party buffs, ValhallaRaces, other ValhallaMMO addons, etc. 
+
 | Stat | Type | Default | Description |
 | --- | --- | --- | --- |
 | `GLOBAL_EXP_GAIN` | Scalar | `1.0` | Skill experience multiplier |
