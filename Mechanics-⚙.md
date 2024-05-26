@@ -170,3 +170,21 @@ The damage you take after all those calculations is then further reduced by your
 
 ***
 
+## Anti-Cheese 🧀 (Farms nerfed)
+Sorry, but farms are nerfed! Certain skills can be abused way too much with certain easy to build farms, so the following countermeasures are put in place to reduce or remove their effectiveness. 
+
+***
+
+**Enchanting** 🎇 <br>
+- Killing one of **(Enderman, Guardian, Zombified Piglin)** will increase a tally counter for you.
+- If this tally counter is above 10, your next enchantment will reward you with 80% less experience. 
+- Each enchantment attempt will reduce the tally counter by 10.
+You can still get experience levels from these farms and get powerful enchantments regardless, but grinding your enchanting skill this way is much less effective.
+
+**Combat Skills** ⚔<br>
+Includes Light/Heavy Weapons, Light/Heavy Armor, and Archery.<br>
+- Killing any entity within a chunk increases a tally counter for that chunk.
+- If this tally counter reaches 20, any experience gained in that chunk is reduced by 95% for these skills.
+Meaning any stationary farm will not be good to grind combat levels with. Keep moving!
+
+
