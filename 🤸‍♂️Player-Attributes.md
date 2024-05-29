@@ -10,6 +10,17 @@ This difference may not immediately mean a whole lot to you, but it essentially 
 - You can reward players with permanent stats independent from their skill progression, these will not go away unless you reset their permanent stats specifically.
 
 ## Profiles
+Each profile regardless of type has access to the following stats: <br>
+| Property | Description |
+| --- | --- |
+|  |  |
+| `level` | The player's level |
+| `exp` | The player's EXP progress on the current level |
+| `exp_total` | The player's total EXP |
+| `newGamePlus` | The player's new game plus level |
+| `maxAllowedLevel` | The maximum level the player is allowed to be, is 32767 by default |
+
+
 <details>
 <summary>Power</summary>
 
@@ -147,7 +158,56 @@ This difference may not immediately mean a whole lot to you, but it essentially 
 | `permanentlyLockedPerks` | Any perk listed here will not be unlockable to the player |
 | `unlockedRecipes` | For recipes that aren't "unlocked for everyone", they must be here to be craftable |
 | `unlockedBlockConversions` | "block interact conversions" unlocked |
-| `permanentPotionEffects` | Any potion effect listed here will be permanently and repeatedly applied to the player. Effects must be listed as POTIONEFFECT:AMPLIFIER, such as INCREASE_DAMAGE:2 for Strength III |
+| `permanentPotionEffects` | Any potion effect listed here will be permanently and repeatedly applied to the player. Effects must be listed as POTIONEFFECT:AMPLIFIER, such as STRENGTH:2 for Strength III |
 
+
+</details>
+
+<details>
+<summary>Smithing</summary>
+
+| Property | Description |
+| --- | --- |
+| The following stats are all defined with numbers |  |
+| `genericCraftingSkill` | Crafting skill for every material |
+| `bowCraftingSkill` | Crafting skill for bows only |
+| `crossbowCraftingSkill` | Crafting skill for crossbows only |
+| `woodCraftingSkill` | Crafting skill for wooden items only |
+| `leatherCraftingSkill` | etc. |
+| `stoneCraftingSkill` |  |
+| `chainCraftingSkill` |  |
+| `goldCraftingSkill` |  |
+| `ironCraftingSkill` |  |
+| `diamondCraftingSkill` |  |
+| `netheriteCraftingSkill` |  |
+| `prismarineCraftingSkill` |  |
+| `endericCraftingSkill` |  |
+| `genericCraftingSkillFractionBonus` | Multiplier for all crafting skill. Default 1.0 |
+| `bowCraftingSkillFractionBonus` | Multiplier for crafting skill when crafting bows. Default 1.0 |
+| `crossbowCraftingSkillFractionBonus` | Multiplier for crafting skill when crafting crossbows. Default 1.0 |
+| `woodCraftingSkillFractionBonus` | Multiplier for crafting skill when crafting wooden items. Default 1.0 |
+| `leatherCraftingSkillFractionBonus` | etc. |
+| `stoneCraftingSkillFractionBonus` |  |
+| `chainCraftingSkillFractionBonus` |  |
+| `goldCraftingSkillFractionBonus` |  |
+| `ironCraftingSkillFractionBonus` |  |
+| `diamondCraftingSkillFractionBonus` |  |
+| `netheriteCraftingSkillFractionBonus` |  |
+| `prismarineCraftingSkillFractionBonus` |  |
+| `endericCraftingSkillFractionBonus` |  |
+|  |  |
+| `genericEXPMultiplier` | Smithing EXP Multiplier when crafting anything. Default 1.0 |
+| `bowEXPMultiplier` | Smithing EXP Multiplier when crafting bows. Default 1.0 |
+| `crossbowEXPMultiplier` | Smithing EXP Multiplier when crafting crossbows. Default 1.0 |
+| `woodEXPMultiplier` | Smithing EXP Multiplier when crafting wooden items. Default 1.0 |
+| `leatherEXPMultiplier` | etc. |
+| `stoneEXPMultiplier` |  |
+| `chainEXPMultiplier` |  |
+| `goldEXPMultiplier` |  |
+| `ironEXPMultiplier` |  |
+| `diamondEXPMultiplier` |  |
+| `netheriteEXPMultiplier` |  |
+| `prismarineEXPMultiplier` |  |
+| `endericEXPMultiplier` |  |
 
 </details>
