@@ -211,3 +211,57 @@ Each profile regardless of type has access to the following stats: <br>
 | `endericEXPMultiplier` |  |
 
 </details>
+
+
+<details>
+<summary>Enchanting</summary>
+
+| Property | Description |
+| --- | --- |
+| The following stats are all defined with numbers |  |
+| `enchantingSkill` | Enchanting skill, influences how much enchantment levels are increased/decreased while enchanting |
+| `anvilSkill` | Anvil skill, influences the max allowed level enchantments are allowed to reach (uses same scaling as enchantment scaling) |
+| `enchantingSkillFractionBonus` | Multiplier of enchanting skill. Default 1.0 |
+| `anvilSkillFractionBonus` | Multiplier of anvil skill. Default 1.0 |
+| `enchantmentAmplificationChance` | Chance for enchantments to be affected by custom scaling during enchanting. 1.0(100%) by default |
+| `lapisSaveChance` | Chance for lapis lazuli to not be consumed during enchanting |
+| `essenceRefundChance` | Chance for exp orbs to have reduced consumption while enchanting |
+| `essenceRefundFraction` | Fraction of exp orbs reduced in consumption while enchanting if `essenceRefundChance` procs |
+| `essenceMultiplier` | Multiplier of exp orbs gained |
+| `passiveElementalDamageConversion` | Fraction of damage dealt converted to elemental damage with elemental blade inactive. Elemental blade is a passive/active ability that converts damage to different damage types |
+| `activeElementalDamageConversion` | Fraction of damage dealt converted to elemental damage with elemental blade active. Each hit will cost some amount of exp orbs |
+| `activeElementalDamageMultiplier` | Multiplier applied to the converted damage with elemental blade active |
+| `essenceCostPerHit` | Amount of exp orbs consumed per hit while elemental blade is active |
+|  |  |
+| `levelBonusSharpness` | How many extra levels you get for the Sharpness enchantment while enchanting. For example, +2 would turn Sharpness III into Sharpness V |
+| `levelBonusSmite` | How many extra levels you get for the Smite enchantment while enchanting |
+| `levelBonusBOA` | etc. (Bane of Arthropods) |
+| `levelBonusFortune` |  |
+| `levelBonusEfficiency` |  |
+| `levelBonusKnockback` |  |
+| `levelBonusLooting` |  |
+| `levelBonusUnbreaking` |  |
+| `levelBonusFireAspect` |  |
+| `levelBonusPower` |  |
+| `levelBonusBlastProtection` |  |
+| `levelBonusFeatherFalling` |  |
+| `levelBonusFireProtection` |  |
+| `levelBonusProjectileProtection` |  |
+| `levelBonusProtection` |  |
+| `levelBonusSoulSpeed` |  |
+| `levelBonusThorns` |  |
+| `levelBonusLure` |  |
+| `levelBonusLoTS` | (Luck of the Sea) |
+| `levelBonusImpaling` |  |
+| `levelBonusSwiftSneak` |  |
+|  |  |
+| `levelBonusGenericDefensive` | How many extra levels you get for any defensive enchantment while enchanting. Defensive enchantments are for example Protection, Feather Falling, Blast Protection |
+| `levelBonusGenericOffensive` | How many extra levels you get for any offensive enchantment while enchanting. Offensive enchantments are for example Sharpness, Fire Aspect, Knockback, Power |
+| `levelBonusGenericUtility` | How many extra levels you get for any utility enchantment while enchanting. Utility enchantments are basically every enchantment that aren't offensive or defensive, like Silk Touch or Fortune |
+|  |  |
+| `enchantingEXPMultiplier` | Enchanting EXP Multiplier when enchanting anything. Default 1.0 |
+|  |  |
+| The following stat is defined with strings (phrases, words) |  |
+| `elementalDamageTypes` | The damage types elemental blade will convert some damage dealt into. If multiple damage types are given, the converted damage is divided between them. Valid damage types are for example FREEZING, LIGHTNING, MAGIC, NECROTIC, BLUDGEONING, FIRE |
+
+</details>
