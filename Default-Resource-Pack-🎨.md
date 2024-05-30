@@ -1,4 +1,4 @@
-Updated on 2/2/2024
+Updated on 25/05/2024
 
 [ValhallaMMO.zip](https://github.com/Athlaeos/ValhallaMMO/files/15434000/ValhallaMMO.zip)
 
