@@ -9,6 +9,8 @@ This difference may not immediately mean a whole lot to you, but it essentially 
 - You can change the stats given by skills in their progression files without having to reset the player, since these stats are recalculated for them the next time they join.
 - You can reward players with permanent stats independent from their skill progression, these will not go away unless you reset their permanent stats specifically.
 
+These attributes are changed using perk rewards, which may be executed through progression configs as perk unlocks or through commands using `/val reward`
+
 ## Profiles
 Each profile regardless of type has access to the following stats: <br>
 | Property | Description |
