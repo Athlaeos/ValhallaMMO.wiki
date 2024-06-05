@@ -170,6 +170,7 @@ Each profile regardless of type has access to the following stats: <br>
 
 | Property | Description |
 | --- | --- |
+|  |  |
 | The following stats are all defined with numbers |  |
 | `genericCraftingSkill` | Crafting skill for every material |
 | `bowCraftingSkill` | Crafting skill for bows only |
@@ -220,6 +221,7 @@ Each profile regardless of type has access to the following stats: <br>
 
 | Property | Description |
 | --- | --- |
+|  |  |
 | The following stats are all defined with numbers |  |
 | `enchantingSkill` | Enchanting skill, influences how much enchantment levels are increased/decreased while enchanting |
 | `anvilSkill` | Anvil skill, influences the max allowed level enchantments are allowed to reach (uses same scaling as enchantment scaling) |
@@ -273,6 +275,7 @@ Each profile regardless of type has access to the following stats: <br>
 
 | Property | Description |
 | --- | --- |
+|  |  |
 | The following stats are all defined with numbers |  |
 | `genericBrewingSkill` | Brewing skill for every potion type |
 | `buffBrewingSkill` | Brewing skill for beneficial potions only |
