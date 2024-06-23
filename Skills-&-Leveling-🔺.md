@@ -154,12 +154,10 @@ The higher your skill in digging, the more resources you'll be able to extract f
 You get experience through digging and archaeology.
 
 **Perks**<br>
-Woodcutting offers drop multipliers, woodcutting speed, more/better wood block recipes, tree capitator, rare drops from leaves, etc.<
+Digging offers drop multipliers, digging speed, random rare drops from the earth, random archaeology finds, etc.<
 
 Abilities:<br>
-\>Tree Capitator<br>
-Usage: Sneak while cutting the base of a tree<br>
-Description: Instantly cuts down a tree, and rapidly decays its leaves afterwards.
+\>No active abilities
 
 ***
 
