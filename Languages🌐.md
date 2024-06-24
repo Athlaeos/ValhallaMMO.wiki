@@ -2,7 +2,7 @@ These languages are community-made, they may not be accurate or complete!
 
 | Language | Author(s) | File |
 | --- | --- | --- |
-| German | mvstns | [de-de.json](https://github.com/user-attachments/files/15865476/de-de.json) |
+| German | mvstns<br>yungbl0od | [de-de.json](https://github.com/user-attachments/files/15865476/de-de.json)<br>[de-de.json](https://github.com/user-attachments/files/15952441/de-de.json) |
 | Spanish | xSkL17x, Daroch | [es-es.json](https://github.com/user-attachments/files/15865484/es-es.json) |
 | French | YelaWolf58 | [fr-fr.json](https://github.com/user-attachments/files/15865490/fr-fr.json) |
 | Portuguese(br) | your_kitty | [pt-br.json](https://github.com/user-attachments/files/15865502/pt-br.json) |
