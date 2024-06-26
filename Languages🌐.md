@@ -3,14 +3,12 @@ These languages are community-made, they may not be accurate or complete!
 | Language | Author(s) | File |
 | --- | --- | --- |
 | German | mvstns<br>yungbl0od | Lang: [de-de.json](https://github.com/user-attachments/files/15865476/de-de.json)<br>Lang: [de-de.json](https://github.com/user-attachments/files/15952441/de-de.json)<br>Materials: [de-de.json](https://github.com/user-attachments/files/15990964/de-de.json) |
-| Spanish | xSkL17x, Daroch | Lang: [es-es.json](https://github.com/user-attachments/files/15865484/es-es.json)<br>Materials: 
-[es-es.json](https://github.com/user-attachments/files/15990971/es-es.json) |
-| French | YelaWolf58 | Lang: [fr-fr.json](https://github.com/user-attachments/files/15865490/fr-fr.json)<br>Materials: 
-[fr-fr.json](https://github.com/user-attachments/files/15990986/fr-fr.json) |
+| Spanish | xSkL17x, Daroch | Lang: [es-es.json](https://github.com/user-attachments/files/15865484/es-es.json)<br>Materials: [es-es.json](https://github.com/user-attachments/files/15990971/es-es.json) |
+| French | YelaWolf58 | Lang: [fr-fr.json](https://github.com/user-attachments/files/15865490/fr-fr.json)<br>Materials: [fr-fr.json](https://github.com/user-attachments/files/15990986/fr-fr.json) |
 | Portuguese(br) | your_kitty | Lang: [pt-br.json](https://github.com/user-attachments/files/15865502/pt-br.json)<br>Materials: [pt-br.json](https://github.com/user-attachments/files/15991006/pt-br.json) |
 | Ukrainian | DexterX | Lang: [uk-ua.json](https://github.com/user-attachments/files/15865510/uk-ua.json)<br>Materials: [uk-ua.json](https://github.com/user-attachments/files/15991011/uk-ua.json) |
 | Russian | StormShaddy, Cawylix | Lang: [ru-ru.json](https://github.com/user-attachments/files/15990482/ru-ru.1.json)<br>Materials: [ru-ru.json](https://github.com/user-attachments/files/15991016/ru-ru.json) |
-| Taiwanese | minz.cat | Lang:[zh-tw.json](https://github.com/user-attachments/files/15865528/zh-tw.json)<br>Materials: [zh-tw.json](https://github.com/user-attachments/files/15991022/zh-tw.json) |
+| Taiwanese | minz.cat | Lang: [zh-tw.json](https://github.com/user-attachments/files/15865528/zh-tw.json)<br>Materials: [zh-tw.json](https://github.com/user-attachments/files/15991022/zh-tw.json) |
 
 
 
