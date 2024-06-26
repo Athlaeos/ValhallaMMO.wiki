@@ -7,7 +7,7 @@ These languages are community-made, they may not be accurate or complete!
 | French | YelaWolf58 | [fr-fr.json](https://github.com/user-attachments/files/15865490/fr-fr.json) |
 | Portuguese(br) | your_kitty | [pt-br.json](https://github.com/user-attachments/files/15865502/pt-br.json) |
 | Ukrainian | DexterX | [uk-ua.json](https://github.com/user-attachments/files/15865510/uk-ua.json) |
-| Russian | StormShaddy, Cawyliks | [ru-ru.json](https://github.com/user-attachments/files/15990482/ru-ru.1.json) |
+| Russian | StormShaddy, Cawylix | [ru-ru.json](https://github.com/user-attachments/files/15990482/ru-ru.1.json) |
 | Taiwanese | minz.cat | [zh-tw.json](https://github.com/user-attachments/files/15865528/zh-tw.json) |
 
 
