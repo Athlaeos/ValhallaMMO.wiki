@@ -23,7 +23,7 @@ Predefined hardcoded placeholders.
 - `%party_description%` Shows your current party description
 
 ## Leaderboard Placeholders
-- `%leaderboard_<leaderboard>_<place>%` Shows the player entry in the given leaderboard, on the given place. For example `%leaderboard_smithing_3%` shows #1 in smithing. 
+- `%leaderboard_<leaderboard>_<place>%` Shows the player entry in the given leaderboard, on the given place. For example `%leaderboard_smithing_3%` shows #3 in smithing. 
 - `%leaderboard_<leaderboard>_placement%` Shows the observer's leaderboard entry in the given leaderboard. 
 
 ## PlaceholderAPI
