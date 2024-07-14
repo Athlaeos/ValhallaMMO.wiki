@@ -10,7 +10,7 @@ Alternatively, you can use `/<skill>` ingame (such as /smithing) to view a compl
 Each profile also has `%<profiletype>_next_level%` and `%<profiletype>_next_level_exp%`. 
 
 ## Total Stats
-The `%stat_source_<stat>%` placeholder can be used to grab the *total* value of any stat. Stats are in lowercase but do *not* have their underscores removed. Usable stats are listed in [System Stats]()
+The `%stat_source_<stat>%` placeholder can be used to grab the *total* value of any stat. Stats are in lowercase but do *not* have their underscores removed. Usable stats are listed in [System Stats](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%92%BBSystem-Stats)
 
 ## Rigid Placeholders
 Predefined hardcoded placeholders.
