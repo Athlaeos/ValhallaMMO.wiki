@@ -131,6 +131,7 @@ For many of these stats it will be helpful to know what they do, which you can c
 | `LINGERING_RADIUS_MULTIPLIER` | Scalar | Multiplies the radius of lingering potion clouds. Radius also affects how many times it can be absorbed by entities |
 | `SPLASH_INTENSITY_MINIMUM` | Scalar | Adds(or subtracts) to the minimum intensity of potions depending on distance to potion |
 | `DIG_SPEED` | Scalar | Multiplies your digging speed |
+| `MINING_SPEED` | Value | Represents the mining "power" of an item. By default:<br>Wood: 2<br>Stone: 4<br>Iron: 6<br>Diamond: 8<br>Netherite: 9<br>Gold: 12 |
 | `CROSSBOW_MAGAZINE` | Value | Adds to how many times a crossbow can be instantly reloaded consecutively |
 | `ATTACK_REACH_MULTIPLIER` | Value | Affects your melee attack reach |
 | `SHIELD_DISARMING` | Game Ticks | Affects for how long you'll be disabling a shielding target's shield for |
