@@ -8,6 +8,13 @@ I'm still writing this wiki, more information will be posted as time goes on! Th
 ### ⚙[Mechanics](https://github.com/Athlaeos/ValhallaMMO/wiki/Mechanics-%E2%9A%99)
 ### ⭐[Stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats-%E2%9A%94)
 
+# Configuration Presets
+
+Configuration presets are alternative configurations of ValhallaMMO with new content
+### [Blank Slate]()
+### [Lite]() (default)
+### [Classic]()
+
 # Admin Info
 
 ### 📝[Commands](https://github.com/Athlaeos/ValhallaMMO/wiki/Commands-%F0%9F%93%9D)
