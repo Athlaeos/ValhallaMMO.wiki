@@ -61,7 +61,7 @@ First, you can add more upgrade slots to the item with the following recipes, up
 ![image](https://github.com/user-attachments/assets/5eab206e-3952-4c7a-b64f-d8f2eaaed918)
 
 I'll make the upgrades as compact as I can, bare with me here.<br>
-Most upgrades can be applied up to 5 times.
+Most upgrades can be applied up to 5 times, they do stack!
 <details>
 <summary>All the upgrades</summary>
 
