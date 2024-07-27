@@ -57,6 +57,8 @@ Most upgrades can be applied up to 5 times.
 ![image](https://github.com/user-attachments/assets/f2530268-fbd7-4feb-ab11-b28a1cc5e17f)<br>
 **Durable** adds +5% (effective) durability to **all** your equipped items. (anything)
 
+***
+
 ### Tools
 ![image](https://github.com/user-attachments/assets/fc7d219e-dc2a-4480-8b86-398964980d42)<br>
 **Energized** adds +1 Mining Power to the item, making it mine blocks faster. For reference, Wood has 2, Iron has 6, Gold has 12. 
@@ -69,6 +71,8 @@ Most upgrades can be applied up to 5 times.
 
 ![image](https://github.com/user-attachments/assets/4403f5f0-7d24-477e-b5ff-7c3b1d91d869)<br>
 **Depth Affinity** allows your pickaxe to mine deepslate at the same speed as stone. (pickaxes only)
+
+***
 
 ### Weapons
 
@@ -107,6 +111,8 @@ Most upgrades can be applied up to 5 times.
 
 ![image](https://github.com/user-attachments/assets/7192cbd5-cf15-4fad-bc11-9746384db07c)<br>
 **Utilized** adds -10% ammo consumption to the item. (bows and crossbows only)
+
+***
 
 ### Armor
 
