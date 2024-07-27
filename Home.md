@@ -12,8 +12,8 @@ I'm still writing this wiki, more information will be posted as time goes on! Th
 
 Configuration presets are alternative configurations of ValhallaMMO with new content
 ### [Blank Slate]()
-### [Lite]() (default)
-### [Classic]()
+### Lite (default)
+### [Classic](https://github.com/Athlaeos/ValhallaMMO/wiki/Configuration-Preset:-Classic)
 
 # Admin Info
 
