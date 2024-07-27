@@ -85,8 +85,8 @@ Most upgrades can be applied up to 5 times.
 ![image](https://github.com/user-attachments/assets/31447724-f744-4b58-9fd1-6a7f66ad8ad1)<br>
 **Vulnerability** adds +10% immunity reduction to the item. Immunity reduction reduces the time an enemy is immune to damage after striking. 
 
-![image](https://github.com/user-attachments/assets/649d237d-af99-467e-b6cc-d8a0d9ee8008)<br>
-**Dismounting** adds +100% dismounting chance to the item. Dismounting chance forces any mounted enemies (like riding horses or spiders) to dismount. 
+![image](https://github.com/user-attachments/assets/26d22b3f-4674-4330-a18d-5adb6d854ff1)<br>
+**Ejecting** adds +100% dismounting chance to the item. Dismounting chance forces any mounted enemies (like riding horses or spiders) to dismount. 
 
 ![image](https://github.com/user-attachments/assets/a50eb4be-3293-4f82-88ec-7d21009866f9)<br>
 **Poaching** adds +20% mob drops to the item. 
