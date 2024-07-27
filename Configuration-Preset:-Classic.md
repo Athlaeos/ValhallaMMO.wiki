@@ -2,7 +2,8 @@ Classic is similar to Lite, sharing most of the same perks and recipes, but with
 
 ## Download
 
-Download [Here](https://github.com/user-attachments/files/16400676/ValhallaClassic.zip)!!!<br>
+### Download [Here](https://github.com/user-attachments/files/16400676/ValhallaClassic.zip)!!!<br>
+
 Installation:<br>
 This is a temporary installation manual. I will probably implement a more straightforward installation method in the future. 
 WARNING: This will overwrite existing recipes. If you've made custom content, wait until I've implemented a better installation method :)
