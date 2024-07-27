@@ -104,6 +104,73 @@ Most upgrades can be applied up to 5 times.
 ![image](https://github.com/user-attachments/assets/7192cbd5-cf15-4fad-bc11-9746384db07c)<br>
 **Utilized** adds -10% ammo consumption to the item. (bows and crossbows)
 
+![image](https://github.com/user-attachments/assets/ab1586ef-ea28-41f8-a2b1-238282544a30)<br>
+**Immunized** adds +1 immunity to the item. Immunity refers to the amount of game ticks you are immune to damage for after taking damage. Since 20 ticks = 1 second, each 1 immunity grants you 0.05s of extra immunity. (armors)
 
+![image](https://github.com/user-attachments/assets/e6ff5d18-bd85-478d-afad-fb1bbe1b7d69)<br>
+**Rejuvenating** adds +5% healing to the item. (armors)
+
+![image](https://github.com/user-attachments/assets/97f3587a-a679-4d57-9bd1-3e2ddb9d77f0)<br>
+**Ambition** adds +5% cooldown reduction to the item. Cooldowns reduction affects abilities like Parry, Rage, Drilling, Tree Capitator, etc. (armors)
+
+![image](https://github.com/user-attachments/assets/ddcc4323-c16e-4287-a71a-8e52c8a1b036)<br>
+**Dodging** adds +2% dodge chance to the item. Dodges nullify any attack damage taken. (armors)
+
+![image](https://github.com/user-attachments/assets/ffce8d22-829a-4a78-9ad3-0c58a4e64cf4)<br>
+**Apprentice** adds +5% skill EXP to the item, *but also increases damage taken by 10%*. (armors)
+
+![image](https://github.com/user-attachments/assets/130fc367-b0d5-4c29-9513-30d3904f23aa)<br>
+**Sapping** adds +5% enchanting orb gain to the item, *but also increases damage taken by 5%*. (armors)
+
+![image](https://github.com/user-attachments/assets/dac9e67c-5715-42ca-b4b0-a31a91b6c096)<br>
+**Stability** adds +10% knockback resistance to the item. (armors)
+
+![image](https://github.com/user-attachments/assets/6922fb8a-a3fb-49a2-83c2-84e70db4eefe)<br>
+**Salvation** adds +10% bleeding resistance to the item. (armors)
+
+![image](https://github.com/user-attachments/assets/1b716ada-27e9-42c0-bdfe-963bdd466a03)<br>
+**Awareness** adds +10% crit damage resistance to the item, causing critical hits to deal reduced damage to you. (armors)
+
+![image](https://github.com/user-attachments/assets/6ce962db-6c7b-4afd-a8f0-803878361f25)<br>
+**Temperance** adds +10% stun resistance to the item, reducing the durations of stuns. (armors)
+
+![image](https://github.com/user-attachments/assets/eca0038f-fe4c-41f5-8e3f-a01064bc5649)<br>
+**Stealthiness** adds +10% stealth speed to the item. (leggings only)
+
+![image](https://github.com/user-attachments/assets/31c02428-5801-48f9-9e46-4d11ff85f3a8)<br>
+**Athleticism** adds +10% sprint speed to the item. (leggings only)
+
+![image](https://github.com/user-attachments/assets/8ee195c3-b59e-4efc-9acc-d6acb8f00a51)<br>
+**Multi-jumping** adds +1 mid-air jump to the item. Can be applied up to 3 times. (boots only)
+
+![image](https://github.com/user-attachments/assets/a00246ad-0035-4ebd-b5ce-b79b6ded9ac7)<br>
+**Leaping** adds +50% jump height to the item. (boots only)
+
+![image](https://github.com/user-attachments/assets/c7308e09-e47e-49d7-a343-b7143898a6fe)<br>
+**Inferno** adds +20% fire damage to the item. (chestplates only)
+
+![image](https://github.com/user-attachments/assets/fa7cda09-aee2-4b00-a3c1-2c4777d0c8bd)<br>
+**Arcanism** adds +10% magic damage to the item. (chestplates only)
+
+![image](https://github.com/user-attachments/assets/d17feb98-1757-4922-b11c-b95086692649)<br>
+**Toxicity** adds +20% poison damage to the item. (chestplates only)
+
+![image](https://github.com/user-attachments/assets/0e1b6f80-b5d2-4277-8bcc-a60c453c971b)<br>
+**Divinity** adds +20% radiant damage to the item. (chestplates only)
+
+![image](https://github.com/user-attachments/assets/98f57ab0-a8a1-4ffc-abbe-b231f474d3d9)<br>
+**Deadly** adds +20% necrotic damage to the item. (chestplates only)
+
+![image](https://github.com/user-attachments/assets/2e87a4a7-52f7-4232-a903-c139c39f4575)<br>
+**Fury** adds +5% damage to the item. (chestplates only)
+
+![image](https://github.com/user-attachments/assets/6c7e50ec-bccb-4984-b6d5-184fc683a99c)<br>
+**Blacksmith** adds +10 smithing skill to the item. (helmets only)
+
+![image](https://github.com/user-attachments/assets/a8d82e7e-f88e-4f24-b1bc-e6f81681a6bb)<br>
+**Enchanter** adds +10 enchanting skill to the item. (helmets only)
+
+![image](https://github.com/user-attachments/assets/ecf80636-1cfc-489c-91db-626595dc6b05)<br>
+**Alchemist** adds +10 alchemy skill to the item. (helmets only)
 
 </details>
