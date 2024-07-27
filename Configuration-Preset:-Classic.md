@@ -53,56 +53,62 @@ Most upgrades can be applied up to 5 times.
 <details>
 <summary>All the upgrades</summary>
 
+### Anything
 ![image](https://github.com/user-attachments/assets/f2530268-fbd7-4feb-ab11-b28a1cc5e17f)<br>
 **Durable** adds +5% (effective) durability to **all** your equipped items. (anything)
 
+### Tools
 ![image](https://github.com/user-attachments/assets/fc7d219e-dc2a-4480-8b86-398964980d42)<br>
-**Energized** adds +1 Mining Power to the item, making it mine blocks faster. For reference, Wood has 2, Iron has 6, Gold has 12. (tools)
+**Energized** adds +1 Mining Power to the item, making it mine blocks faster. For reference, Wood has 2, Iron has 6, Gold has 12. 
 
 ![image](https://github.com/user-attachments/assets/54ca7c18-b74b-4a1f-a1d6-d181bc69d72e)<br>
-**Extractor** adds +10% Block Drops to the item. (tools)
+**Extractor** adds +10% Block Drops to the item. 
 
 ![image](https://github.com/user-attachments/assets/52a9eedb-bfd7-4ea5-8ddc-92114ba19b21)<br>
-**Prospector** adds +1 Mining Luck to the item. Luck currently has no effect on blocks unless your admin has configured a custom loot table for it. (tools)
+**Prospector** adds +1 Mining Luck to the item. Luck currently has no effect on blocks unless your admin has configured a custom loot table for it. 
 
 ![image](https://github.com/user-attachments/assets/4403f5f0-7d24-477e-b5ff-7c3b1d91d869)<br>
-**Depth Affinity** allows your pickaxe to mine deepslate at the same speed as stone. (pickaxes)
+**Depth Affinity** allows your pickaxe to mine deepslate at the same speed as stone. (pickaxes only)
+
+### Weapons
 
 ![image](https://github.com/user-attachments/assets/6a2c1185-7e8f-41d6-92b5-86fef0cf1bf2)<br>
-**Bleeding** adds +5% bleeding chance to the item. (all weapons)
+**Bleeding** adds +5% bleeding chance to the item. 
 
 ![image](https://github.com/user-attachments/assets/2fdad2fa-36fd-4500-ab4a-8280f8b7fd08)<br>
-**Penetrating** adds +5% armor penetration to the item. (all weapons)
+**Penetrating** adds +5% armor penetration to the item. 
 
 ![image](https://github.com/user-attachments/assets/31447724-f744-4b58-9fd1-6a7f66ad8ad1)<br>
-**Vulnerability** adds +10% immunity reduction to the item. Immunity reduction reduces the time an enemy is immune to damage after striking. (all weapons)
+**Vulnerability** adds +10% immunity reduction to the item. Immunity reduction reduces the time an enemy is immune to damage after striking. 
 
 ![image](https://github.com/user-attachments/assets/649d237d-af99-467e-b6cc-d8a0d9ee8008)<br>
-**Dismounting** adds +100% dismounting chance to the item. Dismounting chance forces any mounted enemies (like riding horses or spiders) to dismount. (all weapons)
+**Dismounting** adds +100% dismounting chance to the item. Dismounting chance forces any mounted enemies (like riding horses or spiders) to dismount. 
 
 ![image](https://github.com/user-attachments/assets/a50eb4be-3293-4f82-88ec-7d21009866f9)<br>
-**Poaching** adds +20% mob drops to the item. (all weapons)
+**Poaching** adds +20% mob drops to the item. 
 
 ![image](https://github.com/user-attachments/assets/5ea047bf-72d4-49ff-8409-21139a84ae7a)<br>
-**Sharper** adds +5% damage dealt to the item. (all weapons)
+**Sharper** adds +5% damage dealt to the item. 
 
 ![image](https://github.com/user-attachments/assets/96233a45-e4b4-4b91-85d0-488d4a5781b0)<br>
-**Critical** adds +5% critical strike chance to the item. (all weapons)
+**Critical** adds +5% critical strike chance to the item. 
 
 ![image](https://github.com/user-attachments/assets/efbb49a1-d8f7-4775-8d70-f19a56e0cf0e)<br>
-**Vampiric** adds +3% life steal to the item. Life steal converts damage dealt to personal healing. (all weapons)
+**Vampiric** adds +3% life steal to the item. Life steal converts damage dealt to personal healing. 
 
 ![image](https://github.com/user-attachments/assets/a51cfc68-e9e1-4555-8b4b-03a2f34ec694)<br>
-**Disarming** adds +1 second of shield disarming to the item. (all weapons)
+**Disarming** adds +1 second of shield disarming to the item. 
 
 ![image](https://github.com/user-attachments/assets/13a1d043-e9d6-4f81-ba2e-81fcb3fe6b3c)<br>
-**Concussive** adds +5% stun chance to the item. It's worth noting that any enemy stunned will for a couple of seconds be immune to consecutive stuns. (all weapons)
+**Concussive** adds +5% stun chance to the item. It's worth noting that any enemy stunned will for a couple of seconds be immune to consecutive stuns. 
 
 ![image](https://github.com/user-attachments/assets/7a0b7e96-74a7-45be-92c7-4bfd1530c831)<br>
-**Elongated** adds +0.25 blocks of attack reach to the item. (melee weapons)
+**Elongated** adds +0.25 blocks of attack reach to the item. (melee weapons only)
 
 ![image](https://github.com/user-attachments/assets/7192cbd5-cf15-4fad-bc11-9746384db07c)<br>
-**Utilized** adds -10% ammo consumption to the item. (bows and crossbows)
+**Utilized** adds -10% ammo consumption to the item. (bows and crossbows only)
+
+### Armor
 
 ![image](https://github.com/user-attachments/assets/ab1586ef-ea28-41f8-a2b1-238282544a30)<br>
 **Immunized** adds +1 immunity to the item. Immunity refers to the amount of game ticks you are immune to damage for after taking damage. Since 20 ticks = 1 second, each 1 immunity grants you 0.05s of extra immunity. (armors)
