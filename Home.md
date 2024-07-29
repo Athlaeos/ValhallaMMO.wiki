@@ -8,9 +8,9 @@ I'm still writing this wiki, more information will be posted as time goes on! Th
 ### ⚙[Mechanics](https://github.com/Athlaeos/ValhallaMMO/wiki/Mechanics-%E2%9A%99)
 ### ⭐[Stats](https://github.com/Athlaeos/ValhallaMMO/wiki/Stats-%E2%9A%94)
 
-# Configuration Presets
+# Content Packages
 
-Configuration presets are alternative configurations of ValhallaMMO with new content
+Content Packages are alternative configurations of ValhallaMMO with new or additional content
 
 ![ValhallaPresetCardBlankSlate](https://github.com/user-attachments/assets/d469d4dd-c4da-40d0-8312-3a5e8a37628e)
 ![ValhallaPresetCardLite](https://github.com/user-attachments/assets/ea8ac026-5556-4433-bf40-f3db0773ab44)
