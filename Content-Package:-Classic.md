@@ -5,12 +5,10 @@ Classic is similar to Lite, sharing most of the same perks and recipes, but with
 ### Download [Here](https://github.com/user-attachments/files/16400722/ValhallaClassic.zip)!!!<br>
 
 Installation:<br>
-This is a temporary installation manual. I will probably implement a more straightforward installation method in the future. 
-WARNING: This will overwrite existing recipes. If you've made custom content, wait until I've implemented a better installation method :)
-1. Make sure your server is turned off and that you have the most recent version of ValhallaMMO installed before doing this
-2. Unzip the downloaded file
-3. Place folder contents (should be a "recipes" folder and a "skills" folder) in your ValhallaMMO folder WITH the "replace existing files" option
-4. Start server and enjoy!
+1. The server must be running to do this!
+2. Download the file and place it somewhere in your ValhallaMMO directory
+3. Ingame, execute the command `/val import valhallammo_classic`
+4. Enjoy your content!
 
 ## Crafting
 
