@@ -31,6 +31,10 @@ So, make an anvil first (recipe hasn't changed) and put it within 5 blocks of yo
 Now you can craft iron, gold, and diamond gear! It should look something like this:<br>
 ![image](https://github.com/user-attachments/assets/e62e4140-190e-4f06-b802-f9ea72ff0f2f)
 
+You can now also craft copper gear! Copper serves as an intermediary between stone and iron. <br>
+As iron tools are a bit harder to get now, copper tools allow you to mine the same things iron tools allow you to!<br>
+![image](https://github.com/user-attachments/assets/854eab52-a7af-479e-8a07-53a3d57e20a0)
+
 You'll notice it has a couple of tooltips. <br>
 **Masterful** refers to the quality of the item. This hasn't changed from Lite. Masterful means it's crafted excellently, and far exceeds vanilla expectations.<br>
 **Upgrades: 3** refers to the amount of upgrades you can apply on the item. Learn more at the upgrades section.<br>
