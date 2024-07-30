@@ -68,7 +68,9 @@ tag_error_disallowed: # same deal with this
 tag_error_required: # and this
   '8': <lang.smithing-tag-insufficient-upgrade-slots>
 ```
+
 </details>
+
 1. The server must be running to do this!
 2. Download the file and place it somewhere in your ValhallaMMO directory
 3. Ingame, execute the command `/val import valhallammo_classic`
