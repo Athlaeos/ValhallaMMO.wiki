@@ -10,6 +10,7 @@ Installation:<br>
 <details>
 <summary>Smithing.yml</summary>
 
+```
 tag_lore:  # DON'T add this file directly, but add the entries below to the tag_lore list
   '8': <lang.smithing-tag-upgrade-slots> 
   '9': <lang.smithing-upgrade-extra-upgrades> 
@@ -67,6 +68,7 @@ tag_error_disallowed: # same deal with this
 
 tag_error_required: # and this
   '8': <lang.smithing-tag-insufficient-upgrade-slots>
+```
 
 </details>
 
