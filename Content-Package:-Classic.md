@@ -72,10 +72,10 @@ tag_error_required: # and this
 
 </details>
 
-1. The server must be running to do this!
-2. Download the file and place it somewhere in your ValhallaMMO directory
-3. Ingame, execute the command `/val import valhallammo_classic`
-4. Enjoy your content!
+3. Now you can turn the server on!
+4. Download the file above and place it somewhere in your ValhallaMMO directory
+5. Ingame, execute the command `/val import valhallammo_classic`
+6. Enjoy your content!
 
 ## Crafting
 
