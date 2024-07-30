@@ -2,9 +2,73 @@ Classic is similar to Lite, sharing most of the same perks and recipes, but with
 
 ## Download
 
-### Download [Here](https://github.com/user-attachments/files/16415879/valhallammo_classic.json)!!!<br>
+### Download [Here](https://github.com/user-attachments/files/16431032/valhallammo_classic.json)<br>
 
 Installation:<br>
+1. Server must be off.
+2. Insert the following entries into your `smithing.yml` file
+<details>
+<summary>Smithing.yml</summary>
+```
+tag_lore:  # DON'T add this file directly, but add the entries below to the tag_lore list
+  '8': <lang.smithing-tag-upgrade-slots> 
+  '9': <lang.smithing-upgrade-extra-upgrades> 
+# 10-20 are occupied by upgrades
+  '21': <lang.smithing-upgrade-deepslate-mining> 
+# 22-50 are also occupied by upgrades
+# 101, 102, and 103 are by default occupied by upgrade slots 1, 2, and 3 respectively. Avoid using.
+
+tag_error_disallowed: # same deal with this
+  '8': <lang.smithing-tag-disallowed-upgrade-slots>
+  '9': <lang.smithing-upgrade-disallowed-extra-upgrades>
+  '10': <lang.smithing-upgrade-disallowed-mining-speed>
+  '11': <lang.smithing-upgrade-disallowed-mining-drops>
+  '12': <lang.smithing-upgrade-disallowed-mining-luck>
+  '13': <lang.smithing-upgrade-disallowed-attack-damage>
+  '14': <lang.smithing-upgrade-disallowed-crit-chance>
+  '15': <lang.smithing-upgrade-disallowed-attack-speed>
+  '16': <lang.smithing-upgrade-disallowed-attack-reach>
+  '17': <lang.smithing-upgrade-disallowed-bleed-chance>
+  '18': <lang.smithing-upgrade-disallowed-armor-penetration>
+  '19': <lang.smithing-upgrade-disallowed-immunity-reduction>
+  '20': <lang.smithing-upgrade-disallowed-dismount-chance>
+  '22': <lang.smithing-upgrade-disallowed-durability>
+  '23': <lang.smithing-upgrade-disallowed-entity-drops>
+  '24': <lang.smithing-upgrade-disallowed-lifesteal>
+  '25': <lang.smithing-upgrade-disallowed-shield-disarming>
+  '26': <lang.smithing-upgrade-disallowed-ammo-consumption>
+  '27': <lang.smithing-upgrade-disallowed-stun-chance>
+  '28': <lang.smithing-upgrade-disallowed-immunity>
+  '29': <lang.smithing-upgrade-disallowed-healing-bonus>
+  '30': <lang.smithing-upgrade-disallowed-cooldown-reduction>
+  '31': <lang.smithing-upgrade-disallowed-dodge-chance>
+  '32': <lang.smithing-upgrade-disallowed-skill-exp>
+  '33': <lang.smithing-upgrade-disallowed-vanilla-exp>
+  '34': <lang.smithing-upgrade-disallowed-knockback-resistance>
+  '35': <lang.smithing-upgrade-disallowed-bleeding-resistance>
+  '36': <lang.smithing-upgrade-disallowed-crit-resistance>
+  '37': <lang.smithing-upgrade-disallowed-stun-resistance>
+  '38': <lang.smithing-upgrade-disallowed-sneak-speed>
+  '39': <lang.smithing-upgrade-disallowed-sprint-speed>
+  '40': <lang.smithing-upgrade-disallowed-jumps-bonus>
+  '41': <lang.smithing-upgrade-disallowed-jump-height>
+  '42': <lang.smithing-upgrade-disallowed-fire-damage-multiplier>
+  '43': <lang.smithing-upgrade-disallowed-magic-damage-multiplier>
+  '44': <lang.smithing-upgrade-disallowed-poison-damage-multiplier>
+  '45': <lang.smithing-upgrade-disallowed-radiant-damage-multiplier>
+  '46': <lang.smithing-upgrade-disallowed-necrotic-damage-multiplier>
+  '47': <lang.smithing-upgrade-disallowed-damage-multiplier>
+  '48': <lang.smithing-upgrade-disallowed-smithing-quality>
+  '49': <lang.smithing-upgrade-disallowed-alchemy-quality>
+  '50': <lang.smithing-upgrade-disallowed-enchanting-quality>
+  '100': <lang.smithing-upgrade-disallowed-upgrade-1>
+  '101': <lang.smithing-upgrade-disallowed-upgrade-2>
+  '102': <lang.smithing-upgrade-disallowed-upgrade-3>
+
+tag_error_required: # and this
+  '8': <lang.smithing-tag-insufficient-upgrade-slots>
+```
+</details>
 1. The server must be running to do this!
 2. Download the file and place it somewhere in your ValhallaMMO directory
 3. Ingame, execute the command `/val import valhallammo_classic`
