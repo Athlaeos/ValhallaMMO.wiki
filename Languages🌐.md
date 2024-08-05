@@ -1,5 +1,9 @@
 These languages are community-made, they may not be accurate or complete! 
 
+How to install?<br>
+- Place language file after downloading into your "languages" folder
+- In config.yml, change the language setting to whatever the file name of your language is (such as `de-de`)
+
 | Language | Author(s) | File |
 | --- | --- | --- |
 | German | mvstns<br>yungbl0od | Lang: [de-de.json](https://github.com/user-attachments/files/15865476/de-de.json)<br>Lang: [de-de.json](https://github.com/user-attachments/files/15952441/de-de.json)<br>Materials: [de-de.json](https://github.com/user-attachments/files/15990964/de-de.json) |
