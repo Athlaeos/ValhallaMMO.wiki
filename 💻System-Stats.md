@@ -59,6 +59,8 @@ System stats are ValhallaMMO's way of collecting stats from players and entities
 | `FREEZING_DAMAGE_DEALT` | Scalar | `1.0` | Freezing damage multiplier |
 | `RADIANT_DAMAGE_DEALT` | Scalar | `1.0` | Radiant damage multiplier |
 | `NECROTIC_DAMAGE_DEALT` | Scalar | `1.0` | Necrotic damage multiplier |
+| `PLAYER_DAMAGE_DEALT` | Scalar | `1.0` | Damage multiplier against other players |
+| `MOUNTED_DAMAGE_DEALT` | Scalar | `1.0` | Damage multiplier while riding another (living) entity |
 | `POWER_ATTACK_DAMAGE_MULTIPLIER` | Scalar | `1.5` | Attack damage multiplier when attacking while falling |
 | `POWER_ATTACK_RADIUS` | Value | `0.0` | Radius in which entities are damaged on a power attack |
 | `POWER_ATTACK_DAMAGE_FRACTION` | Scalar | `0.0` | Fraction of splash damage dealt on a power attack with some radius |
@@ -107,6 +109,7 @@ System stats are ValhallaMMO's way of collecting stats from players and entities
 | `BLEED_RESISTANCE` | Scalar | `0.0` | Fraction with which all bleed damage is reduced. If resistance >= 1, bleeding is cancelled entirely |
 | `CRIT_CHANCE_RESISTANCE` | Scalar | `0.0` | Fraction with which enemy crit chance is reduced |
 | `CRIT_DAMAGE_RESISTANCE` | Scalar | `0.0` | Fraction with which enemy crit damage is reduced |
+| `PVP_RESISTANCE` | Scalar | `0.0` | Fraction with which all damage from other players is reduced | 
 | `HEALING_BONUS` | Scalar | `1.0` | Healing multiplier |
 | `HUNGER_SAVE_CHANCE` | Chance/Scalar | `0.0` | If negative, it'll multiply hunger loss by the negative of this value (-1 will reduce hunger by +100%/double). If positive, acts as a chance to not get hungrier |
 | `COOLDOWN_REDUCTION` | Scalar | `0.0` | Fraction with which all ability cooldowns are reduced |
