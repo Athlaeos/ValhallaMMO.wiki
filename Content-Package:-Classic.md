@@ -2,7 +2,7 @@ Classic is similar to Lite, sharing most of the same perks and recipes, but with
 
 ## Download
 
-### Download [Here](https://github.com/user-attachments/files/16439413/valhallammo_classic.json)<br>
+### Download [valhallammo_classic.json here](https://github.com/user-attachments/files/17073577/valhallammo_classic.json)<br>
 
 Installation:<br>
 1. Server must be off.
