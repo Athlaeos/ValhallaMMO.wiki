@@ -68,6 +68,8 @@ System stats are ValhallaMMO's way of collecting stats from players and entities
 | `ATTACK_REACH_MULTIPLIER` | Scalar | `1.0` | Attack reach multiplier |
 | `RANGED_INACCURACY` | Value | `10.0` | Ranged inaccuracy when shooting with a bow. Each point of inaccuracy increases spread by roughly 2.7 degrees |
 | `RANGED_VELOCITY_BONUS` | Scalar | `1.0` | Multiplier on shot projectiles |
+| `RANGED_DAMAGE_BONUS` | Value | `0.0` | Increases or decreases the base damage on arrows shot |
+| `RANGED_PIERCING_BONUS` | Value | `0.0` | Increases or decreases the piercing level on arrows shot |
 | `KNOCKBACK_BONUS` | Scalar | `1.0` | Multiplier on attack knockback |
 | `IMMUNITY_FRAME_BONUS` | Value | `10.0` | Immunity frames granted when taking damage |
 | `IMMUNITY_FRAME_MULTIPLIER` | Scalar | `1.0` | Immunity frame multiplier |
