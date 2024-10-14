@@ -9,6 +9,13 @@ Installation:<br>
 2. Ingame, execute the command `/val import valhallammo_classic`
 3. Enjoy your content!
 
+If you are missing some content, like text being added to items when crafting, do the following:<br>
+1. Stop the server<br>
+2. Delete smithing.yml from your skills folder<br>
+3. Start up again<br>
+
+You should be good to go now
+
 ## Crafting
 
 First, you'll notice you can no longer craft iron, gold, and diamond gear with plain materials. Your materials will need some extra work before you can work them, and you'll need an anvil!
