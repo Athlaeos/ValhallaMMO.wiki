@@ -1,8 +1,10 @@
-Updated on 16/08/2024 (DD/MM/YYYY)
-
-[ValhallaMMO.zip](https://github.com/user-attachments/files/16638849/ValhallaMMO.zip)
+| Version | Resource Pack | Sha-1 | Last Updated (DD/MM/YYYY) |
+| --- | --- | --- | --- |
+| 1.19-1.21.1 | https://github.com/user-attachments/files/16638849/ValhallaMMO.zip | e4566478fb96695819f3e00f1caab90a75c74553 | 16/08/2024 |
+| 1.21.3+ | https://github.com/user-attachments/files/17790373/ValhallaMMO.zip | ce18f41cabf4161d311dc4b1119c549e19b22203 | 17/11/2024 |
 
 The following properties can be placed in your server.properties to manually install this pack, in case `/val resourcepack setup` doesn't work
 
-resource-pack=https://github.com/user-attachments/files/16638849/ValhallaMMO.zip<br>
-resource-pack-sha1=e4566478fb96695819f3e00f1caab90a75c74553
+Of course, replace the placeholders with whatever resource pack you want from the list above<br>
+resource-pack={resource pack link}<br>
+resource-pack-sha1={sha1}
