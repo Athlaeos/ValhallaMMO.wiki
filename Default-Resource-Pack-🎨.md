@@ -7,4 +7,6 @@ The following properties can be placed in your server.properties to manually ins
 
 Of course, replace the placeholders with whatever resource pack you want from the list above<br>
 resource-pack={resource pack link}<br>
-resource-pack-sha1={sha1}
+resource-pack-sha1={sha1}<br><br>
+
+For a bedrock resource pack, refer to [this page](https://github.com/Athlaeos/ValhallaMMO/wiki/Geyser-Resource-Pack-%F0%9F%8E%A8)
