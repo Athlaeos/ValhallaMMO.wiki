@@ -160,6 +160,7 @@ See [Foods](https://github.com/Athlaeos/ValhallaMMO/wiki/Foods-%F0%9F%A5%AA)
 | Fruit Bonus | Scalar | `1.0` |  |
 | Nut Bonus | Scalar | `1.0` |  |
 | Dairy Bonus | Scalar | `1.0` |  |
+| Meat Bonus | Scalar | `1.0` |  |
 | Fat Bonus | Scalar | `1.0` |  |
 
 ## Smithing 🔨
