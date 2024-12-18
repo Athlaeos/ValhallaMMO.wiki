@@ -14,8 +14,8 @@ Content Packages are alternative configurations of ValhallaMMO with new or addit
 
 | Blank Slate | Lite | Classic|
 | --- | --- | --- |
-| ![ValhallaPresetCardBlankSlate](https://github.com/user-attachments/assets/d469d4dd-c4da-40d0-8312-3a5e8a37628e) | ![ValhallaPresetCardLite](https://github.com/user-attachments/assets/ea8ac026-5556-4433-bf40-f3db0773ab44) | [![ValhallaPresetCardClassic](https://github.com/user-attachments/assets/c4929eea-ec16-40d5-88c0-9751db42987f)](https://github.com/Athlaeos/ValhallaMMO/wiki/Content-Package:-Classic) |
-| W.I.P. | Default package | [Click to view](https://github.com/Athlaeos/ValhallaMMO/wiki/Content-Package:-Classic) |
+| [![ValhallaPresetCardBlankSlate](https://github.com/user-attachments/assets/d469d4dd-c4da-40d0-8312-3a5e8a37628e)](https://github.com/Athlaeos/ValhallaMMO/wiki/Content-Package:-Blank-Slate) | ![ValhallaPresetCardLite](https://github.com/user-attachments/assets/ea8ac026-5556-4433-bf40-f3db0773ab44) | [![ValhallaPresetCardClassic](https://github.com/user-attachments/assets/c4929eea-ec16-40d5-88c0-9751db42987f)](https://github.com/Athlaeos/ValhallaMMO/wiki/Content-Package:-Classic) |
+| [Click to View](https://github.com/Athlaeos/ValhallaMMO/wiki/Content-Package:-Blank-Slate) | Default package | [Click to view](https://github.com/Athlaeos/ValhallaMMO/wiki/Content-Package:-Classic) |
 
 # Admin Info
 
