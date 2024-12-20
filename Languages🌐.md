@@ -14,6 +14,6 @@ How to install?<br>
 | Portuguese(br) | your_kitty, pedrinhodelas8079 | Lang: [pt-br.json](https://github.com/user-attachments/files/18212519/pt_br.json)<br>Materials: [pt-br.json](https://github.com/user-attachments/files/15991006/pt-br.json) | 20/12/2024 |
 | Ukrainian | DexterX | Lang: [uk-ua.json](https://github.com/user-attachments/files/15865510/uk-ua.json)<br>Materials: [uk-ua.json](https://github.com/user-attachments/files/15991011/uk-ua.json) |  |
 | Russian | StormShaddy, Cawylix | Lang: [ru-ru.json](https://github.com/user-attachments/files/15990482/ru-ru.1.json)<br>Materials: [ru-ru.json](https://github.com/user-attachments/files/15991016/ru-ru.json) |  |
-| Chinese (Taiwan) | minz.cat | Lang: [zh-tw.json](https://github.com/user-attachments/files/17634691/zh-tw.json)<br>Materials: [zh-tw.json](https://github.com/user-attachments/files/15991022/zh-tw.json) | 11/05/2024 |
+| Chinese (Taiwan) | minz.cat | Lang: [zh-tw.json](https://github.com/user-attachments/files/17634691/zh-tw.json)<br>Materials: [zh-tw.json](https://github.com/user-attachments/files/15991022/zh-tw.json) | 05/11/2024 |
 | Vietnamese | tuna99_ | Lang: [vi-vn.json](https://github.com/user-attachments/files/16910387/vi-vn.json)<br>Materials: [vi-vn.json](https://github.com/user-attachments/files/16910436/vi-vn.json) |  |
 
