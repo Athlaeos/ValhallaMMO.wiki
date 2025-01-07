@@ -1,4 +1,4 @@
-By Mohammadmt7! Last updated 05/12/2024 (DD/MM/YYYY)
+By Mohammadmt7! Last updated 01/07/2025 (DD/MM/YYYY)
 
 [ValhallaMMO_Geyser.zip](https://github.com/user-attachments/files/18331632/ValhallaMMO_Geyser.zip)
 
