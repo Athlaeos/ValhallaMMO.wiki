@@ -2,6 +2,7 @@ These languages are community-made, they may not be accurate or complete!
 
 How to install?<br>
 - Place language file after downloading into your "languages" folder
+- Place material file after downloading into your "languages/materials" folder
 - In config.yml, change the language setting to whatever the file name of your language is (such as `de-de`)
 <br>
 <br>
