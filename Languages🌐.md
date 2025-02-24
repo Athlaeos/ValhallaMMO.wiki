@@ -17,3 +17,5 @@ How to install?<br>
 | Russian | StormShaddy, Cawylix | Lang: [ru-ru.json](https://github.com/user-attachments/files/15990482/ru-ru.1.json)<br>Materials: [ru-ru.json](https://github.com/user-attachments/files/15991016/ru-ru.json) |  |
 | Chinese (Taiwan) | minz.cat | Lang: [zh-tw.json](https://github.com/user-attachments/files/17634691/zh-tw.json)<br>Materials: [zh-tw.json](https://github.com/user-attachments/files/15991022/zh-tw.json) | 05/11/2024 |
 | Vietnamese | tuna99_ | Lang: [vi-vn.json](https://github.com/user-attachments/files/16910387/vi-vn.json)<br>Materials: [vi-vn.json](https://github.com/user-attachments/files/16910436/vi-vn.json) |  |
+| Korean | for_cat | Lang: [ko-kr.json](https://github.com/user-attachments/files/18941861/ko-kr.json)<br>Materials: (soon) | 24/02/2025 |
+
