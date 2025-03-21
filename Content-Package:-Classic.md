@@ -2,14 +2,13 @@ Classic is similar to Lite, sharing most of the same perks and recipes, but with
 
 ## Download
 
-### Download [valhallammo_classic.json here](https://github.com/user-attachments/files/17635922/valhallammo_classic.json)<br>
-### Download [1.21.3+_fix.json](https://github.com/user-attachments/files/17790359/1.21.3%2B_fix.json) as well if you're on 1.21.3 or higher<br>
-
+### Download [classic.json](https://github.com/user-attachments/files/19396939/classic.json)<br>
+### Download [newversionfix.json](https://github.com/user-attachments/files/19396938/newversionfix.json) as well if you're on 1.21.3 or higher<br>
 
 Installation:<br>
 1. Download the file above and place it somewhere in your ValhallaMMO directory
-2. Ingame, execute the command `/val import valhallammo_classic`
-3. If you're on Minecraft version 1.21.3 or higher, execute `/val import 1.21.3+_fix` as well!
+2. Ingame, execute the command `/val import classic`. You should do this from console with nobody online!
+3. If you're on Minecraft version 1.21.3 or higher, execute `/val import newversionfix` as well!
 4. Enjoy your content!
 
 You should be good to go now
