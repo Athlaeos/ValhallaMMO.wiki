@@ -2,7 +2,7 @@ Classic is similar to Lite, sharing most of the same perks and recipes, but with
 
 ## Download
 
-### Download [classic.json](https://github.com/user-attachments/files/19396939/classic.json)<br>
+### Download [classic.json](https://github.com/user-attachments/files/19455534/classic.json)<br>
 ### Download [newversionfix.json](https://github.com/user-attachments/files/19396938/newversionfix.json) as well if you're on 1.21.3 or higher<br>
 
 Installation:<br>
