@@ -4,6 +4,7 @@ Classic is similar to Lite, sharing most of the same perks and recipes, but with
 
 ### Download [classic.json](https://github.com/user-attachments/files/19455534/classic.json)<br>
 ### Download [newversionfix.json](https://github.com/user-attachments/files/19396938/newversionfix.json) as well if you're on 1.21.3 or higher<br>
+The fix exists because custom armors don't exist in the same way in these versions compared to older ones. Without it, your copper armors will appear like colored leather armor.
 
 Installation:<br>
 1. Download the file above and place it somewhere in your ValhallaMMO directory
@@ -12,6 +13,8 @@ Installation:<br>
 4. Enjoy your content!
 
 ### Only interested in the upgrades? Download and import [this](https://github.com/user-attachments/files/19646465/upgrades_only.json) instead!
+You will not need to import either of the previous two files then.
+
 
 You should be good to go now
 
