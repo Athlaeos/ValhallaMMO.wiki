@@ -11,6 +11,8 @@ Installation:<br>
 3. If you're on Minecraft version 1.21.3 or higher, execute `/val import newversionfix` as well!
 4. Enjoy your content!
 
+### Only interested in the upgrades? Download and import [this](https://github.com/user-attachments/files/19646465/upgrades_only.json) instead!
+
 You should be good to go now
 
 ## Crafting
