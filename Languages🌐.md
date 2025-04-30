@@ -18,4 +18,4 @@ How to install?<br>
 | Chinese (Taiwan) | minz.cat | Lang: [zh-tw.json](https://github.com/user-attachments/files/17634691/zh-tw.json)<br>Materials: [zh-tw.json](https://github.com/user-attachments/files/19979695/zh-tw.json) | 05/11/2024 |
 | Vietnamese | tuna99_ | Lang: [vi-vn.json](https://github.com/user-attachments/files/16910387/vi-vn.json)<br>Materials: [vi-vn.json](https://github.com/user-attachments/files/19979690/vi-vn.json) |  |
 | Korean | for_cat | Lang: [ko-kr.json](https://github.com/user-attachments/files/18941861/ko-kr.json)<br>Materials: [ko-kr.json](https://github.com/user-attachments/files/19979685/ko-kr.json) | 24/02/2025 |
-| Turkish | lanisse (LanisseLossa) | Kang: [tr-tr.json](https://github.com/user-attachments/files/19979674/tr-tr.json)<br>Materials: [tr-tr.json](https://github.com/user-attachments/files/19979677/tr-tr.json) | 30/04/2025 |
+| Turkish | lanisse (LanisseLossa) | Lang: [tr-tr.json](https://github.com/user-attachments/files/19979674/tr-tr.json)<br>Materials: [tr-tr.json](https://github.com/user-attachments/files/19979677/tr-tr.json) | 30/04/2025 |
