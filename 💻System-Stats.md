@@ -20,6 +20,9 @@ System stats are ValhallaMMO's way of collecting stats from players and entities
 | `HEAVY_ARMOR_FRACTION_IGNORED` | Scalar | `0.0` | Offensive stat, your attacks deal damage as if your opponent has reduced heavy armor. e.g. `0.5`(50%) Armor Penetration would reduce `20.0` Armor to `10.0` Armor |
 | `ARMOR_FLAT_IGNORED` | Value | `0.0` | Offensive stat, your attacks deal damage as if your opponent has reduced armor(any type). e.g. `5.0` Armor Penetration would reduce `10.0` Armor to `5.0` Armor |
 | `ARMOR_FRACTION_IGNORED` | Scalar | `0.0` | Offensive stat, your attacks deal damage as if your opponent has reduced armor(any type). e.g. `0.5`(50%) Armor Penetration would reduce `20.0` Armor to `10.0` Armor |
+| `BACK_PROTECTION` | Scalar | `0.0` | Reduces damage taken while *not* facing the damage source. Only affects attacks from other entities |
+| `FRONT_PROTECTION` | Scalar | `0.0` | Reduces damage taken while facing the damage source. Only affects attacks from other entities |
+| `DAMAGE_ABSORPTION` | Value | `0.0` | Reduces physical damage taken by a flat amount. By default applies before resistances and armor (configurable in config.yml's `damage_formula_physical`) |
 | `HEALTH_BONUS` | Value | `20.0` | Adds to the creature's max health |
 | `HEALTH_MULTIPLIER_BONUS` | Scalar | `1.0` | Multiplies the creature's max health |
 | `MOVEMENT_SPEED_BONUS` | Scalar | `1.0` | Multiplies the creature's movement speed |
@@ -34,6 +37,10 @@ System stats are ValhallaMMO's way of collecting stats from players and entities
 | `GRAVITY` | Scalar | `1.0` | (1.21+) Multiplies how badly the creature is affected by gravity |
 | `SAFE_FALLING_DISTANCE` | Value | `3.0` | (1.21+) Adds to how far the creature would need to fall before taking fall damage |
 | `FALL_DAMAGE_MULTIPLIER` | Scalar | `1.0` | (1.21+) Effectively acts as negative fall damage resistance. Multiplies the fall damage the player takes |
+| `WATER_MOVEMENT_EFFICIENCY_BONUS` | Scalar | `0.0` | (1.21+) Modifies how efficiently the entity can move through water |
+| `SUBMERGED_MINING_SPEED_BONUS` | Scalar | `0.0` | (1.21+) Modifies the mining speed multiplier while submerged. The player's default is 0.2 |
+| `FLIGHT_SPEED_BONUS` | Scalar | `0.0` | (1.21+) Modifies flight speed of flying entities. Does not affect a player's flight speed in creative mode or with an elytra |
+| `OXYGEN_BONUS` | Scalar | `1.0` | (1.21+) Determines how long the player can hold their breath under water. `1.0` would be +100% or double the length |
 | `DAMAGE_DEALT` | Scalar | `1.0` | Multiplies all damage the creature deals |
 | `MELEE_DAMAGE_DEALT` | Scalar | `1.0` | Multiplies all melee damage the creature deals |
 | `RANGED_DAMAGE_DEALT` | Scalar | `1.0` | Multiplies all ranged damage the creature deals |
