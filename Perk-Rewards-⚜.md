@@ -1,3 +1,7 @@
+## A full list of all perk rewards registered to ValhallaMMO by default
+
+This list is massive, over 1000 entries. For this reason, I did not put a description on all of them, as they are fairly self-explanatory by the reward name. The examples listed are meant for the .yml files in which they are intended. These perk rewards are typically used to give perks actual benefits/rewards, thats why they are called perk rewards! <br>An example of file in which they can be used is power_progression.yml, located in ValhallaMMO/skills
+
 | Reward | Type | Description | Example |
 | --- | --- | --- | --- |
 | `alchemy_alchemyexpmultiplier_a`<br>`dd` | double |  | `alchemy_alchemyexpmultiplier_add: 1.0` |
@@ -42,9 +46,9 @@
 | `alchemy_throwvelocity_set` | double |  | `alchemy_throwvelocity_set: 1.0` |
 | `alchemy_transmutationradius_ad`<br>`d` | integer |  | `alchemy_transmutationradius_add: 1` |
 | `alchemy_transmutationradius_se`<br>`t` | integer |  | `alchemy_transmutationradius_set: 1` |
-| `alchemy_transmutations_lock` | list |  | `alchemy_transmutations_lock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `alchemy_transmutations_lock` | list | LIST HERE | `alchemy_transmutations_lock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `alchemy_transmutations_lock_al`<br>`l` | any |  | `alchemy_transmutations_lock_all: []` |
-| `alchemy_transmutations_unlock` | list |  | `alchemy_transmutations_unlock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `alchemy_transmutations_unlock` | list | LIST HERE | `alchemy_transmutations_unlock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `alchemy_transmutations_unlock_`<br>`all` | any |  | `alchemy_transmutations_unlock_all: []` |
 | `archery_ammosavechance_add` | double |  | `archery_ammosavechance_add: 1.0` |
 | `archery_ammosavechance_set` | double |  | `archery_ammosavechance_set: 1.0` |
@@ -112,9 +116,9 @@
 | `archery_stunduration_set` | integer |  | `archery_stunduration_set: 1` |
 | `archery_stunoncrit_set` | boolean |  | `archery_stunoncrit_set: true` |
 | `archery_stunoncrit_toggle` | any |  | `archery_stunoncrit_toggle: []` |
-| `block_conversions_lock` | list |  | `block_conversions_lock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `block_conversions_lock` | list | LIST HERE | `block_conversions_lock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `block_conversions_lock_all` | any |  | `block_conversions_lock_all: []` |
-| `block_conversions_unlock` | list |  | `block_conversions_unlock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `block_conversions_unlock` | list | LIST HERE | `block_conversions_unlock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `block_conversions_unlock_all` | any |  | `block_conversions_unlock_all: []` |
 | `digging_archaeologydefaultrare`<br>`lootchance_add` | double |  | `digging_archaeologydefaultrarelootchance_add: 1.0` |
 | `digging_archaeologydefaultrare`<br>`lootchance_set` | double |  | `digging_archaeologydefaultrarelootchance_set: 1.0` |
@@ -150,7 +154,7 @@
 | `enchanting_activeelementaldama`<br>`geconversion_set` | double |  | `enchanting_activeelementaldamageconversion_set: 1.0` |
 | `enchanting_activeelementaldama`<br>`gemultiplier_add` | double |  | `enchanting_activeelementaldamagemultiplier_add: 1.0` |
 | `enchanting_activeelementaldama`<br>`gemultiplier_set` | double |  | `enchanting_activeelementaldamagemultiplier_set: 1.0` |
-| `enchanting_add_elemental_type` | list |  | `enchanting_add_elemental_type:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `enchanting_add_elemental_type` | list | LIST HERE | `enchanting_add_elemental_type:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `enchanting_anvilskill_add` | double |  | `enchanting_anvilskill_add: 1.0` |
 | `enchanting_anvilskill_set` | double |  | `enchanting_anvilskill_set: 1.0` |
 | `enchanting_anvilskillfractionb`<br>`onus_add` | double |  | `enchanting_anvilskillfractionbonus_add: 1.0` |
@@ -228,7 +232,7 @@
 | `enchanting_newgameplus_set` | integer |  | `enchanting_newgameplus_set: 1` |
 | `enchanting_passiveelementaldam`<br>`ageconversion_add` | double |  | `enchanting_passiveelementaldamageconversion_add: 1.0` |
 | `enchanting_passiveelementaldam`<br>`ageconversion_set` | double |  | `enchanting_passiveelementaldamageconversion_set: 1.0` |
-| `enchanting_remove_elemental_ty`<br>`pe` | list |  | `enchanting_remove_elemental_type:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `enchanting_remove_elemental_ty`<br>`pe` | list | LIST HERE | `enchanting_remove_elemental_type:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `enchanting_set_elemental_type` | string |  | `enchanting_set_elemental_type: 'example'` |
 | `farming_beeaggroimmunity_set` | boolean |  | `farming_beeaggroimmunity_set: true` |
 | `farming_beeaggroimmunity_toggl`<br>`e` | any |  | `farming_beeaggroimmunity_toggle: []` |
@@ -282,7 +286,7 @@
 | `fishing_maxallowedlevel_set` | integer |  | `fishing_maxallowedlevel_set: 1` |
 | `fishing_newgameplus_add` | integer |  | `fishing_newgameplus_add: 1` |
 | `fishing_newgameplus_set` | integer |  | `fishing_newgameplus_set: 1` |
-| `heavyarmor_add_immune_effect` | list |  | `heavyarmor_add_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `heavyarmor_add_immune_effect` | list | LIST HERE | `heavyarmor_add_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `heavyarmor_armorbonusperpiece_`<br>`add` | double |  | `heavyarmor_armorbonusperpiece_add: 1.0` |
 | `heavyarmor_armorbonusperpiece_`<br>`set` | double |  | `heavyarmor_armorbonusperpiece_set: 1.0` |
 | `heavyarmor_armormultiplierperp`<br>`iece_add` | double |  | `heavyarmor_armormultiplierperpiece_add: 1.0` |
@@ -356,7 +360,7 @@
 | `heavyarmor_reflectchanceperpie`<br>`ce_set` | double |  | `heavyarmor_reflectchanceperpiece_set: 1.0` |
 | `heavyarmor_reflectfractionperp`<br>`iece_add` | double |  | `heavyarmor_reflectfractionperpiece_add: 1.0` |
 | `heavyarmor_reflectfractionperp`<br>`iece_set` | double |  | `heavyarmor_reflectfractionperpiece_set: 1.0` |
-| `heavyarmor_remove_immune_effec`<br>`t` | list |  | `heavyarmor_remove_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `heavyarmor_remove_immune_effec`<br>`t` | list | LIST HERE | `heavyarmor_remove_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `heavyarmor_setamount_add` | integer |  | `heavyarmor_setamount_add: 1` |
 | `heavyarmor_setamount_set` | integer |  | `heavyarmor_setamount_set: 1` |
 | `heavyarmor_setarmorbonus_add` | double |  | `heavyarmor_setarmorbonus_add: 1.0` |
@@ -513,7 +517,7 @@
 | `heavyweapons_stunduration_set` | integer |  | `heavyweapons_stunduration_set: 1` |
 | `heavyweapons_stunoncrit_set` | boolean |  | `heavyweapons_stunoncrit_set: true` |
 | `heavyweapons_stunoncrit_toggle` | any |  | `heavyweapons_stunoncrit_toggle: []` |
-| `lightarmor_add_immune_effect` | list |  | `lightarmor_add_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `lightarmor_add_immune_effect` | list | LIST HERE | `lightarmor_add_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `lightarmor_adrenalinecooldown_`<br>`add` | integer |  | `lightarmor_adrenalinecooldown_add: 1` |
 | `lightarmor_adrenalinecooldown_`<br>`set` | integer |  | `lightarmor_adrenalinecooldown_set: 1` |
 | `lightarmor_adrenalinelevel_add` | integer |  | `lightarmor_adrenalinelevel_add: 1` |
@@ -587,7 +591,7 @@
 | `lightarmor_reflectchanceperpie`<br>`ce_set` | double |  | `lightarmor_reflectchanceperpiece_set: 1.0` |
 | `lightarmor_reflectfractionperp`<br>`iece_add` | double |  | `lightarmor_reflectfractionperpiece_add: 1.0` |
 | `lightarmor_reflectfractionperp`<br>`iece_set` | double |  | `lightarmor_reflectfractionperpiece_set: 1.0` |
-| `lightarmor_remove_immune_effec`<br>`t` | list |  | `lightarmor_remove_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `lightarmor_remove_immune_effec`<br>`t` | list | LIST HERE | `lightarmor_remove_immune_effect:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `lightarmor_setamount_add` | integer |  | `lightarmor_setamount_add: 1` |
 | `lightarmor_setamount_set` | integer |  | `lightarmor_setamount_set: 1` |
 | `lightarmor_setarmorbonus_add` | double |  | `lightarmor_setarmorbonus_add: 1.0` |
@@ -788,30 +792,30 @@
 | `mining_tntblastradius_set` | double |  | `mining_tntblastradius_set: 1.0` |
 | `mining_tntdamagereduction_add` | double |  | `mining_tntdamagereduction_add: 1.0` |
 | `mining_tntdamagereduction_set` | double |  | `mining_tntdamagereduction_set: 1.0` |
-| `mining_unbreakableblocks_add` | list |  | `mining_unbreakableblocks_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `mining_unbreakableblocks_add` | list | LIST HERE | `mining_unbreakableblocks_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `mining_unbreakableblocks_clear` | any |  | `mining_unbreakableblocks_clear: []` |
-| `mining_unbreakableblocks_remov`<br>`e` | list |  | `mining_unbreakableblocks_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
-| `mining_veinminerblocks_add` | list |  | `mining_veinminerblocks_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `mining_unbreakableblocks_remov`<br>`e` | list | LIST HERE | `mining_unbreakableblocks_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `mining_veinminerblocks_add` | list | LIST HERE | `mining_veinminerblocks_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `mining_veinminerblocks_clear` | any |  | `mining_veinminerblocks_clear: []` |
-| `mining_veinminerblocks_remove` | list |  | `mining_veinminerblocks_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `mining_veinminerblocks_remove` | list | LIST HERE | `mining_veinminerblocks_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `mining_veinminingcooldown_add` | integer |  | `mining_veinminingcooldown_add: 1` |
 | `mining_veinminingcooldown_set` | integer |  | `mining_veinminingcooldown_set: 1` |
 | `mining_veinmininginstantpickup`<br>`_set` | boolean |  | `mining_veinmininginstantpickup_set: true` |
 | `mining_veinmininginstantpickup`<br>`_toggle` | any |  | `mining_veinmininginstantpickup_toggle: []` |
 | `mining_veinminingunlocked_set` | boolean |  | `mining_veinminingunlocked_set: true` |
 | `mining_veinminingunlocked_togg`<br>`le` | any |  | `mining_veinminingunlocked_toggle: []` |
-| `perks_fake_unlock_add` | list |  | `perks_fake_unlock_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `perks_fake_unlock_add` | list | LIST HERE | `perks_fake_unlock_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `perks_fake_unlock_clear` | any |  | `perks_fake_unlock_clear: []` |
-| `perks_fake_unlock_remove` | list |  | `perks_fake_unlock_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
-| `perks_locked_add` | list |  | `perks_locked_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `perks_fake_unlock_remove` | list | LIST HERE | `perks_fake_unlock_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `perks_locked_add` | list | LIST HERE | `perks_locked_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `perks_locked_clear` | any |  | `perks_locked_clear: []` |
-| `perks_permanently_unlocked_add` | list |  | `perks_permanently_unlocked_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
-| `perks_permanently_unlocked_rem`<br>`ove` | list |  | `perks_permanently_unlocked_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
-| `perks_unlocked_add` | list |  | `perks_unlocked_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
-| `perks_unlocked_remove` | list |  | `perks_unlocked_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
-| `permanent_effects_add` | list |  | `permanent_effects_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `perks_permanently_unlocked_add` | list | LIST HERE | `perks_permanently_unlocked_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `perks_permanently_unlocked_rem`<br>`ove` | list | LIST HERE | `perks_permanently_unlocked_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `perks_unlocked_add` | list | LIST HERE | `perks_unlocked_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `perks_unlocked_remove` | list | LIST HERE | `perks_unlocked_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `permanent_effects_add` | list | LIST HERE | `permanent_effects_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `permanent_effects_clear` | any |  | `permanent_effects_clear: []` |
-| `permanent_effects_remove` | list |  | `permanent_effects_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `permanent_effects_remove` | list | LIST HERE | `permanent_effects_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `power_allskillexpmultiplier_ad`<br>`d` | double |  | `power_allskillexpmultiplier_add: 1.0` |
 | `power_allskillexpmultiplier_se`<br>`t` | double |  | `power_allskillexpmultiplier_set: 1.0` |
 | `power_armorbonus_add` | double |  | `power_armorbonus_add: 1.0` |
@@ -1090,9 +1094,9 @@
 | `power_unarmedattackdamagemulti`<br>`plier_set` | double |  | `power_unarmedattackdamagemultiplier_set: 1.0` |
 | `power_watermovementefficiencyb`<br>`onus_add` | double |  | `power_watermovementefficiencybonus_add: 1.0` |
 | `power_watermovementefficiencyb`<br>`onus_set` | double |  | `power_watermovementefficiencybonus_set: 1.0` |
-| `recipes_lock` | list |  | `recipes_lock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `recipes_lock` | list | LIST HERE | `recipes_lock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `recipes_lock_all` | any |  | `recipes_lock_all: []` |
-| `recipes_unlock` | list |  | `recipes_unlock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `recipes_unlock` | list | LIST HERE | `recipes_unlock:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `recipes_unlock_all` | any |  | `recipes_unlock_all: []` |
 | `refund_skill_alchemy` | string |  | `refund_skill_alchemy: 'example'` |
 | `refund_skill_archery` | string |  | `refund_skill_archery: 'example'` |
@@ -1244,7 +1248,7 @@
 | `woodcutting_maxallowedlevel_se`<br>`t` | integer |  | `woodcutting_maxallowedlevel_set: 1` |
 | `woodcutting_newgameplus_add` | integer |  | `woodcutting_newgameplus_add: 1` |
 | `woodcutting_newgameplus_set` | integer |  | `woodcutting_newgameplus_set: 1` |
-| `woodcutting_treecapitatorblock`<br>`s_add` | list |  | `woodcutting_treecapitatorblocks_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `woodcutting_treecapitatorblock`<br>`s_add` | list | LIST HERE | `woodcutting_treecapitatorblocks_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `woodcutting_treecapitatorblock`<br>`s_add_all` | any |  | `woodcutting_treecapitatorblocks_add_all: []` |
 | `woodcutting_treecapitatorblock`<br>`s_clear` | any |  | `woodcutting_treecapitatorblocks_clear: []` |
 | `woodcutting_treecapitatorblock`<br>`s_remove` | any |  | `woodcutting_treecapitatorblocks_remove: []` |
