@@ -23,6 +23,7 @@ Content Packages are alternative configurations of ValhallaMMO with new or addit
 ### 🎨[Resource Pack](https://github.com/Athlaeos/ValhallaMMO/wiki/Default-Resource-Pack-%F0%9F%8E%A8)
 ### 🧰[Recipes Management](https://github.com/Athlaeos/ValhallaMMO/wiki/Making-custom-recipes)
 ### 🛠[Dynamic Item Modifiers](https://github.com/Athlaeos/ValhallaMMO/wiki/%E2%9A%92Dynamic-Item-Modifiers)
+### ⚜[Perk Rewards](https://github.com/Athlaeos/ValhallaMMO/wiki/Perk-Rewards-%E2%9A%9C)
 ### ⚒[Custom Item Attributes](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%9B%A0Custom-Item-Attributes)
 ### 💻[System Stats](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%92%BBSystem-Stats)
 ### 🌐[Languages](https://github.com/Athlaeos/ValhallaMMO/wiki/Languages%F0%9F%8C%90)
