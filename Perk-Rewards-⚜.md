@@ -1,4 +1,4 @@
-Here's a list of ALL the perk rewards used in ValhallaMMO. \n
+Here's a list of ALL the perk rewards used in ValhallaMMO. <br>
 Most of these are self-explanatory, and there's over 1000 of them, so I'm not gonna fill in all the 
 descriptions. 
 
