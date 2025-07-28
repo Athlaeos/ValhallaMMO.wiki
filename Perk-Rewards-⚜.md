@@ -1,1370 +1,1374 @@
+Here's a list of ALL the perk rewards used in ValhallaMMO. \n
+Most of these are self-explanatory, and there's over 1000 of them, so I'm not gonna fill in all the 
+descriptions. 
+
 | Reward | Type | Description | Example |
 | --- | --- | --- | --- |
-| `alchemy_alchemyexpmultiplier_add` | double | FILL DESCRIPTION HERE | `alchemy_alchemyexpmultiplier_add: 1.0` |
-| `alchemy_alchemyexpmultiplier_set` | double | FILL DESCRIPTION HERE | `alchemy_alchemyexpmultiplier_set: 1.0` |
-| `alchemy_brewingingredientsavechance_add` | double | FILL DESCRIPTION HERE | `alchemy_brewingingredientsavechance_add: 1.0` |
-| `alchemy_brewingingredientsavechance_set` | double | FILL DESCRIPTION HERE | `alchemy_brewingingredientsavechance_set: 1.0` |
-| `alchemy_brewingtimereduction_add` | double | FILL DESCRIPTION HERE | `alchemy_brewingtimereduction_add: 1.0` |
-| `alchemy_brewingtimereduction_set` | double | FILL DESCRIPTION HERE | `alchemy_brewingtimereduction_set: 1.0` |
-| `alchemy_buffbrewingskill_add` | double | FILL DESCRIPTION HERE | `alchemy_buffbrewingskill_add: 1.0` |
-| `alchemy_buffbrewingskill_set` | double | FILL DESCRIPTION HERE | `alchemy_buffbrewingskill_set: 1.0` |
-| `alchemy_buffbrewingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `alchemy_buffbrewingskillfractionbonus_add: 1.0` |
-| `alchemy_buffbrewingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `alchemy_buffbrewingskillfractionbonus_set: 1.0` |
-| `alchemy_debuffbrewingskill_add` | double | FILL DESCRIPTION HERE | `alchemy_debuffbrewingskill_add: 1.0` |
-| `alchemy_debuffbrewingskill_set` | double | FILL DESCRIPTION HERE | `alchemy_debuffbrewingskill_set: 1.0` |
-| `alchemy_debuffbrewingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `alchemy_debuffbrewingskillfractionbonus_add: 1.0` |
-| `alchemy_debuffbrewingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `alchemy_debuffbrewingskillfractionbonus_set: 1.0` |
-| `alchemy_genericbrewingskill_add` | double | FILL DESCRIPTION HERE | `alchemy_genericbrewingskill_add: 1.0` |
-| `alchemy_genericbrewingskill_set` | double | FILL DESCRIPTION HERE | `alchemy_genericbrewingskill_set: 1.0` |
-| `alchemy_genericbrewingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `alchemy_genericbrewingskillfractionbonus_add: 1.0` |
-| `alchemy_genericbrewingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `alchemy_genericbrewingskillfractionbonus_set: 1.0` |
-| `alchemy_lingeringdurationmultiplier_add` | double | FILL DESCRIPTION HERE | `alchemy_lingeringdurationmultiplier_add: 1.0` |
-| `alchemy_lingeringdurationmultiplier_set` | double | FILL DESCRIPTION HERE | `alchemy_lingeringdurationmultiplier_set: 1.0` |
-| `alchemy_lingeringradiusmultiplier_add` | double | FILL DESCRIPTION HERE | `alchemy_lingeringradiusmultiplier_add: 1.0` |
-| `alchemy_lingeringradiusmultiplier_set` | double | FILL DESCRIPTION HERE | `alchemy_lingeringradiusmultiplier_set: 1.0` |
-| `alchemy_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `alchemy_maxallowedlevel_add: 1` |
-| `alchemy_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `alchemy_maxallowedlevel_set: 1` |
-| `alchemy_newgameplus_add` | integer | FILL DESCRIPTION HERE | `alchemy_newgameplus_add: 1` |
-| `alchemy_newgameplus_set` | integer | FILL DESCRIPTION HERE | `alchemy_newgameplus_set: 1` |
-| `alchemy_potioncombiningamplifiermultiplier_add` | double | FILL DESCRIPTION HERE | `alchemy_potioncombiningamplifiermultiplier_add: 1.0` |
-| `alchemy_potioncombiningamplifiermultiplier_set` | double | FILL DESCRIPTION HERE | `alchemy_potioncombiningamplifiermultiplier_set: 1.0` |
-| `alchemy_potioncombiningdurationmultiplier_add` | double | FILL DESCRIPTION HERE | `alchemy_potioncombiningdurationmultiplier_add: 1.0` |
-| `alchemy_potioncombiningdurationmultiplier_set` | double | FILL DESCRIPTION HERE | `alchemy_potioncombiningdurationmultiplier_set: 1.0` |
-| `alchemy_potioncombiningmaxcombinations_add` | integer | FILL DESCRIPTION HERE | `alchemy_potioncombiningmaxcombinations_add: 1` |
-| `alchemy_potioncombiningmaxcombinations_set` | integer | FILL DESCRIPTION HERE | `alchemy_potioncombiningmaxcombinations_set: 1` |
-| `alchemy_potioncombiningunlocked_set` | boolean | FILL DESCRIPTION HERE | `alchemy_potioncombiningunlocked_set: true` |
-| `alchemy_potioncombiningunlocked_toggle` | any | FILL DESCRIPTION HERE | `alchemy_potioncombiningunlocked_toggle: []` |
-| `alchemy_potionsavechance_add` | double | FILL DESCRIPTION HERE | `alchemy_potionsavechance_add: 1.0` |
-| `alchemy_potionsavechance_set` | double | FILL DESCRIPTION HERE | `alchemy_potionsavechance_set: 1.0` |
-| `alchemy_splashintensityminimum_add` | double | FILL DESCRIPTION HERE | `alchemy_splashintensityminimum_add: 1.0` |
-| `alchemy_splashintensityminimum_set` | double | FILL DESCRIPTION HERE | `alchemy_splashintensityminimum_set: 1.0` |
-| `alchemy_throwvelocity_add` | double | FILL DESCRIPTION HERE | `alchemy_throwvelocity_add: 1.0` |
-| `alchemy_throwvelocity_set` | double | FILL DESCRIPTION HERE | `alchemy_throwvelocity_set: 1.0` |
-| `alchemy_transmutationradius_add` | integer | FILL DESCRIPTION HERE | `alchemy_transmutationradius_add: 1` |
-| `alchemy_transmutationradius_set` | integer | FILL DESCRIPTION HERE | `alchemy_transmutationradius_set: 1` |
-| `alchemy_transmutations_lock` | list | FILL DESCRIPTION HERE | ```
+| `alchemy_alchemyexpmultiplier_add` | double |  | `alchemy_alchemyexpmultiplier_add: 1.0` |
+| `alchemy_alchemyexpmultiplier_set` | double |  | `alchemy_alchemyexpmultiplier_set: 1.0` |
+| `alchemy_brewingingredientsavechance_add` | double |  | `alchemy_brewingingredientsavechance_add: 1.0` |
+| `alchemy_brewingingredientsavechance_set` | double |  | `alchemy_brewingingredientsavechance_set: 1.0` |
+| `alchemy_brewingtimereduction_add` | double |  | `alchemy_brewingtimereduction_add: 1.0` |
+| `alchemy_brewingtimereduction_set` | double |  | `alchemy_brewingtimereduction_set: 1.0` |
+| `alchemy_buffbrewingskill_add` | double |  | `alchemy_buffbrewingskill_add: 1.0` |
+| `alchemy_buffbrewingskill_set` | double |  | `alchemy_buffbrewingskill_set: 1.0` |
+| `alchemy_buffbrewingskillfractionbonus_add` | double |  | `alchemy_buffbrewingskillfractionbonus_add: 1.0` |
+| `alchemy_buffbrewingskillfractionbonus_set` | double |  | `alchemy_buffbrewingskillfractionbonus_set: 1.0` |
+| `alchemy_debuffbrewingskill_add` | double |  | `alchemy_debuffbrewingskill_add: 1.0` |
+| `alchemy_debuffbrewingskill_set` | double |  | `alchemy_debuffbrewingskill_set: 1.0` |
+| `alchemy_debuffbrewingskillfractionbonus_add` | double |  | `alchemy_debuffbrewingskillfractionbonus_add: 1.0` |
+| `alchemy_debuffbrewingskillfractionbonus_set` | double |  | `alchemy_debuffbrewingskillfractionbonus_set: 1.0` |
+| `alchemy_genericbrewingskill_add` | double |  | `alchemy_genericbrewingskill_add: 1.0` |
+| `alchemy_genericbrewingskill_set` | double |  | `alchemy_genericbrewingskill_set: 1.0` |
+| `alchemy_genericbrewingskillfractionbonus_add` | double |  | `alchemy_genericbrewingskillfractionbonus_add: 1.0` |
+| `alchemy_genericbrewingskillfractionbonus_set` | double |  | `alchemy_genericbrewingskillfractionbonus_set: 1.0` |
+| `alchemy_lingeringdurationmultiplier_add` | double |  | `alchemy_lingeringdurationmultiplier_add: 1.0` |
+| `alchemy_lingeringdurationmultiplier_set` | double |  | `alchemy_lingeringdurationmultiplier_set: 1.0` |
+| `alchemy_lingeringradiusmultiplier_add` | double |  | `alchemy_lingeringradiusmultiplier_add: 1.0` |
+| `alchemy_lingeringradiusmultiplier_set` | double |  | `alchemy_lingeringradiusmultiplier_set: 1.0` |
+| `alchemy_maxallowedlevel_add` | integer |  | `alchemy_maxallowedlevel_add: 1` |
+| `alchemy_maxallowedlevel_set` | integer |  | `alchemy_maxallowedlevel_set: 1` |
+| `alchemy_newgameplus_add` | integer |  | `alchemy_newgameplus_add: 1` |
+| `alchemy_newgameplus_set` | integer |  | `alchemy_newgameplus_set: 1` |
+| `alchemy_potioncombiningamplifiermultiplier_add` | double |  | `alchemy_potioncombiningamplifiermultiplier_add: 1.0` |
+| `alchemy_potioncombiningamplifiermultiplier_set` | double |  | `alchemy_potioncombiningamplifiermultiplier_set: 1.0` |
+| `alchemy_potioncombiningdurationmultiplier_add` | double |  | `alchemy_potioncombiningdurationmultiplier_add: 1.0` |
+| `alchemy_potioncombiningdurationmultiplier_set` | double |  | `alchemy_potioncombiningdurationmultiplier_set: 1.0` |
+| `alchemy_potioncombiningmaxcombinations_add` | integer |  | `alchemy_potioncombiningmaxcombinations_add: 1` |
+| `alchemy_potioncombiningmaxcombinations_set` | integer |  | `alchemy_potioncombiningmaxcombinations_set: 1` |
+| `alchemy_potioncombiningunlocked_set` | boolean |  | `alchemy_potioncombiningunlocked_set: true` |
+| `alchemy_potioncombiningunlocked_toggle` | any |  | `alchemy_potioncombiningunlocked_toggle: []` |
+| `alchemy_potionsavechance_add` | double |  | `alchemy_potionsavechance_add: 1.0` |
+| `alchemy_potionsavechance_set` | double |  | `alchemy_potionsavechance_set: 1.0` |
+| `alchemy_splashintensityminimum_add` | double |  | `alchemy_splashintensityminimum_add: 1.0` |
+| `alchemy_splashintensityminimum_set` | double |  | `alchemy_splashintensityminimum_set: 1.0` |
+| `alchemy_throwvelocity_add` | double |  | `alchemy_throwvelocity_add: 1.0` |
+| `alchemy_throwvelocity_set` | double |  | `alchemy_throwvelocity_set: 1.0` |
+| `alchemy_transmutationradius_add` | integer |  | `alchemy_transmutationradius_add: 1` |
+| `alchemy_transmutationradius_set` | integer |  | `alchemy_transmutationradius_set: 1` |
+| `alchemy_transmutations_lock` | list |  | ```
 alchemy_transmutations_lock: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `alchemy_transmutations_lock_all` | any | FILL DESCRIPTION HERE | `alchemy_transmutations_lock_all: []` |
-| `alchemy_transmutations_unlock` | list | FILL DESCRIPTION HERE | ```
+| `alchemy_transmutations_lock_all` | any |  | `alchemy_transmutations_lock_all: []` |
+| `alchemy_transmutations_unlock` | list |  | ```
 alchemy_transmutations_unlock: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `alchemy_transmutations_unlock_all` | any | FILL DESCRIPTION HERE | `alchemy_transmutations_unlock_all: []` |
-| `archery_ammosavechance_add` | double | FILL DESCRIPTION HERE | `archery_ammosavechance_add: 1.0` |
-| `archery_ammosavechance_set` | double | FILL DESCRIPTION HERE | `archery_ammosavechance_set: 1.0` |
-| `archery_archeryexpmultiplier_add` | double | FILL DESCRIPTION HERE | `archery_archeryexpmultiplier_add: 1.0` |
-| `archery_archeryexpmultiplier_set` | double | FILL DESCRIPTION HERE | `archery_archeryexpmultiplier_set: 1.0` |
-| `archery_arrowvelocitymultiplier_add` | double | FILL DESCRIPTION HERE | `archery_arrowvelocitymultiplier_add: 1.0` |
-| `archery_arrowvelocitymultiplier_set` | double | FILL DESCRIPTION HERE | `archery_arrowvelocitymultiplier_set: 1.0` |
-| `archery_bleedoncrit_set` | boolean | FILL DESCRIPTION HERE | `archery_bleedoncrit_set: true` |
-| `archery_bleedoncrit_toggle` | any | FILL DESCRIPTION HERE | `archery_bleedoncrit_toggle: []` |
-| `archery_bowcritchance_add` | double | FILL DESCRIPTION HERE | `archery_bowcritchance_add: 1.0` |
-| `archery_bowcritchance_set` | double | FILL DESCRIPTION HERE | `archery_bowcritchance_set: 1.0` |
-| `archery_bowdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `archery_bowdamagemultiplier_add: 1.0` |
-| `archery_bowdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `archery_bowdamagemultiplier_set: 1.0` |
-| `archery_bowstunchance_add` | double | FILL DESCRIPTION HERE | `archery_bowstunchance_add: 1.0` |
-| `archery_bowstunchance_set` | double | FILL DESCRIPTION HERE | `archery_bowstunchance_set: 1.0` |
-| `archery_chargedshotaccuracy_add` | double | FILL DESCRIPTION HERE | `archery_chargedshotaccuracy_add: 1.0` |
-| `archery_chargedshotaccuracy_set` | double | FILL DESCRIPTION HERE | `archery_chargedshotaccuracy_set: 1.0` |
-| `archery_chargedshotcharges_add` | integer | FILL DESCRIPTION HERE | `archery_chargedshotcharges_add: 1` |
-| `archery_chargedshotcharges_set` | integer | FILL DESCRIPTION HERE | `archery_chargedshotcharges_set: 1` |
-| `archery_chargedshotcooldown_add` | integer | FILL DESCRIPTION HERE | `archery_chargedshotcooldown_add: 1` |
-| `archery_chargedshotcooldown_set` | integer | FILL DESCRIPTION HERE | `archery_chargedshotcooldown_set: 1` |
-| `archery_chargedshotcrossbowinstantreload_set` | boolean | FILL DESCRIPTION HERE | `archery_chargedshotcrossbowinstantreload_set: true` |
-| `archery_chargedshotcrossbowinstantreload_toggle` | any | FILL DESCRIPTION HERE | `archery_chargedshotcrossbowinstantreload_toggle: []` |
-| `archery_chargedshotdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `archery_chargedshotdamagemultiplier_add: 1.0` |
-| `archery_chargedshotdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `archery_chargedshotdamagemultiplier_set: 1.0` |
-| `archery_chargedshotfullvelocity_set` | boolean | FILL DESCRIPTION HERE | `archery_chargedshotfullvelocity_set: true` |
-| `archery_chargedshotfullvelocity_toggle` | any | FILL DESCRIPTION HERE | `archery_chargedshotfullvelocity_toggle: []` |
-| `archery_chargedshotknockback_add` | integer | FILL DESCRIPTION HERE | `archery_chargedshotknockback_add: 1` |
-| `archery_chargedshotknockback_set` | integer | FILL DESCRIPTION HERE | `archery_chargedshotknockback_set: 1` |
-| `archery_chargedshotnogravity_set` | boolean | FILL DESCRIPTION HERE | `archery_chargedshotnogravity_set: true` |
-| `archery_chargedshotnogravity_toggle` | any | FILL DESCRIPTION HERE | `archery_chargedshotnogravity_toggle: []` |
-| `archery_chargedshotpiercing_add` | integer | FILL DESCRIPTION HERE | `archery_chargedshotpiercing_add: 1` |
-| `archery_chargedshotpiercing_set` | integer | FILL DESCRIPTION HERE | `archery_chargedshotpiercing_set: 1` |
-| `archery_chargedshotunlocked_set` | boolean | FILL DESCRIPTION HERE | `archery_chargedshotunlocked_set: true` |
-| `archery_chargedshotunlocked_toggle` | any | FILL DESCRIPTION HERE | `archery_chargedshotunlocked_toggle: []` |
-| `archery_chargedshotvelocitybonus_add` | double | FILL DESCRIPTION HERE | `archery_chargedshotvelocitybonus_add: 1.0` |
-| `archery_chargedshotvelocitybonus_set` | double | FILL DESCRIPTION HERE | `archery_chargedshotvelocitybonus_set: 1.0` |
-| `archery_critdamage_add` | double | FILL DESCRIPTION HERE | `archery_critdamage_add: 1.0` |
-| `archery_critdamage_set` | double | FILL DESCRIPTION HERE | `archery_critdamage_set: 1.0` |
-| `archery_critonbleed_set` | boolean | FILL DESCRIPTION HERE | `archery_critonbleed_set: true` |
-| `archery_critonbleed_toggle` | any | FILL DESCRIPTION HERE | `archery_critonbleed_toggle: []` |
-| `archery_critonstealth_set` | boolean | FILL DESCRIPTION HERE | `archery_critonstealth_set: true` |
-| `archery_critonstealth_toggle` | any | FILL DESCRIPTION HERE | `archery_critonstealth_toggle: []` |
-| `archery_critonstun_set` | boolean | FILL DESCRIPTION HERE | `archery_critonstun_set: true` |
-| `archery_critonstun_toggle` | any | FILL DESCRIPTION HERE | `archery_critonstun_toggle: []` |
-| `archery_crossbowcritchance_add` | double | FILL DESCRIPTION HERE | `archery_crossbowcritchance_add: 1.0` |
-| `archery_crossbowcritchance_set` | double | FILL DESCRIPTION HERE | `archery_crossbowcritchance_set: 1.0` |
-| `archery_crossbowdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `archery_crossbowdamagemultiplier_add: 1.0` |
-| `archery_crossbowdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `archery_crossbowdamagemultiplier_set: 1.0` |
-| `archery_crossbowstunchance_add` | double | FILL DESCRIPTION HERE | `archery_crossbowstunchance_add: 1.0` |
-| `archery_crossbowstunchance_set` | double | FILL DESCRIPTION HERE | `archery_crossbowstunchance_set: 1.0` |
-| `archery_distancedamagebase_add` | double | FILL DESCRIPTION HERE | `archery_distancedamagebase_add: 1.0` |
-| `archery_distancedamagebase_set` | double | FILL DESCRIPTION HERE | `archery_distancedamagebase_set: 1.0` |
-| `archery_distancedamagebonus_add` | double | FILL DESCRIPTION HERE | `archery_distancedamagebonus_add: 1.0` |
-| `archery_distancedamagebonus_set` | double | FILL DESCRIPTION HERE | `archery_distancedamagebonus_set: 1.0` |
-| `archery_inaccuracy_add` | double | FILL DESCRIPTION HERE | `archery_inaccuracy_add: 1.0` |
-| `archery_inaccuracy_set` | double | FILL DESCRIPTION HERE | `archery_inaccuracy_set: 1.0` |
-| `archery_infinitydamagemultiplier_add` | double | FILL DESCRIPTION HERE | `archery_infinitydamagemultiplier_add: 1.0` |
-| `archery_infinitydamagemultiplier_set` | double | FILL DESCRIPTION HERE | `archery_infinitydamagemultiplier_set: 1.0` |
-| `archery_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `archery_maxallowedlevel_add: 1` |
-| `archery_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `archery_maxallowedlevel_set: 1` |
-| `archery_newgameplus_add` | integer | FILL DESCRIPTION HERE | `archery_newgameplus_add: 1` |
-| `archery_newgameplus_set` | integer | FILL DESCRIPTION HERE | `archery_newgameplus_set: 1` |
-| `archery_stunduration_add` | integer | FILL DESCRIPTION HERE | `archery_stunduration_add: 1` |
-| `archery_stunduration_set` | integer | FILL DESCRIPTION HERE | `archery_stunduration_set: 1` |
-| `archery_stunoncrit_set` | boolean | FILL DESCRIPTION HERE | `archery_stunoncrit_set: true` |
-| `archery_stunoncrit_toggle` | any | FILL DESCRIPTION HERE | `archery_stunoncrit_toggle: []` |
-| `block_conversions_lock` | list | FILL DESCRIPTION HERE | ```
+| `alchemy_transmutations_unlock_all` | any |  | `alchemy_transmutations_unlock_all: []` |
+| `archery_ammosavechance_add` | double |  | `archery_ammosavechance_add: 1.0` |
+| `archery_ammosavechance_set` | double |  | `archery_ammosavechance_set: 1.0` |
+| `archery_archeryexpmultiplier_add` | double |  | `archery_archeryexpmultiplier_add: 1.0` |
+| `archery_archeryexpmultiplier_set` | double |  | `archery_archeryexpmultiplier_set: 1.0` |
+| `archery_arrowvelocitymultiplier_add` | double |  | `archery_arrowvelocitymultiplier_add: 1.0` |
+| `archery_arrowvelocitymultiplier_set` | double |  | `archery_arrowvelocitymultiplier_set: 1.0` |
+| `archery_bleedoncrit_set` | boolean |  | `archery_bleedoncrit_set: true` |
+| `archery_bleedoncrit_toggle` | any |  | `archery_bleedoncrit_toggle: []` |
+| `archery_bowcritchance_add` | double |  | `archery_bowcritchance_add: 1.0` |
+| `archery_bowcritchance_set` | double |  | `archery_bowcritchance_set: 1.0` |
+| `archery_bowdamagemultiplier_add` | double |  | `archery_bowdamagemultiplier_add: 1.0` |
+| `archery_bowdamagemultiplier_set` | double |  | `archery_bowdamagemultiplier_set: 1.0` |
+| `archery_bowstunchance_add` | double |  | `archery_bowstunchance_add: 1.0` |
+| `archery_bowstunchance_set` | double |  | `archery_bowstunchance_set: 1.0` |
+| `archery_chargedshotaccuracy_add` | double |  | `archery_chargedshotaccuracy_add: 1.0` |
+| `archery_chargedshotaccuracy_set` | double |  | `archery_chargedshotaccuracy_set: 1.0` |
+| `archery_chargedshotcharges_add` | integer |  | `archery_chargedshotcharges_add: 1` |
+| `archery_chargedshotcharges_set` | integer |  | `archery_chargedshotcharges_set: 1` |
+| `archery_chargedshotcooldown_add` | integer |  | `archery_chargedshotcooldown_add: 1` |
+| `archery_chargedshotcooldown_set` | integer |  | `archery_chargedshotcooldown_set: 1` |
+| `archery_chargedshotcrossbowinstantreload_set` | boolean |  | `archery_chargedshotcrossbowinstantreload_set: true` |
+| `archery_chargedshotcrossbowinstantreload_toggle` | any |  | `archery_chargedshotcrossbowinstantreload_toggle: []` |
+| `archery_chargedshotdamagemultiplier_add` | double |  | `archery_chargedshotdamagemultiplier_add: 1.0` |
+| `archery_chargedshotdamagemultiplier_set` | double |  | `archery_chargedshotdamagemultiplier_set: 1.0` |
+| `archery_chargedshotfullvelocity_set` | boolean |  | `archery_chargedshotfullvelocity_set: true` |
+| `archery_chargedshotfullvelocity_toggle` | any |  | `archery_chargedshotfullvelocity_toggle: []` |
+| `archery_chargedshotknockback_add` | integer |  | `archery_chargedshotknockback_add: 1` |
+| `archery_chargedshotknockback_set` | integer |  | `archery_chargedshotknockback_set: 1` |
+| `archery_chargedshotnogravity_set` | boolean |  | `archery_chargedshotnogravity_set: true` |
+| `archery_chargedshotnogravity_toggle` | any |  | `archery_chargedshotnogravity_toggle: []` |
+| `archery_chargedshotpiercing_add` | integer |  | `archery_chargedshotpiercing_add: 1` |
+| `archery_chargedshotpiercing_set` | integer |  | `archery_chargedshotpiercing_set: 1` |
+| `archery_chargedshotunlocked_set` | boolean |  | `archery_chargedshotunlocked_set: true` |
+| `archery_chargedshotunlocked_toggle` | any |  | `archery_chargedshotunlocked_toggle: []` |
+| `archery_chargedshotvelocitybonus_add` | double |  | `archery_chargedshotvelocitybonus_add: 1.0` |
+| `archery_chargedshotvelocitybonus_set` | double |  | `archery_chargedshotvelocitybonus_set: 1.0` |
+| `archery_critdamage_add` | double |  | `archery_critdamage_add: 1.0` |
+| `archery_critdamage_set` | double |  | `archery_critdamage_set: 1.0` |
+| `archery_critonbleed_set` | boolean |  | `archery_critonbleed_set: true` |
+| `archery_critonbleed_toggle` | any |  | `archery_critonbleed_toggle: []` |
+| `archery_critonstealth_set` | boolean |  | `archery_critonstealth_set: true` |
+| `archery_critonstealth_toggle` | any |  | `archery_critonstealth_toggle: []` |
+| `archery_critonstun_set` | boolean |  | `archery_critonstun_set: true` |
+| `archery_critonstun_toggle` | any |  | `archery_critonstun_toggle: []` |
+| `archery_crossbowcritchance_add` | double |  | `archery_crossbowcritchance_add: 1.0` |
+| `archery_crossbowcritchance_set` | double |  | `archery_crossbowcritchance_set: 1.0` |
+| `archery_crossbowdamagemultiplier_add` | double |  | `archery_crossbowdamagemultiplier_add: 1.0` |
+| `archery_crossbowdamagemultiplier_set` | double |  | `archery_crossbowdamagemultiplier_set: 1.0` |
+| `archery_crossbowstunchance_add` | double |  | `archery_crossbowstunchance_add: 1.0` |
+| `archery_crossbowstunchance_set` | double |  | `archery_crossbowstunchance_set: 1.0` |
+| `archery_distancedamagebase_add` | double |  | `archery_distancedamagebase_add: 1.0` |
+| `archery_distancedamagebase_set` | double |  | `archery_distancedamagebase_set: 1.0` |
+| `archery_distancedamagebonus_add` | double |  | `archery_distancedamagebonus_add: 1.0` |
+| `archery_distancedamagebonus_set` | double |  | `archery_distancedamagebonus_set: 1.0` |
+| `archery_inaccuracy_add` | double |  | `archery_inaccuracy_add: 1.0` |
+| `archery_inaccuracy_set` | double |  | `archery_inaccuracy_set: 1.0` |
+| `archery_infinitydamagemultiplier_add` | double |  | `archery_infinitydamagemultiplier_add: 1.0` |
+| `archery_infinitydamagemultiplier_set` | double |  | `archery_infinitydamagemultiplier_set: 1.0` |
+| `archery_maxallowedlevel_add` | integer |  | `archery_maxallowedlevel_add: 1` |
+| `archery_maxallowedlevel_set` | integer |  | `archery_maxallowedlevel_set: 1` |
+| `archery_newgameplus_add` | integer |  | `archery_newgameplus_add: 1` |
+| `archery_newgameplus_set` | integer |  | `archery_newgameplus_set: 1` |
+| `archery_stunduration_add` | integer |  | `archery_stunduration_add: 1` |
+| `archery_stunduration_set` | integer |  | `archery_stunduration_set: 1` |
+| `archery_stunoncrit_set` | boolean |  | `archery_stunoncrit_set: true` |
+| `archery_stunoncrit_toggle` | any |  | `archery_stunoncrit_toggle: []` |
+| `block_conversions_lock` | list |  | ```
 block_conversions_lock: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `block_conversions_lock_all` | any | FILL DESCRIPTION HERE | `block_conversions_lock_all: []` |
-| `block_conversions_unlock` | list | FILL DESCRIPTION HERE | ```
+| `block_conversions_lock_all` | any |  | `block_conversions_lock_all: []` |
+| `block_conversions_unlock` | list |  | ```
 block_conversions_unlock: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `block_conversions_unlock_all` | any | FILL DESCRIPTION HERE | `block_conversions_unlock_all: []` |
-| `digging_archaeologydefaultrarelootchance_add` | double | FILL DESCRIPTION HERE | `digging_archaeologydefaultrarelootchance_add: 1.0` |
-| `digging_archaeologydefaultrarelootchance_set` | double | FILL DESCRIPTION HERE | `digging_archaeologydefaultrarelootchance_set: 1.0` |
-| `digging_archaeologygravelgenerationchance_add` | double | FILL DESCRIPTION HERE | `digging_archaeologygravelgenerationchance_add: 1.0` |
-| `digging_archaeologygravelgenerationchance_set` | double | FILL DESCRIPTION HERE | `digging_archaeologygravelgenerationchance_set: 1.0` |
-| `digging_archaeologygravelnearstructuregenerationchance_add` | double | FILL DESCRIPTION HERE | `digging_archaeologygravelnearstructuregenerationchance_add: 1.0` |
-| `digging_archaeologygravelnearstructuregenerationchance_set` | double | FILL DESCRIPTION HERE | `digging_archaeologygravelnearstructuregenerationchance_set: 1.0` |
-| `digging_archaeologyluck_add` | double | FILL DESCRIPTION HERE | `digging_archaeologyluck_add: 1.0` |
-| `digging_archaeologyluck_set` | double | FILL DESCRIPTION HERE | `digging_archaeologyluck_set: 1.0` |
-| `digging_archaeologyrepeatchance_add` | double | FILL DESCRIPTION HERE | `digging_archaeologyrepeatchance_add: 1.0` |
-| `digging_archaeologyrepeatchance_set` | double | FILL DESCRIPTION HERE | `digging_archaeologyrepeatchance_set: 1.0` |
-| `digging_archaeologysandgenerationchance_add` | double | FILL DESCRIPTION HERE | `digging_archaeologysandgenerationchance_add: 1.0` |
-| `digging_archaeologysandgenerationchance_set` | double | FILL DESCRIPTION HERE | `digging_archaeologysandgenerationchance_set: 1.0` |
-| `digging_archaeologysandnearstructuregenerationchance_add` | double | FILL DESCRIPTION HERE | `digging_archaeologysandnearstructuregenerationchance_add: 1.0` |
-| `digging_archaeologysandnearstructuregenerationchance_set` | double | FILL DESCRIPTION HERE | `digging_archaeologysandnearstructuregenerationchance_set: 1.0` |
-| `digging_blockexperiencerate_add` | double | FILL DESCRIPTION HERE | `digging_blockexperiencerate_add: 1.0` |
-| `digging_blockexperiencerate_set` | double | FILL DESCRIPTION HERE | `digging_blockexperiencerate_set: 1.0` |
-| `digging_diggingdrops_add` | double | FILL DESCRIPTION HERE | `digging_diggingdrops_add: 1.0` |
-| `digging_diggingdrops_set` | double | FILL DESCRIPTION HERE | `digging_diggingdrops_set: 1.0` |
-| `digging_diggingexpmultiplier_add` | double | FILL DESCRIPTION HERE | `digging_diggingexpmultiplier_add: 1.0` |
-| `digging_diggingexpmultiplier_set` | double | FILL DESCRIPTION HERE | `digging_diggingexpmultiplier_set: 1.0` |
-| `digging_diggingluck_add` | double | FILL DESCRIPTION HERE | `digging_diggingluck_add: 1.0` |
-| `digging_diggingluck_set` | double | FILL DESCRIPTION HERE | `digging_diggingluck_set: 1.0` |
-| `digging_diggingspeedbonus_add` | double | FILL DESCRIPTION HERE | `digging_diggingspeedbonus_add: 1.0` |
-| `digging_diggingspeedbonus_set` | double | FILL DESCRIPTION HERE | `digging_diggingspeedbonus_set: 1.0` |
-| `digging_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `digging_maxallowedlevel_add: 1` |
-| `digging_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `digging_maxallowedlevel_set: 1` |
-| `digging_newgameplus_add` | integer | FILL DESCRIPTION HERE | `digging_newgameplus_add: 1` |
-| `digging_newgameplus_set` | integer | FILL DESCRIPTION HERE | `digging_newgameplus_set: 1` |
-| `disable_flight` | any | FILL DESCRIPTION HERE | `disable_flight: []` |
-| `enable_flight` | any | FILL DESCRIPTION HERE | `enable_flight: []` |
-| `enchanting_activeelementaldamageconversion_add` | double | FILL DESCRIPTION HERE | `enchanting_activeelementaldamageconversion_add: 1.0` |
-| `enchanting_activeelementaldamageconversion_set` | double | FILL DESCRIPTION HERE | `enchanting_activeelementaldamageconversion_set: 1.0` |
-| `enchanting_activeelementaldamagemultiplier_add` | double | FILL DESCRIPTION HERE | `enchanting_activeelementaldamagemultiplier_add: 1.0` |
-| `enchanting_activeelementaldamagemultiplier_set` | double | FILL DESCRIPTION HERE | `enchanting_activeelementaldamagemultiplier_set: 1.0` |
-| `enchanting_add_elemental_type` | list | FILL DESCRIPTION HERE | ```
+| `block_conversions_unlock_all` | any |  | `block_conversions_unlock_all: []` |
+| `digging_archaeologydefaultrarelootchance_add` | double |  | `digging_archaeologydefaultrarelootchance_add: 1.0` |
+| `digging_archaeologydefaultrarelootchance_set` | double |  | `digging_archaeologydefaultrarelootchance_set: 1.0` |
+| `digging_archaeologygravelgenerationchance_add` | double |  | `digging_archaeologygravelgenerationchance_add: 1.0` |
+| `digging_archaeologygravelgenerationchance_set` | double |  | `digging_archaeologygravelgenerationchance_set: 1.0` |
+| `digging_archaeologygravelnearstructuregenerationchance_add` | double |  | `digging_archaeologygravelnearstructuregenerationchance_add: 1.0` |
+| `digging_archaeologygravelnearstructuregenerationchance_set` | double |  | `digging_archaeologygravelnearstructuregenerationchance_set: 1.0` |
+| `digging_archaeologyluck_add` | double |  | `digging_archaeologyluck_add: 1.0` |
+| `digging_archaeologyluck_set` | double |  | `digging_archaeologyluck_set: 1.0` |
+| `digging_archaeologyrepeatchance_add` | double |  | `digging_archaeologyrepeatchance_add: 1.0` |
+| `digging_archaeologyrepeatchance_set` | double |  | `digging_archaeologyrepeatchance_set: 1.0` |
+| `digging_archaeologysandgenerationchance_add` | double |  | `digging_archaeologysandgenerationchance_add: 1.0` |
+| `digging_archaeologysandgenerationchance_set` | double |  | `digging_archaeologysandgenerationchance_set: 1.0` |
+| `digging_archaeologysandnearstructuregenerationchance_add` | double |  | `digging_archaeologysandnearstructuregenerationchance_add: 1.0` |
+| `digging_archaeologysandnearstructuregenerationchance_set` | double |  | `digging_archaeologysandnearstructuregenerationchance_set: 1.0` |
+| `digging_blockexperiencerate_add` | double |  | `digging_blockexperiencerate_add: 1.0` |
+| `digging_blockexperiencerate_set` | double |  | `digging_blockexperiencerate_set: 1.0` |
+| `digging_diggingdrops_add` | double |  | `digging_diggingdrops_add: 1.0` |
+| `digging_diggingdrops_set` | double |  | `digging_diggingdrops_set: 1.0` |
+| `digging_diggingexpmultiplier_add` | double |  | `digging_diggingexpmultiplier_add: 1.0` |
+| `digging_diggingexpmultiplier_set` | double |  | `digging_diggingexpmultiplier_set: 1.0` |
+| `digging_diggingluck_add` | double |  | `digging_diggingluck_add: 1.0` |
+| `digging_diggingluck_set` | double |  | `digging_diggingluck_set: 1.0` |
+| `digging_diggingspeedbonus_add` | double |  | `digging_diggingspeedbonus_add: 1.0` |
+| `digging_diggingspeedbonus_set` | double |  | `digging_diggingspeedbonus_set: 1.0` |
+| `digging_maxallowedlevel_add` | integer |  | `digging_maxallowedlevel_add: 1` |
+| `digging_maxallowedlevel_set` | integer |  | `digging_maxallowedlevel_set: 1` |
+| `digging_newgameplus_add` | integer |  | `digging_newgameplus_add: 1` |
+| `digging_newgameplus_set` | integer |  | `digging_newgameplus_set: 1` |
+| `disable_flight` | any |  | `disable_flight: []` |
+| `enable_flight` | any |  | `enable_flight: []` |
+| `enchanting_activeelementaldamageconversion_add` | double |  | `enchanting_activeelementaldamageconversion_add: 1.0` |
+| `enchanting_activeelementaldamageconversion_set` | double |  | `enchanting_activeelementaldamageconversion_set: 1.0` |
+| `enchanting_activeelementaldamagemultiplier_add` | double |  | `enchanting_activeelementaldamagemultiplier_add: 1.0` |
+| `enchanting_activeelementaldamagemultiplier_set` | double |  | `enchanting_activeelementaldamagemultiplier_set: 1.0` |
+| `enchanting_add_elemental_type` | list |  | ```
 enchanting_add_elemental_type: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `enchanting_anvilskill_add` | double | FILL DESCRIPTION HERE | `enchanting_anvilskill_add: 1.0` |
-| `enchanting_anvilskill_set` | double | FILL DESCRIPTION HERE | `enchanting_anvilskill_set: 1.0` |
-| `enchanting_anvilskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `enchanting_anvilskillfractionbonus_add: 1.0` |
-| `enchanting_anvilskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `enchanting_anvilskillfractionbonus_set: 1.0` |
-| `enchanting_clear_elemental_type` | any | FILL DESCRIPTION HERE | `enchanting_clear_elemental_type: []` |
-| `enchanting_enchantingexpmultiplier_add` | double | FILL DESCRIPTION HERE | `enchanting_enchantingexpmultiplier_add: 1.0` |
-| `enchanting_enchantingexpmultiplier_set` | double | FILL DESCRIPTION HERE | `enchanting_enchantingexpmultiplier_set: 1.0` |
-| `enchanting_enchantingskill_add` | double | FILL DESCRIPTION HERE | `enchanting_enchantingskill_add: 1.0` |
-| `enchanting_enchantingskill_set` | double | FILL DESCRIPTION HERE | `enchanting_enchantingskill_set: 1.0` |
-| `enchanting_enchantingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `enchanting_enchantingskillfractionbonus_add: 1.0` |
-| `enchanting_enchantingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `enchanting_enchantingskillfractionbonus_set: 1.0` |
-| `enchanting_enchantmentamplificationchance_add` | double | FILL DESCRIPTION HERE | `enchanting_enchantmentamplificationchance_add: 1.0` |
-| `enchanting_enchantmentamplificationchance_set` | double | FILL DESCRIPTION HERE | `enchanting_enchantmentamplificationchance_set: 1.0` |
-| `enchanting_essencecostperhit_add` | double | FILL DESCRIPTION HERE | `enchanting_essencecostperhit_add: 1.0` |
-| `enchanting_essencecostperhit_set` | double | FILL DESCRIPTION HERE | `enchanting_essencecostperhit_set: 1.0` |
-| `enchanting_essencemultiplier_add` | double | FILL DESCRIPTION HERE | `enchanting_essencemultiplier_add: 1.0` |
-| `enchanting_essencemultiplier_set` | double | FILL DESCRIPTION HERE | `enchanting_essencemultiplier_set: 1.0` |
-| `enchanting_essencerefundchance_add` | double | FILL DESCRIPTION HERE | `enchanting_essencerefundchance_add: 1.0` |
-| `enchanting_essencerefundchance_set` | double | FILL DESCRIPTION HERE | `enchanting_essencerefundchance_set: 1.0` |
-| `enchanting_essencerefundfraction_add` | double | FILL DESCRIPTION HERE | `enchanting_essencerefundfraction_add: 1.0` |
-| `enchanting_essencerefundfraction_set` | double | FILL DESCRIPTION HERE | `enchanting_essencerefundfraction_set: 1.0` |
-| `enchanting_lapissavechance_add` | double | FILL DESCRIPTION HERE | `enchanting_lapissavechance_add: 1.0` |
-| `enchanting_lapissavechance_set` | double | FILL DESCRIPTION HERE | `enchanting_lapissavechance_set: 1.0` |
-| `enchanting_levelbonusblastprotection_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusblastprotection_add: 1` |
-| `enchanting_levelbonusblastprotection_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusblastprotection_set: 1` |
-| `enchanting_levelbonusboa_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusboa_add: 1` |
-| `enchanting_levelbonusboa_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusboa_set: 1` |
-| `enchanting_levelbonusefficiency_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusefficiency_add: 1` |
-| `enchanting_levelbonusefficiency_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusefficiency_set: 1` |
-| `enchanting_levelbonusfeatherfalling_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfeatherfalling_add: 1` |
-| `enchanting_levelbonusfeatherfalling_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfeatherfalling_set: 1` |
-| `enchanting_levelbonusfireaspect_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfireaspect_add: 1` |
-| `enchanting_levelbonusfireaspect_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfireaspect_set: 1` |
-| `enchanting_levelbonusfireprotection_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfireprotection_add: 1` |
-| `enchanting_levelbonusfireprotection_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfireprotection_set: 1` |
-| `enchanting_levelbonusfortune_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfortune_add: 1` |
-| `enchanting_levelbonusfortune_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusfortune_set: 1` |
-| `enchanting_levelbonusgenericdefensive_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusgenericdefensive_add: 1` |
-| `enchanting_levelbonusgenericdefensive_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusgenericdefensive_set: 1` |
-| `enchanting_levelbonusgenericoffensive_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusgenericoffensive_add: 1` |
-| `enchanting_levelbonusgenericoffensive_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusgenericoffensive_set: 1` |
-| `enchanting_levelbonusgenericutility_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusgenericutility_add: 1` |
-| `enchanting_levelbonusgenericutility_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusgenericutility_set: 1` |
-| `enchanting_levelbonusimpaling_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusimpaling_add: 1` |
-| `enchanting_levelbonusimpaling_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusimpaling_set: 1` |
-| `enchanting_levelbonusknockback_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusknockback_add: 1` |
-| `enchanting_levelbonusknockback_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusknockback_set: 1` |
-| `enchanting_levelbonuslooting_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuslooting_add: 1` |
-| `enchanting_levelbonuslooting_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuslooting_set: 1` |
-| `enchanting_levelbonuslots_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuslots_add: 1` |
-| `enchanting_levelbonuslots_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuslots_set: 1` |
-| `enchanting_levelbonuslure_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuslure_add: 1` |
-| `enchanting_levelbonuslure_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuslure_set: 1` |
-| `enchanting_levelbonuspower_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuspower_add: 1` |
-| `enchanting_levelbonuspower_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonuspower_set: 1` |
-| `enchanting_levelbonusprojectileprotection_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusprojectileprotection_add: 1` |
-| `enchanting_levelbonusprojectileprotection_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusprojectileprotection_set: 1` |
-| `enchanting_levelbonusprotection_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusprotection_add: 1` |
-| `enchanting_levelbonusprotection_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusprotection_set: 1` |
-| `enchanting_levelbonussharpness_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonussharpness_add: 1` |
-| `enchanting_levelbonussharpness_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonussharpness_set: 1` |
-| `enchanting_levelbonussmite_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonussmite_add: 1` |
-| `enchanting_levelbonussmite_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonussmite_set: 1` |
-| `enchanting_levelbonussoulspeed_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonussoulspeed_add: 1` |
-| `enchanting_levelbonussoulspeed_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonussoulspeed_set: 1` |
-| `enchanting_levelbonusswiftsneak_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusswiftsneak_add: 1` |
-| `enchanting_levelbonusswiftsneak_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusswiftsneak_set: 1` |
-| `enchanting_levelbonusthorns_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusthorns_add: 1` |
-| `enchanting_levelbonusthorns_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusthorns_set: 1` |
-| `enchanting_levelbonusunbreaking_add` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusunbreaking_add: 1` |
-| `enchanting_levelbonusunbreaking_set` | integer | FILL DESCRIPTION HERE | `enchanting_levelbonusunbreaking_set: 1` |
-| `enchanting_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `enchanting_maxallowedlevel_add: 1` |
-| `enchanting_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `enchanting_maxallowedlevel_set: 1` |
-| `enchanting_newgameplus_add` | integer | FILL DESCRIPTION HERE | `enchanting_newgameplus_add: 1` |
-| `enchanting_newgameplus_set` | integer | FILL DESCRIPTION HERE | `enchanting_newgameplus_set: 1` |
-| `enchanting_passiveelementaldamageconversion_add` | double | FILL DESCRIPTION HERE | `enchanting_passiveelementaldamageconversion_add: 1.0` |
-| `enchanting_passiveelementaldamageconversion_set` | double | FILL DESCRIPTION HERE | `enchanting_passiveelementaldamageconversion_set: 1.0` |
-| `enchanting_remove_elemental_type` | list | FILL DESCRIPTION HERE | ```
+| `enchanting_anvilskill_add` | double |  | `enchanting_anvilskill_add: 1.0` |
+| `enchanting_anvilskill_set` | double |  | `enchanting_anvilskill_set: 1.0` |
+| `enchanting_anvilskillfractionbonus_add` | double |  | `enchanting_anvilskillfractionbonus_add: 1.0` |
+| `enchanting_anvilskillfractionbonus_set` | double |  | `enchanting_anvilskillfractionbonus_set: 1.0` |
+| `enchanting_clear_elemental_type` | any |  | `enchanting_clear_elemental_type: []` |
+| `enchanting_enchantingexpmultiplier_add` | double |  | `enchanting_enchantingexpmultiplier_add: 1.0` |
+| `enchanting_enchantingexpmultiplier_set` | double |  | `enchanting_enchantingexpmultiplier_set: 1.0` |
+| `enchanting_enchantingskill_add` | double |  | `enchanting_enchantingskill_add: 1.0` |
+| `enchanting_enchantingskill_set` | double |  | `enchanting_enchantingskill_set: 1.0` |
+| `enchanting_enchantingskillfractionbonus_add` | double |  | `enchanting_enchantingskillfractionbonus_add: 1.0` |
+| `enchanting_enchantingskillfractionbonus_set` | double |  | `enchanting_enchantingskillfractionbonus_set: 1.0` |
+| `enchanting_enchantmentamplificationchance_add` | double |  | `enchanting_enchantmentamplificationchance_add: 1.0` |
+| `enchanting_enchantmentamplificationchance_set` | double |  | `enchanting_enchantmentamplificationchance_set: 1.0` |
+| `enchanting_essencecostperhit_add` | double |  | `enchanting_essencecostperhit_add: 1.0` |
+| `enchanting_essencecostperhit_set` | double |  | `enchanting_essencecostperhit_set: 1.0` |
+| `enchanting_essencemultiplier_add` | double |  | `enchanting_essencemultiplier_add: 1.0` |
+| `enchanting_essencemultiplier_set` | double |  | `enchanting_essencemultiplier_set: 1.0` |
+| `enchanting_essencerefundchance_add` | double |  | `enchanting_essencerefundchance_add: 1.0` |
+| `enchanting_essencerefundchance_set` | double |  | `enchanting_essencerefundchance_set: 1.0` |
+| `enchanting_essencerefundfraction_add` | double |  | `enchanting_essencerefundfraction_add: 1.0` |
+| `enchanting_essencerefundfraction_set` | double |  | `enchanting_essencerefundfraction_set: 1.0` |
+| `enchanting_lapissavechance_add` | double |  | `enchanting_lapissavechance_add: 1.0` |
+| `enchanting_lapissavechance_set` | double |  | `enchanting_lapissavechance_set: 1.0` |
+| `enchanting_levelbonusblastprotection_add` | integer |  | `enchanting_levelbonusblastprotection_add: 1` |
+| `enchanting_levelbonusblastprotection_set` | integer |  | `enchanting_levelbonusblastprotection_set: 1` |
+| `enchanting_levelbonusboa_add` | integer |  | `enchanting_levelbonusboa_add: 1` |
+| `enchanting_levelbonusboa_set` | integer |  | `enchanting_levelbonusboa_set: 1` |
+| `enchanting_levelbonusefficiency_add` | integer |  | `enchanting_levelbonusefficiency_add: 1` |
+| `enchanting_levelbonusefficiency_set` | integer |  | `enchanting_levelbonusefficiency_set: 1` |
+| `enchanting_levelbonusfeatherfalling_add` | integer |  | `enchanting_levelbonusfeatherfalling_add: 1` |
+| `enchanting_levelbonusfeatherfalling_set` | integer |  | `enchanting_levelbonusfeatherfalling_set: 1` |
+| `enchanting_levelbonusfireaspect_add` | integer |  | `enchanting_levelbonusfireaspect_add: 1` |
+| `enchanting_levelbonusfireaspect_set` | integer |  | `enchanting_levelbonusfireaspect_set: 1` |
+| `enchanting_levelbonusfireprotection_add` | integer |  | `enchanting_levelbonusfireprotection_add: 1` |
+| `enchanting_levelbonusfireprotection_set` | integer |  | `enchanting_levelbonusfireprotection_set: 1` |
+| `enchanting_levelbonusfortune_add` | integer |  | `enchanting_levelbonusfortune_add: 1` |
+| `enchanting_levelbonusfortune_set` | integer |  | `enchanting_levelbonusfortune_set: 1` |
+| `enchanting_levelbonusgenericdefensive_add` | integer |  | `enchanting_levelbonusgenericdefensive_add: 1` |
+| `enchanting_levelbonusgenericdefensive_set` | integer |  | `enchanting_levelbonusgenericdefensive_set: 1` |
+| `enchanting_levelbonusgenericoffensive_add` | integer |  | `enchanting_levelbonusgenericoffensive_add: 1` |
+| `enchanting_levelbonusgenericoffensive_set` | integer |  | `enchanting_levelbonusgenericoffensive_set: 1` |
+| `enchanting_levelbonusgenericutility_add` | integer |  | `enchanting_levelbonusgenericutility_add: 1` |
+| `enchanting_levelbonusgenericutility_set` | integer |  | `enchanting_levelbonusgenericutility_set: 1` |
+| `enchanting_levelbonusimpaling_add` | integer |  | `enchanting_levelbonusimpaling_add: 1` |
+| `enchanting_levelbonusimpaling_set` | integer |  | `enchanting_levelbonusimpaling_set: 1` |
+| `enchanting_levelbonusknockback_add` | integer |  | `enchanting_levelbonusknockback_add: 1` |
+| `enchanting_levelbonusknockback_set` | integer |  | `enchanting_levelbonusknockback_set: 1` |
+| `enchanting_levelbonuslooting_add` | integer |  | `enchanting_levelbonuslooting_add: 1` |
+| `enchanting_levelbonuslooting_set` | integer |  | `enchanting_levelbonuslooting_set: 1` |
+| `enchanting_levelbonuslots_add` | integer |  | `enchanting_levelbonuslots_add: 1` |
+| `enchanting_levelbonuslots_set` | integer |  | `enchanting_levelbonuslots_set: 1` |
+| `enchanting_levelbonuslure_add` | integer |  | `enchanting_levelbonuslure_add: 1` |
+| `enchanting_levelbonuslure_set` | integer |  | `enchanting_levelbonuslure_set: 1` |
+| `enchanting_levelbonuspower_add` | integer |  | `enchanting_levelbonuspower_add: 1` |
+| `enchanting_levelbonuspower_set` | integer |  | `enchanting_levelbonuspower_set: 1` |
+| `enchanting_levelbonusprojectileprotection_add` | integer |  | `enchanting_levelbonusprojectileprotection_add: 1` |
+| `enchanting_levelbonusprojectileprotection_set` | integer |  | `enchanting_levelbonusprojectileprotection_set: 1` |
+| `enchanting_levelbonusprotection_add` | integer |  | `enchanting_levelbonusprotection_add: 1` |
+| `enchanting_levelbonusprotection_set` | integer |  | `enchanting_levelbonusprotection_set: 1` |
+| `enchanting_levelbonussharpness_add` | integer |  | `enchanting_levelbonussharpness_add: 1` |
+| `enchanting_levelbonussharpness_set` | integer |  | `enchanting_levelbonussharpness_set: 1` |
+| `enchanting_levelbonussmite_add` | integer |  | `enchanting_levelbonussmite_add: 1` |
+| `enchanting_levelbonussmite_set` | integer |  | `enchanting_levelbonussmite_set: 1` |
+| `enchanting_levelbonussoulspeed_add` | integer |  | `enchanting_levelbonussoulspeed_add: 1` |
+| `enchanting_levelbonussoulspeed_set` | integer |  | `enchanting_levelbonussoulspeed_set: 1` |
+| `enchanting_levelbonusswiftsneak_add` | integer |  | `enchanting_levelbonusswiftsneak_add: 1` |
+| `enchanting_levelbonusswiftsneak_set` | integer |  | `enchanting_levelbonusswiftsneak_set: 1` |
+| `enchanting_levelbonusthorns_add` | integer |  | `enchanting_levelbonusthorns_add: 1` |
+| `enchanting_levelbonusthorns_set` | integer |  | `enchanting_levelbonusthorns_set: 1` |
+| `enchanting_levelbonusunbreaking_add` | integer |  | `enchanting_levelbonusunbreaking_add: 1` |
+| `enchanting_levelbonusunbreaking_set` | integer |  | `enchanting_levelbonusunbreaking_set: 1` |
+| `enchanting_maxallowedlevel_add` | integer |  | `enchanting_maxallowedlevel_add: 1` |
+| `enchanting_maxallowedlevel_set` | integer |  | `enchanting_maxallowedlevel_set: 1` |
+| `enchanting_newgameplus_add` | integer |  | `enchanting_newgameplus_add: 1` |
+| `enchanting_newgameplus_set` | integer |  | `enchanting_newgameplus_set: 1` |
+| `enchanting_passiveelementaldamageconversion_add` | double |  | `enchanting_passiveelementaldamageconversion_add: 1.0` |
+| `enchanting_passiveelementaldamageconversion_set` | double |  | `enchanting_passiveelementaldamageconversion_set: 1.0` |
+| `enchanting_remove_elemental_type` | list |  | ```
 enchanting_remove_elemental_type: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `enchanting_set_elemental_type` | string | FILL DESCRIPTION HERE | `enchanting_set_elemental_type: 'example'` |
-| `farming_beeaggroimmunity_set` | boolean | FILL DESCRIPTION HERE | `farming_beeaggroimmunity_set: true` |
-| `farming_beeaggroimmunity_toggle` | any | FILL DESCRIPTION HERE | `farming_beeaggroimmunity_toggle: []` |
-| `farming_breedingexperiencemultiplier_add` | double | FILL DESCRIPTION HERE | `farming_breedingexperiencemultiplier_add: 1.0` |
-| `farming_breedingexperiencemultiplier_set` | double | FILL DESCRIPTION HERE | `farming_breedingexperiencemultiplier_set: 1.0` |
-| `farming_butcherydamagemultiplier_add` | double | FILL DESCRIPTION HERE | `farming_butcherydamagemultiplier_add: 1.0` |
-| `farming_butcherydamagemultiplier_set` | double | FILL DESCRIPTION HERE | `farming_butcherydamagemultiplier_set: 1.0` |
-| `farming_butcherydrops_add` | double | FILL DESCRIPTION HERE | `farming_butcherydrops_add: 1.0` |
-| `farming_butcherydrops_set` | double | FILL DESCRIPTION HERE | `farming_butcherydrops_set: 1.0` |
-| `farming_butcheryluck_add` | double | FILL DESCRIPTION HERE | `farming_butcheryluck_add: 1.0` |
-| `farming_butcheryluck_set` | double | FILL DESCRIPTION HERE | `farming_butcheryluck_set: 1.0` |
-| `farming_farmingdrops_add` | double | FILL DESCRIPTION HERE | `farming_farmingdrops_add: 1.0` |
-| `farming_farmingdrops_set` | double | FILL DESCRIPTION HERE | `farming_farmingdrops_set: 1.0` |
-| `farming_farmingexperiencerate_add` | double | FILL DESCRIPTION HERE | `farming_farmingexperiencerate_add: 1.0` |
-| `farming_farmingexperiencerate_set` | double | FILL DESCRIPTION HERE | `farming_farmingexperiencerate_set: 1.0` |
-| `farming_farmingexpmultiplier_add` | double | FILL DESCRIPTION HERE | `farming_farmingexpmultiplier_add: 1.0` |
-| `farming_farmingexpmultiplier_set` | double | FILL DESCRIPTION HERE | `farming_farmingexpmultiplier_set: 1.0` |
-| `farming_farmingluck_add` | double | FILL DESCRIPTION HERE | `farming_farmingluck_add: 1.0` |
-| `farming_farmingluck_set` | double | FILL DESCRIPTION HERE | `farming_farmingluck_set: 1.0` |
-| `farming_fieldharvestcooldown_add` | integer | FILL DESCRIPTION HERE | `farming_fieldharvestcooldown_add: 1` |
-| `farming_fieldharvestcooldown_set` | integer | FILL DESCRIPTION HERE | `farming_fieldharvestcooldown_set: 1` |
-| `farming_fieldharvestinstantpickup_set` | boolean | FILL DESCRIPTION HERE | `farming_fieldharvestinstantpickup_set: true` |
-| `farming_fieldharvestinstantpickup_toggle` | any | FILL DESCRIPTION HERE | `farming_fieldharvestinstantpickup_toggle: []` |
-| `farming_fieldharvestunlocked_set` | boolean | FILL DESCRIPTION HERE | `farming_fieldharvestunlocked_set: true` |
-| `farming_fieldharvestunlocked_toggle` | any | FILL DESCRIPTION HERE | `farming_fieldharvestunlocked_toggle: []` |
-| `farming_growuptimemultiplier_add` | double | FILL DESCRIPTION HERE | `farming_growuptimemultiplier_add: 1.0` |
-| `farming_growuptimemultiplier_set` | double | FILL DESCRIPTION HERE | `farming_growuptimemultiplier_set: 1.0` |
-| `farming_hivehoneysavechance_add` | double | FILL DESCRIPTION HERE | `farming_hivehoneysavechance_add: 1.0` |
-| `farming_hivehoneysavechance_set` | double | FILL DESCRIPTION HERE | `farming_hivehoneysavechance_set: 1.0` |
-| `farming_instantgrowthrate_add` | double | FILL DESCRIPTION HERE | `farming_instantgrowthrate_add: 1.0` |
-| `farming_instantgrowthrate_set` | double | FILL DESCRIPTION HERE | `farming_instantgrowthrate_set: 1.0` |
-| `farming_instantharvesting_set` | boolean | FILL DESCRIPTION HERE | `farming_instantharvesting_set: true` |
-| `farming_instantharvesting_toggle` | any | FILL DESCRIPTION HERE | `farming_instantharvesting_toggle: []` |
-| `farming_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `farming_maxallowedlevel_add: 1` |
-| `farming_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `farming_maxallowedlevel_set: 1` |
-| `farming_newgameplus_add` | integer | FILL DESCRIPTION HERE | `farming_newgameplus_add: 1` |
-| `farming_newgameplus_set` | integer | FILL DESCRIPTION HERE | `farming_newgameplus_set: 1` |
-| `fishing_baitsavechance_add` | double | FILL DESCRIPTION HERE | `fishing_baitsavechance_add: 1.0` |
-| `fishing_baitsavechance_set` | double | FILL DESCRIPTION HERE | `fishing_baitsavechance_set: 1.0` |
-| `fishing_fishingdrops_add` | double | FILL DESCRIPTION HERE | `fishing_fishingdrops_add: 1.0` |
-| `fishing_fishingdrops_set` | double | FILL DESCRIPTION HERE | `fishing_fishingdrops_set: 1.0` |
-| `fishing_fishingessencemultiplier_add` | double | FILL DESCRIPTION HERE | `fishing_fishingessencemultiplier_add: 1.0` |
-| `fishing_fishingessencemultiplier_set` | double | FILL DESCRIPTION HERE | `fishing_fishingessencemultiplier_set: 1.0` |
-| `fishing_fishingexpmultiplier_add` | double | FILL DESCRIPTION HERE | `fishing_fishingexpmultiplier_add: 1.0` |
-| `fishing_fishingexpmultiplier_set` | double | FILL DESCRIPTION HERE | `fishing_fishingexpmultiplier_set: 1.0` |
-| `fishing_fishingluck_add` | double | FILL DESCRIPTION HERE | `fishing_fishingluck_add: 1.0` |
-| `fishing_fishingluck_set` | double | FILL DESCRIPTION HERE | `fishing_fishingluck_set: 1.0` |
-| `fishing_fishingspeedbonus_add` | double | FILL DESCRIPTION HERE | `fishing_fishingspeedbonus_add: 1.0` |
-| `fishing_fishingspeedbonus_set` | double | FILL DESCRIPTION HERE | `fishing_fishingspeedbonus_set: 1.0` |
-| `fishing_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `fishing_maxallowedlevel_add: 1` |
-| `fishing_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `fishing_maxallowedlevel_set: 1` |
-| `fishing_newgameplus_add` | integer | FILL DESCRIPTION HERE | `fishing_newgameplus_add: 1` |
-| `fishing_newgameplus_set` | integer | FILL DESCRIPTION HERE | `fishing_newgameplus_set: 1` |
-| `heavyarmor_add_immune_effect` | list | FILL DESCRIPTION HERE | ```
+| `enchanting_set_elemental_type` | string |  | `enchanting_set_elemental_type: 'example'` |
+| `farming_beeaggroimmunity_set` | boolean |  | `farming_beeaggroimmunity_set: true` |
+| `farming_beeaggroimmunity_toggle` | any |  | `farming_beeaggroimmunity_toggle: []` |
+| `farming_breedingexperiencemultiplier_add` | double |  | `farming_breedingexperiencemultiplier_add: 1.0` |
+| `farming_breedingexperiencemultiplier_set` | double |  | `farming_breedingexperiencemultiplier_set: 1.0` |
+| `farming_butcherydamagemultiplier_add` | double |  | `farming_butcherydamagemultiplier_add: 1.0` |
+| `farming_butcherydamagemultiplier_set` | double |  | `farming_butcherydamagemultiplier_set: 1.0` |
+| `farming_butcherydrops_add` | double |  | `farming_butcherydrops_add: 1.0` |
+| `farming_butcherydrops_set` | double |  | `farming_butcherydrops_set: 1.0` |
+| `farming_butcheryluck_add` | double |  | `farming_butcheryluck_add: 1.0` |
+| `farming_butcheryluck_set` | double |  | `farming_butcheryluck_set: 1.0` |
+| `farming_farmingdrops_add` | double |  | `farming_farmingdrops_add: 1.0` |
+| `farming_farmingdrops_set` | double |  | `farming_farmingdrops_set: 1.0` |
+| `farming_farmingexperiencerate_add` | double |  | `farming_farmingexperiencerate_add: 1.0` |
+| `farming_farmingexperiencerate_set` | double |  | `farming_farmingexperiencerate_set: 1.0` |
+| `farming_farmingexpmultiplier_add` | double |  | `farming_farmingexpmultiplier_add: 1.0` |
+| `farming_farmingexpmultiplier_set` | double |  | `farming_farmingexpmultiplier_set: 1.0` |
+| `farming_farmingluck_add` | double |  | `farming_farmingluck_add: 1.0` |
+| `farming_farmingluck_set` | double |  | `farming_farmingluck_set: 1.0` |
+| `farming_fieldharvestcooldown_add` | integer |  | `farming_fieldharvestcooldown_add: 1` |
+| `farming_fieldharvestcooldown_set` | integer |  | `farming_fieldharvestcooldown_set: 1` |
+| `farming_fieldharvestinstantpickup_set` | boolean |  | `farming_fieldharvestinstantpickup_set: true` |
+| `farming_fieldharvestinstantpickup_toggle` | any |  | `farming_fieldharvestinstantpickup_toggle: []` |
+| `farming_fieldharvestunlocked_set` | boolean |  | `farming_fieldharvestunlocked_set: true` |
+| `farming_fieldharvestunlocked_toggle` | any |  | `farming_fieldharvestunlocked_toggle: []` |
+| `farming_growuptimemultiplier_add` | double |  | `farming_growuptimemultiplier_add: 1.0` |
+| `farming_growuptimemultiplier_set` | double |  | `farming_growuptimemultiplier_set: 1.0` |
+| `farming_hivehoneysavechance_add` | double |  | `farming_hivehoneysavechance_add: 1.0` |
+| `farming_hivehoneysavechance_set` | double |  | `farming_hivehoneysavechance_set: 1.0` |
+| `farming_instantgrowthrate_add` | double |  | `farming_instantgrowthrate_add: 1.0` |
+| `farming_instantgrowthrate_set` | double |  | `farming_instantgrowthrate_set: 1.0` |
+| `farming_instantharvesting_set` | boolean |  | `farming_instantharvesting_set: true` |
+| `farming_instantharvesting_toggle` | any |  | `farming_instantharvesting_toggle: []` |
+| `farming_maxallowedlevel_add` | integer |  | `farming_maxallowedlevel_add: 1` |
+| `farming_maxallowedlevel_set` | integer |  | `farming_maxallowedlevel_set: 1` |
+| `farming_newgameplus_add` | integer |  | `farming_newgameplus_add: 1` |
+| `farming_newgameplus_set` | integer |  | `farming_newgameplus_set: 1` |
+| `fishing_baitsavechance_add` | double |  | `fishing_baitsavechance_add: 1.0` |
+| `fishing_baitsavechance_set` | double |  | `fishing_baitsavechance_set: 1.0` |
+| `fishing_fishingdrops_add` | double |  | `fishing_fishingdrops_add: 1.0` |
+| `fishing_fishingdrops_set` | double |  | `fishing_fishingdrops_set: 1.0` |
+| `fishing_fishingessencemultiplier_add` | double |  | `fishing_fishingessencemultiplier_add: 1.0` |
+| `fishing_fishingessencemultiplier_set` | double |  | `fishing_fishingessencemultiplier_set: 1.0` |
+| `fishing_fishingexpmultiplier_add` | double |  | `fishing_fishingexpmultiplier_add: 1.0` |
+| `fishing_fishingexpmultiplier_set` | double |  | `fishing_fishingexpmultiplier_set: 1.0` |
+| `fishing_fishingluck_add` | double |  | `fishing_fishingluck_add: 1.0` |
+| `fishing_fishingluck_set` | double |  | `fishing_fishingluck_set: 1.0` |
+| `fishing_fishingspeedbonus_add` | double |  | `fishing_fishingspeedbonus_add: 1.0` |
+| `fishing_fishingspeedbonus_set` | double |  | `fishing_fishingspeedbonus_set: 1.0` |
+| `fishing_maxallowedlevel_add` | integer |  | `fishing_maxallowedlevel_add: 1` |
+| `fishing_maxallowedlevel_set` | integer |  | `fishing_maxallowedlevel_set: 1` |
+| `fishing_newgameplus_add` | integer |  | `fishing_newgameplus_add: 1` |
+| `fishing_newgameplus_set` | integer |  | `fishing_newgameplus_set: 1` |
+| `heavyarmor_add_immune_effect` | list |  | ```
 heavyarmor_add_immune_effect: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `heavyarmor_armorbonusperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_armorbonusperpiece_add: 1.0` |
-| `heavyarmor_armorbonusperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_armorbonusperpiece_set: 1.0` |
-| `heavyarmor_armormultiplierperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_armormultiplierperpiece_add: 1.0` |
-| `heavyarmor_armormultiplierperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_armormultiplierperpiece_set: 1.0` |
-| `heavyarmor_bleedresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_bleedresistanceperpiece_add: 1.0` |
-| `heavyarmor_bleedresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_bleedresistanceperpiece_set: 1.0` |
-| `heavyarmor_bludgeoningresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_bludgeoningresistanceperpiece_add: 1.0` |
-| `heavyarmor_bludgeoningresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_bludgeoningresistanceperpiece_set: 1.0` |
-| `heavyarmor_clear_immune_effects` | any | FILL DESCRIPTION HERE | `heavyarmor_clear_immune_effects: []` |
-| `heavyarmor_critchanceresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_critchanceresistanceperpiece_add: 1.0` |
-| `heavyarmor_critchanceresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_critchanceresistanceperpiece_set: 1.0` |
-| `heavyarmor_critdamageresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_critdamageresistanceperpiece_add: 1.0` |
-| `heavyarmor_critdamageresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_critdamageresistanceperpiece_set: 1.0` |
-| `heavyarmor_damageresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_damageresistanceperpiece_add: 1.0` |
-| `heavyarmor_damageresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_damageresistanceperpiece_set: 1.0` |
-| `heavyarmor_dodgechanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_dodgechanceperpiece_add: 1.0` |
-| `heavyarmor_dodgechanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_dodgechanceperpiece_set: 1.0` |
-| `heavyarmor_explosionresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_explosionresistanceperpiece_add: 1.0` |
-| `heavyarmor_explosionresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_explosionresistanceperpiece_set: 1.0` |
-| `heavyarmor_falldamageresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_falldamageresistanceperpiece_add: 1.0` |
-| `heavyarmor_falldamageresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_falldamageresistanceperpiece_set: 1.0` |
-| `heavyarmor_fireresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_fireresistanceperpiece_add: 1.0` |
-| `heavyarmor_fireresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_fireresistanceperpiece_set: 1.0` |
-| `heavyarmor_freezingresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_freezingresistanceperpiece_add: 1.0` |
-| `heavyarmor_freezingresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_freezingresistanceperpiece_set: 1.0` |
-| `heavyarmor_healingbonusperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_healingbonusperpiece_add: 1.0` |
-| `heavyarmor_healingbonusperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_healingbonusperpiece_set: 1.0` |
-| `heavyarmor_heavyarmorexpmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyarmor_heavyarmorexpmultiplier_add: 1.0` |
-| `heavyarmor_heavyarmorexpmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyarmor_heavyarmorexpmultiplier_set: 1.0` |
-| `heavyarmor_heavyarmormultiplier_add` | double | FILL DESCRIPTION HERE | `heavyarmor_heavyarmormultiplier_add: 1.0` |
-| `heavyarmor_heavyarmormultiplier_set` | double | FILL DESCRIPTION HERE | `heavyarmor_heavyarmormultiplier_set: 1.0` |
-| `heavyarmor_hungersavechanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_hungersavechanceperpiece_add: 1.0` |
-| `heavyarmor_hungersavechanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_hungersavechanceperpiece_set: 1.0` |
-| `heavyarmor_immunityflatbonusperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_immunityflatbonusperpiece_add: 1.0` |
-| `heavyarmor_immunityflatbonusperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_immunityflatbonusperpiece_set: 1.0` |
-| `heavyarmor_immunityfractionbonusperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_immunityfractionbonusperpiece_add: 1.0` |
-| `heavyarmor_immunityfractionbonusperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_immunityfractionbonusperpiece_set: 1.0` |
-| `heavyarmor_knockbackresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_knockbackresistanceperpiece_add: 1.0` |
-| `heavyarmor_knockbackresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_knockbackresistanceperpiece_set: 1.0` |
-| `heavyarmor_lightningresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_lightningresistanceperpiece_add: 1.0` |
-| `heavyarmor_lightningresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_lightningresistanceperpiece_set: 1.0` |
-| `heavyarmor_magicresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_magicresistanceperpiece_add: 1.0` |
-| `heavyarmor_magicresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_magicresistanceperpiece_set: 1.0` |
-| `heavyarmor_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `heavyarmor_maxallowedlevel_add: 1` |
-| `heavyarmor_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `heavyarmor_maxallowedlevel_set: 1` |
-| `heavyarmor_meleeresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_meleeresistanceperpiece_add: 1.0` |
-| `heavyarmor_meleeresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_meleeresistanceperpiece_set: 1.0` |
-| `heavyarmor_movementspeedperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_movementspeedperpiece_add: 1.0` |
-| `heavyarmor_movementspeedperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_movementspeedperpiece_set: 1.0` |
-| `heavyarmor_necroticresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_necroticresistanceperpiece_add: 1.0` |
-| `heavyarmor_necroticresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_necroticresistanceperpiece_set: 1.0` |
-| `heavyarmor_newgameplus_add` | integer | FILL DESCRIPTION HERE | `heavyarmor_newgameplus_add: 1` |
-| `heavyarmor_newgameplus_set` | integer | FILL DESCRIPTION HERE | `heavyarmor_newgameplus_set: 1` |
-| `heavyarmor_poisonresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_poisonresistanceperpiece_add: 1.0` |
-| `heavyarmor_poisonresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_poisonresistanceperpiece_set: 1.0` |
-| `heavyarmor_projectileresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_projectileresistanceperpiece_add: 1.0` |
-| `heavyarmor_projectileresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_projectileresistanceperpiece_set: 1.0` |
-| `heavyarmor_pvpresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_pvpresistanceperpiece_add: 1.0` |
-| `heavyarmor_pvpresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_pvpresistanceperpiece_set: 1.0` |
-| `heavyarmor_radiantresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_radiantresistanceperpiece_add: 1.0` |
-| `heavyarmor_radiantresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_radiantresistanceperpiece_set: 1.0` |
-| `heavyarmor_ragecooldown_add` | integer | FILL DESCRIPTION HERE | `heavyarmor_ragecooldown_add: 1` |
-| `heavyarmor_ragecooldown_set` | integer | FILL DESCRIPTION HERE | `heavyarmor_ragecooldown_set: 1` |
-| `heavyarmor_ragelevel_add` | integer | FILL DESCRIPTION HERE | `heavyarmor_ragelevel_add: 1` |
-| `heavyarmor_ragelevel_set` | integer | FILL DESCRIPTION HERE | `heavyarmor_ragelevel_set: 1` |
-| `heavyarmor_ragethreshold_add` | double | FILL DESCRIPTION HERE | `heavyarmor_ragethreshold_add: 1.0` |
-| `heavyarmor_ragethreshold_set` | double | FILL DESCRIPTION HERE | `heavyarmor_ragethreshold_set: 1.0` |
-| `heavyarmor_rageunlocked_set` | boolean | FILL DESCRIPTION HERE | `heavyarmor_rageunlocked_set: true` |
-| `heavyarmor_rageunlocked_toggle` | any | FILL DESCRIPTION HERE | `heavyarmor_rageunlocked_toggle: []` |
-| `heavyarmor_reflectchanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_reflectchanceperpiece_add: 1.0` |
-| `heavyarmor_reflectchanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_reflectchanceperpiece_set: 1.0` |
-| `heavyarmor_reflectfractionperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_reflectfractionperpiece_add: 1.0` |
-| `heavyarmor_reflectfractionperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_reflectfractionperpiece_set: 1.0` |
-| `heavyarmor_remove_immune_effect` | list | FILL DESCRIPTION HERE | ```
+| `heavyarmor_armorbonusperpiece_add` | double |  | `heavyarmor_armorbonusperpiece_add: 1.0` |
+| `heavyarmor_armorbonusperpiece_set` | double |  | `heavyarmor_armorbonusperpiece_set: 1.0` |
+| `heavyarmor_armormultiplierperpiece_add` | double |  | `heavyarmor_armormultiplierperpiece_add: 1.0` |
+| `heavyarmor_armormultiplierperpiece_set` | double |  | `heavyarmor_armormultiplierperpiece_set: 1.0` |
+| `heavyarmor_bleedresistanceperpiece_add` | double |  | `heavyarmor_bleedresistanceperpiece_add: 1.0` |
+| `heavyarmor_bleedresistanceperpiece_set` | double |  | `heavyarmor_bleedresistanceperpiece_set: 1.0` |
+| `heavyarmor_bludgeoningresistanceperpiece_add` | double |  | `heavyarmor_bludgeoningresistanceperpiece_add: 1.0` |
+| `heavyarmor_bludgeoningresistanceperpiece_set` | double |  | `heavyarmor_bludgeoningresistanceperpiece_set: 1.0` |
+| `heavyarmor_clear_immune_effects` | any |  | `heavyarmor_clear_immune_effects: []` |
+| `heavyarmor_critchanceresistanceperpiece_add` | double |  | `heavyarmor_critchanceresistanceperpiece_add: 1.0` |
+| `heavyarmor_critchanceresistanceperpiece_set` | double |  | `heavyarmor_critchanceresistanceperpiece_set: 1.0` |
+| `heavyarmor_critdamageresistanceperpiece_add` | double |  | `heavyarmor_critdamageresistanceperpiece_add: 1.0` |
+| `heavyarmor_critdamageresistanceperpiece_set` | double |  | `heavyarmor_critdamageresistanceperpiece_set: 1.0` |
+| `heavyarmor_damageresistanceperpiece_add` | double |  | `heavyarmor_damageresistanceperpiece_add: 1.0` |
+| `heavyarmor_damageresistanceperpiece_set` | double |  | `heavyarmor_damageresistanceperpiece_set: 1.0` |
+| `heavyarmor_dodgechanceperpiece_add` | double |  | `heavyarmor_dodgechanceperpiece_add: 1.0` |
+| `heavyarmor_dodgechanceperpiece_set` | double |  | `heavyarmor_dodgechanceperpiece_set: 1.0` |
+| `heavyarmor_explosionresistanceperpiece_add` | double |  | `heavyarmor_explosionresistanceperpiece_add: 1.0` |
+| `heavyarmor_explosionresistanceperpiece_set` | double |  | `heavyarmor_explosionresistanceperpiece_set: 1.0` |
+| `heavyarmor_falldamageresistanceperpiece_add` | double |  | `heavyarmor_falldamageresistanceperpiece_add: 1.0` |
+| `heavyarmor_falldamageresistanceperpiece_set` | double |  | `heavyarmor_falldamageresistanceperpiece_set: 1.0` |
+| `heavyarmor_fireresistanceperpiece_add` | double |  | `heavyarmor_fireresistanceperpiece_add: 1.0` |
+| `heavyarmor_fireresistanceperpiece_set` | double |  | `heavyarmor_fireresistanceperpiece_set: 1.0` |
+| `heavyarmor_freezingresistanceperpiece_add` | double |  | `heavyarmor_freezingresistanceperpiece_add: 1.0` |
+| `heavyarmor_freezingresistanceperpiece_set` | double |  | `heavyarmor_freezingresistanceperpiece_set: 1.0` |
+| `heavyarmor_healingbonusperpiece_add` | double |  | `heavyarmor_healingbonusperpiece_add: 1.0` |
+| `heavyarmor_healingbonusperpiece_set` | double |  | `heavyarmor_healingbonusperpiece_set: 1.0` |
+| `heavyarmor_heavyarmorexpmultiplier_add` | double |  | `heavyarmor_heavyarmorexpmultiplier_add: 1.0` |
+| `heavyarmor_heavyarmorexpmultiplier_set` | double |  | `heavyarmor_heavyarmorexpmultiplier_set: 1.0` |
+| `heavyarmor_heavyarmormultiplier_add` | double |  | `heavyarmor_heavyarmormultiplier_add: 1.0` |
+| `heavyarmor_heavyarmormultiplier_set` | double |  | `heavyarmor_heavyarmormultiplier_set: 1.0` |
+| `heavyarmor_hungersavechanceperpiece_add` | double |  | `heavyarmor_hungersavechanceperpiece_add: 1.0` |
+| `heavyarmor_hungersavechanceperpiece_set` | double |  | `heavyarmor_hungersavechanceperpiece_set: 1.0` |
+| `heavyarmor_immunityflatbonusperpiece_add` | double |  | `heavyarmor_immunityflatbonusperpiece_add: 1.0` |
+| `heavyarmor_immunityflatbonusperpiece_set` | double |  | `heavyarmor_immunityflatbonusperpiece_set: 1.0` |
+| `heavyarmor_immunityfractionbonusperpiece_add` | double |  | `heavyarmor_immunityfractionbonusperpiece_add: 1.0` |
+| `heavyarmor_immunityfractionbonusperpiece_set` | double |  | `heavyarmor_immunityfractionbonusperpiece_set: 1.0` |
+| `heavyarmor_knockbackresistanceperpiece_add` | double |  | `heavyarmor_knockbackresistanceperpiece_add: 1.0` |
+| `heavyarmor_knockbackresistanceperpiece_set` | double |  | `heavyarmor_knockbackresistanceperpiece_set: 1.0` |
+| `heavyarmor_lightningresistanceperpiece_add` | double |  | `heavyarmor_lightningresistanceperpiece_add: 1.0` |
+| `heavyarmor_lightningresistanceperpiece_set` | double |  | `heavyarmor_lightningresistanceperpiece_set: 1.0` |
+| `heavyarmor_magicresistanceperpiece_add` | double |  | `heavyarmor_magicresistanceperpiece_add: 1.0` |
+| `heavyarmor_magicresistanceperpiece_set` | double |  | `heavyarmor_magicresistanceperpiece_set: 1.0` |
+| `heavyarmor_maxallowedlevel_add` | integer |  | `heavyarmor_maxallowedlevel_add: 1` |
+| `heavyarmor_maxallowedlevel_set` | integer |  | `heavyarmor_maxallowedlevel_set: 1` |
+| `heavyarmor_meleeresistanceperpiece_add` | double |  | `heavyarmor_meleeresistanceperpiece_add: 1.0` |
+| `heavyarmor_meleeresistanceperpiece_set` | double |  | `heavyarmor_meleeresistanceperpiece_set: 1.0` |
+| `heavyarmor_movementspeedperpiece_add` | double |  | `heavyarmor_movementspeedperpiece_add: 1.0` |
+| `heavyarmor_movementspeedperpiece_set` | double |  | `heavyarmor_movementspeedperpiece_set: 1.0` |
+| `heavyarmor_necroticresistanceperpiece_add` | double |  | `heavyarmor_necroticresistanceperpiece_add: 1.0` |
+| `heavyarmor_necroticresistanceperpiece_set` | double |  | `heavyarmor_necroticresistanceperpiece_set: 1.0` |
+| `heavyarmor_newgameplus_add` | integer |  | `heavyarmor_newgameplus_add: 1` |
+| `heavyarmor_newgameplus_set` | integer |  | `heavyarmor_newgameplus_set: 1` |
+| `heavyarmor_poisonresistanceperpiece_add` | double |  | `heavyarmor_poisonresistanceperpiece_add: 1.0` |
+| `heavyarmor_poisonresistanceperpiece_set` | double |  | `heavyarmor_poisonresistanceperpiece_set: 1.0` |
+| `heavyarmor_projectileresistanceperpiece_add` | double |  | `heavyarmor_projectileresistanceperpiece_add: 1.0` |
+| `heavyarmor_projectileresistanceperpiece_set` | double |  | `heavyarmor_projectileresistanceperpiece_set: 1.0` |
+| `heavyarmor_pvpresistanceperpiece_add` | double |  | `heavyarmor_pvpresistanceperpiece_add: 1.0` |
+| `heavyarmor_pvpresistanceperpiece_set` | double |  | `heavyarmor_pvpresistanceperpiece_set: 1.0` |
+| `heavyarmor_radiantresistanceperpiece_add` | double |  | `heavyarmor_radiantresistanceperpiece_add: 1.0` |
+| `heavyarmor_radiantresistanceperpiece_set` | double |  | `heavyarmor_radiantresistanceperpiece_set: 1.0` |
+| `heavyarmor_ragecooldown_add` | integer |  | `heavyarmor_ragecooldown_add: 1` |
+| `heavyarmor_ragecooldown_set` | integer |  | `heavyarmor_ragecooldown_set: 1` |
+| `heavyarmor_ragelevel_add` | integer |  | `heavyarmor_ragelevel_add: 1` |
+| `heavyarmor_ragelevel_set` | integer |  | `heavyarmor_ragelevel_set: 1` |
+| `heavyarmor_ragethreshold_add` | double |  | `heavyarmor_ragethreshold_add: 1.0` |
+| `heavyarmor_ragethreshold_set` | double |  | `heavyarmor_ragethreshold_set: 1.0` |
+| `heavyarmor_rageunlocked_set` | boolean |  | `heavyarmor_rageunlocked_set: true` |
+| `heavyarmor_rageunlocked_toggle` | any |  | `heavyarmor_rageunlocked_toggle: []` |
+| `heavyarmor_reflectchanceperpiece_add` | double |  | `heavyarmor_reflectchanceperpiece_add: 1.0` |
+| `heavyarmor_reflectchanceperpiece_set` | double |  | `heavyarmor_reflectchanceperpiece_set: 1.0` |
+| `heavyarmor_reflectfractionperpiece_add` | double |  | `heavyarmor_reflectfractionperpiece_add: 1.0` |
+| `heavyarmor_reflectfractionperpiece_set` | double |  | `heavyarmor_reflectfractionperpiece_set: 1.0` |
+| `heavyarmor_remove_immune_effect` | list |  | ```
 heavyarmor_remove_immune_effect: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `heavyarmor_setamount_add` | integer | FILL DESCRIPTION HERE | `heavyarmor_setamount_add: 1` |
-| `heavyarmor_setamount_set` | integer | FILL DESCRIPTION HERE | `heavyarmor_setamount_set: 1` |
-| `heavyarmor_setarmorbonus_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setarmorbonus_add: 1.0` |
-| `heavyarmor_setarmorbonus_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setarmorbonus_set: 1.0` |
-| `heavyarmor_setarmormultiplier_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setarmormultiplier_add: 1.0` |
-| `heavyarmor_setarmormultiplier_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setarmormultiplier_set: 1.0` |
-| `heavyarmor_setbleedresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setbleedresistance_add: 1.0` |
-| `heavyarmor_setbleedresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setbleedresistance_set: 1.0` |
-| `heavyarmor_setbludgeoningresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setbludgeoningresistance_add: 1.0` |
-| `heavyarmor_setbludgeoningresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setbludgeoningresistance_set: 1.0` |
-| `heavyarmor_setcritchanceresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setcritchanceresistance_add: 1.0` |
-| `heavyarmor_setcritchanceresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setcritchanceresistance_set: 1.0` |
-| `heavyarmor_setcritdamageresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setcritdamageresistance_add: 1.0` |
-| `heavyarmor_setcritdamageresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setcritdamageresistance_set: 1.0` |
-| `heavyarmor_setdamageresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setdamageresistance_add: 1.0` |
-| `heavyarmor_setdamageresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setdamageresistance_set: 1.0` |
-| `heavyarmor_setdodgechance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setdodgechance_add: 1.0` |
-| `heavyarmor_setdodgechance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setdodgechance_set: 1.0` |
-| `heavyarmor_setexplosionresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setexplosionresistance_add: 1.0` |
-| `heavyarmor_setexplosionresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setexplosionresistance_set: 1.0` |
-| `heavyarmor_setfalldamageresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setfalldamageresistance_add: 1.0` |
-| `heavyarmor_setfalldamageresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setfalldamageresistance_set: 1.0` |
-| `heavyarmor_setfireresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setfireresistance_add: 1.0` |
-| `heavyarmor_setfireresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setfireresistance_set: 1.0` |
-| `heavyarmor_setfreezingresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setfreezingresistance_add: 1.0` |
-| `heavyarmor_setfreezingresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setfreezingresistance_set: 1.0` |
-| `heavyarmor_sethealingbonus_add` | double | FILL DESCRIPTION HERE | `heavyarmor_sethealingbonus_add: 1.0` |
-| `heavyarmor_sethealingbonus_set` | double | FILL DESCRIPTION HERE | `heavyarmor_sethealingbonus_set: 1.0` |
-| `heavyarmor_sethungersavechance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_sethungersavechance_add: 1.0` |
-| `heavyarmor_sethungersavechance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_sethungersavechance_set: 1.0` |
-| `heavyarmor_setimmunityflatbonus_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setimmunityflatbonus_add: 1.0` |
-| `heavyarmor_setimmunityflatbonus_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setimmunityflatbonus_set: 1.0` |
-| `heavyarmor_setimmunityfractionbonus_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setimmunityfractionbonus_add: 1.0` |
-| `heavyarmor_setimmunityfractionbonus_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setimmunityfractionbonus_set: 1.0` |
-| `heavyarmor_setknockbackresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setknockbackresistance_add: 1.0` |
-| `heavyarmor_setknockbackresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setknockbackresistance_set: 1.0` |
-| `heavyarmor_setlightningresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setlightningresistance_add: 1.0` |
-| `heavyarmor_setlightningresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setlightningresistance_set: 1.0` |
-| `heavyarmor_setmagicresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setmagicresistance_add: 1.0` |
-| `heavyarmor_setmagicresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setmagicresistance_set: 1.0` |
-| `heavyarmor_setmeleeresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setmeleeresistance_add: 1.0` |
-| `heavyarmor_setmeleeresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setmeleeresistance_set: 1.0` |
-| `heavyarmor_setmovementspeed_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setmovementspeed_add: 1.0` |
-| `heavyarmor_setmovementspeed_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setmovementspeed_set: 1.0` |
-| `heavyarmor_setnecroticresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setnecroticresistance_add: 1.0` |
-| `heavyarmor_setnecroticresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setnecroticresistance_set: 1.0` |
-| `heavyarmor_setpoisonresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setpoisonresistance_add: 1.0` |
-| `heavyarmor_setpoisonresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setpoisonresistance_set: 1.0` |
-| `heavyarmor_setprojectileresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setprojectileresistance_add: 1.0` |
-| `heavyarmor_setprojectileresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setprojectileresistance_set: 1.0` |
-| `heavyarmor_setpvpresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setpvpresistance_add: 1.0` |
-| `heavyarmor_setpvpresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setpvpresistance_set: 1.0` |
-| `heavyarmor_setradiantresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setradiantresistance_add: 1.0` |
-| `heavyarmor_setradiantresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setradiantresistance_set: 1.0` |
-| `heavyarmor_setreflectchance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setreflectchance_add: 1.0` |
-| `heavyarmor_setreflectchance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setreflectchance_set: 1.0` |
-| `heavyarmor_setreflectfraction_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setreflectfraction_add: 1.0` |
-| `heavyarmor_setreflectfraction_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setreflectfraction_set: 1.0` |
-| `heavyarmor_setstunresistance_add` | double | FILL DESCRIPTION HERE | `heavyarmor_setstunresistance_add: 1.0` |
-| `heavyarmor_setstunresistance_set` | double | FILL DESCRIPTION HERE | `heavyarmor_setstunresistance_set: 1.0` |
-| `heavyarmor_stunresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `heavyarmor_stunresistanceperpiece_add: 1.0` |
-| `heavyarmor_stunresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `heavyarmor_stunresistanceperpiece_set: 1.0` |
-| `heavyweapons_attackreachbonus_add` | double | FILL DESCRIPTION HERE | `heavyweapons_attackreachbonus_add: 1.0` |
-| `heavyweapons_attackreachbonus_set` | double | FILL DESCRIPTION HERE | `heavyweapons_attackreachbonus_set: 1.0` |
-| `heavyweapons_attackreachmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_attackreachmultiplier_add: 1.0` |
-| `heavyweapons_attackreachmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_attackreachmultiplier_set: 1.0` |
-| `heavyweapons_attackspeedmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_attackspeedmultiplier_add: 1.0` |
-| `heavyweapons_attackspeedmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_attackspeedmultiplier_set: 1.0` |
-| `heavyweapons_bleedchance_add` | double | FILL DESCRIPTION HERE | `heavyweapons_bleedchance_add: 1.0` |
-| `heavyweapons_bleedchance_set` | double | FILL DESCRIPTION HERE | `heavyweapons_bleedchance_set: 1.0` |
-| `heavyweapons_bleeddamage_add` | double | FILL DESCRIPTION HERE | `heavyweapons_bleeddamage_add: 1.0` |
-| `heavyweapons_bleeddamage_set` | double | FILL DESCRIPTION HERE | `heavyweapons_bleeddamage_set: 1.0` |
-| `heavyweapons_bleedduration_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_bleedduration_add: 1` |
-| `heavyweapons_bleedduration_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_bleedduration_set: 1` |
-| `heavyweapons_bleedoncrit_set` | boolean | FILL DESCRIPTION HERE | `heavyweapons_bleedoncrit_set: true` |
-| `heavyweapons_bleedoncrit_toggle` | any | FILL DESCRIPTION HERE | `heavyweapons_bleedoncrit_toggle: []` |
-| `heavyweapons_coatingamplifiermultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_coatingamplifiermultiplier_add: 1.0` |
-| `heavyweapons_coatingamplifiermultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_coatingamplifiermultiplier_set: 1.0` |
-| `heavyweapons_coatingcharges_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_coatingcharges_add: 1` |
-| `heavyweapons_coatingcharges_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_coatingcharges_set: 1` |
-| `heavyweapons_coatingdurationmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_coatingdurationmultiplier_add: 1.0` |
-| `heavyweapons_coatingdurationmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_coatingdurationmultiplier_set: 1.0` |
-| `heavyweapons_coatingunlocked_set` | boolean | FILL DESCRIPTION HERE | `heavyweapons_coatingunlocked_set: true` |
-| `heavyweapons_coatingunlocked_toggle` | any | FILL DESCRIPTION HERE | `heavyweapons_coatingunlocked_toggle: []` |
-| `heavyweapons_critchance_add` | double | FILL DESCRIPTION HERE | `heavyweapons_critchance_add: 1.0` |
-| `heavyweapons_critchance_set` | double | FILL DESCRIPTION HERE | `heavyweapons_critchance_set: 1.0` |
-| `heavyweapons_critdamage_add` | double | FILL DESCRIPTION HERE | `heavyweapons_critdamage_add: 1.0` |
-| `heavyweapons_critdamage_set` | double | FILL DESCRIPTION HERE | `heavyweapons_critdamage_set: 1.0` |
-| `heavyweapons_critonbleed_set` | boolean | FILL DESCRIPTION HERE | `heavyweapons_critonbleed_set: true` |
-| `heavyweapons_critonbleed_toggle` | any | FILL DESCRIPTION HERE | `heavyweapons_critonbleed_toggle: []` |
-| `heavyweapons_critonstealth_set` | boolean | FILL DESCRIPTION HERE | `heavyweapons_critonstealth_set: true` |
-| `heavyweapons_critonstealth_toggle` | any | FILL DESCRIPTION HERE | `heavyweapons_critonstealth_toggle: []` |
-| `heavyweapons_critonstun_set` | boolean | FILL DESCRIPTION HERE | `heavyweapons_critonstun_set: true` |
-| `heavyweapons_critonstun_toggle` | any | FILL DESCRIPTION HERE | `heavyweapons_critonstun_toggle: []` |
-| `heavyweapons_damagemultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_damagemultiplier_add: 1.0` |
-| `heavyweapons_damagemultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_damagemultiplier_set: 1.0` |
-| `heavyweapons_damagetoheavyarmormultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_damagetoheavyarmormultiplier_add: 1.0` |
-| `heavyweapons_damagetoheavyarmormultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_damagetoheavyarmormultiplier_set: 1.0` |
-| `heavyweapons_damagetolightarmormultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_damagetolightarmormultiplier_add: 1.0` |
-| `heavyweapons_damagetolightarmormultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_damagetolightarmormultiplier_set: 1.0` |
-| `heavyweapons_dropsmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_dropsmultiplier_add: 1.0` |
-| `heavyweapons_dropsmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_dropsmultiplier_set: 1.0` |
-| `heavyweapons_heavyweaponsexpmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_heavyweaponsexpmultiplier_add: 1.0` |
-| `heavyweapons_heavyweaponsexpmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_heavyweaponsexpmultiplier_set: 1.0` |
-| `heavyweapons_immunityreductionfraction_add` | double | FILL DESCRIPTION HERE | `heavyweapons_immunityreductionfraction_add: 1.0` |
-| `heavyweapons_immunityreductionfraction_set` | double | FILL DESCRIPTION HERE | `heavyweapons_immunityreductionfraction_set: 1.0` |
-| `heavyweapons_knockbackmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_knockbackmultiplier_add: 1.0` |
-| `heavyweapons_knockbackmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_knockbackmultiplier_set: 1.0` |
-| `heavyweapons_lifesteal_add` | double | FILL DESCRIPTION HERE | `heavyweapons_lifesteal_add: 1.0` |
-| `heavyweapons_lifesteal_set` | double | FILL DESCRIPTION HERE | `heavyweapons_lifesteal_set: 1.0` |
-| `heavyweapons_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_maxallowedlevel_add: 1` |
-| `heavyweapons_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_maxallowedlevel_set: 1` |
-| `heavyweapons_newgameplus_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_newgameplus_add: 1` |
-| `heavyweapons_newgameplus_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_newgameplus_set: 1` |
-| `heavyweapons_parrycooldown_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_parrycooldown_add: 1` |
-| `heavyweapons_parrycooldown_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_parrycooldown_set: 1` |
-| `heavyweapons_parrycooldownsuccessreduction_add` | double | FILL DESCRIPTION HERE | `heavyweapons_parrycooldownsuccessreduction_add: 1.0` |
-| `heavyweapons_parrycooldownsuccessreduction_set` | double | FILL DESCRIPTION HERE | `heavyweapons_parrycooldownsuccessreduction_set: 1.0` |
-| `heavyweapons_parrydamagereduction_add` | double | FILL DESCRIPTION HERE | `heavyweapons_parrydamagereduction_add: 1.0` |
-| `heavyweapons_parrydamagereduction_set` | double | FILL DESCRIPTION HERE | `heavyweapons_parrydamagereduction_set: 1.0` |
-| `heavyweapons_parryeffectiveduration_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryeffectiveduration_add: 1` |
-| `heavyweapons_parryeffectiveduration_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryeffectiveduration_set: 1` |
-| `heavyweapons_parryenemydebuffduration_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryenemydebuffduration_add: 1` |
-| `heavyweapons_parryenemydebuffduration_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryenemydebuffduration_set: 1` |
-| `heavyweapons_parryselfdebuffduration_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryselfdebuffduration_add: 1` |
-| `heavyweapons_parryselfdebuffduration_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryselfdebuffduration_set: 1` |
-| `heavyweapons_parryvulnerableduration_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryvulnerableduration_add: 1` |
-| `heavyweapons_parryvulnerableduration_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_parryvulnerableduration_set: 1` |
-| `heavyweapons_penetrationflat_add` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationflat_add: 1.0` |
-| `heavyweapons_penetrationflat_set` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationflat_set: 1.0` |
-| `heavyweapons_penetrationflatheavy_add` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationflatheavy_add: 1.0` |
-| `heavyweapons_penetrationflatheavy_set` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationflatheavy_set: 1.0` |
-| `heavyweapons_penetrationflatlight_add` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationflatlight_add: 1.0` |
-| `heavyweapons_penetrationflatlight_set` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationflatlight_set: 1.0` |
-| `heavyweapons_penetrationfraction_add` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationfraction_add: 1.0` |
-| `heavyweapons_penetrationfraction_set` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationfraction_set: 1.0` |
-| `heavyweapons_penetrationfractionheavy_add` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationfractionheavy_add: 1.0` |
-| `heavyweapons_penetrationfractionheavy_set` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationfractionheavy_set: 1.0` |
-| `heavyweapons_penetrationfractionlight_add` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationfractionlight_add: 1.0` |
-| `heavyweapons_penetrationfractionlight_set` | double | FILL DESCRIPTION HERE | `heavyweapons_penetrationfractionlight_set: 1.0` |
-| `heavyweapons_powerattackdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_powerattackdamagemultiplier_add: 1.0` |
-| `heavyweapons_powerattackdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_powerattackdamagemultiplier_set: 1.0` |
-| `heavyweapons_powerattackfraction_add` | double | FILL DESCRIPTION HERE | `heavyweapons_powerattackfraction_add: 1.0` |
-| `heavyweapons_powerattackfraction_set` | double | FILL DESCRIPTION HERE | `heavyweapons_powerattackfraction_set: 1.0` |
-| `heavyweapons_powerattackradius_add` | double | FILL DESCRIPTION HERE | `heavyweapons_powerattackradius_add: 1.0` |
-| `heavyweapons_powerattackradius_set` | double | FILL DESCRIPTION HERE | `heavyweapons_powerattackradius_set: 1.0` |
-| `heavyweapons_raredropsmultiplier_add` | double | FILL DESCRIPTION HERE | `heavyweapons_raredropsmultiplier_add: 1.0` |
-| `heavyweapons_raredropsmultiplier_set` | double | FILL DESCRIPTION HERE | `heavyweapons_raredropsmultiplier_set: 1.0` |
-| `heavyweapons_shielddisarming_add` | double | FILL DESCRIPTION HERE | `heavyweapons_shielddisarming_add: 1.0` |
-| `heavyweapons_shielddisarming_set` | double | FILL DESCRIPTION HERE | `heavyweapons_shielddisarming_set: 1.0` |
-| `heavyweapons_stunchance_add` | double | FILL DESCRIPTION HERE | `heavyweapons_stunchance_add: 1.0` |
-| `heavyweapons_stunchance_set` | double | FILL DESCRIPTION HERE | `heavyweapons_stunchance_set: 1.0` |
-| `heavyweapons_stunduration_add` | integer | FILL DESCRIPTION HERE | `heavyweapons_stunduration_add: 1` |
-| `heavyweapons_stunduration_set` | integer | FILL DESCRIPTION HERE | `heavyweapons_stunduration_set: 1` |
-| `heavyweapons_stunoncrit_set` | boolean | FILL DESCRIPTION HERE | `heavyweapons_stunoncrit_set: true` |
-| `heavyweapons_stunoncrit_toggle` | any | FILL DESCRIPTION HERE | `heavyweapons_stunoncrit_toggle: []` |
-| `lightarmor_add_immune_effect` | list | FILL DESCRIPTION HERE | ```
+| `heavyarmor_setamount_add` | integer |  | `heavyarmor_setamount_add: 1` |
+| `heavyarmor_setamount_set` | integer |  | `heavyarmor_setamount_set: 1` |
+| `heavyarmor_setarmorbonus_add` | double |  | `heavyarmor_setarmorbonus_add: 1.0` |
+| `heavyarmor_setarmorbonus_set` | double |  | `heavyarmor_setarmorbonus_set: 1.0` |
+| `heavyarmor_setarmormultiplier_add` | double |  | `heavyarmor_setarmormultiplier_add: 1.0` |
+| `heavyarmor_setarmormultiplier_set` | double |  | `heavyarmor_setarmormultiplier_set: 1.0` |
+| `heavyarmor_setbleedresistance_add` | double |  | `heavyarmor_setbleedresistance_add: 1.0` |
+| `heavyarmor_setbleedresistance_set` | double |  | `heavyarmor_setbleedresistance_set: 1.0` |
+| `heavyarmor_setbludgeoningresistance_add` | double |  | `heavyarmor_setbludgeoningresistance_add: 1.0` |
+| `heavyarmor_setbludgeoningresistance_set` | double |  | `heavyarmor_setbludgeoningresistance_set: 1.0` |
+| `heavyarmor_setcritchanceresistance_add` | double |  | `heavyarmor_setcritchanceresistance_add: 1.0` |
+| `heavyarmor_setcritchanceresistance_set` | double |  | `heavyarmor_setcritchanceresistance_set: 1.0` |
+| `heavyarmor_setcritdamageresistance_add` | double |  | `heavyarmor_setcritdamageresistance_add: 1.0` |
+| `heavyarmor_setcritdamageresistance_set` | double |  | `heavyarmor_setcritdamageresistance_set: 1.0` |
+| `heavyarmor_setdamageresistance_add` | double |  | `heavyarmor_setdamageresistance_add: 1.0` |
+| `heavyarmor_setdamageresistance_set` | double |  | `heavyarmor_setdamageresistance_set: 1.0` |
+| `heavyarmor_setdodgechance_add` | double |  | `heavyarmor_setdodgechance_add: 1.0` |
+| `heavyarmor_setdodgechance_set` | double |  | `heavyarmor_setdodgechance_set: 1.0` |
+| `heavyarmor_setexplosionresistance_add` | double |  | `heavyarmor_setexplosionresistance_add: 1.0` |
+| `heavyarmor_setexplosionresistance_set` | double |  | `heavyarmor_setexplosionresistance_set: 1.0` |
+| `heavyarmor_setfalldamageresistance_add` | double |  | `heavyarmor_setfalldamageresistance_add: 1.0` |
+| `heavyarmor_setfalldamageresistance_set` | double |  | `heavyarmor_setfalldamageresistance_set: 1.0` |
+| `heavyarmor_setfireresistance_add` | double |  | `heavyarmor_setfireresistance_add: 1.0` |
+| `heavyarmor_setfireresistance_set` | double |  | `heavyarmor_setfireresistance_set: 1.0` |
+| `heavyarmor_setfreezingresistance_add` | double |  | `heavyarmor_setfreezingresistance_add: 1.0` |
+| `heavyarmor_setfreezingresistance_set` | double |  | `heavyarmor_setfreezingresistance_set: 1.0` |
+| `heavyarmor_sethealingbonus_add` | double |  | `heavyarmor_sethealingbonus_add: 1.0` |
+| `heavyarmor_sethealingbonus_set` | double |  | `heavyarmor_sethealingbonus_set: 1.0` |
+| `heavyarmor_sethungersavechance_add` | double |  | `heavyarmor_sethungersavechance_add: 1.0` |
+| `heavyarmor_sethungersavechance_set` | double |  | `heavyarmor_sethungersavechance_set: 1.0` |
+| `heavyarmor_setimmunityflatbonus_add` | double |  | `heavyarmor_setimmunityflatbonus_add: 1.0` |
+| `heavyarmor_setimmunityflatbonus_set` | double |  | `heavyarmor_setimmunityflatbonus_set: 1.0` |
+| `heavyarmor_setimmunityfractionbonus_add` | double |  | `heavyarmor_setimmunityfractionbonus_add: 1.0` |
+| `heavyarmor_setimmunityfractionbonus_set` | double |  | `heavyarmor_setimmunityfractionbonus_set: 1.0` |
+| `heavyarmor_setknockbackresistance_add` | double |  | `heavyarmor_setknockbackresistance_add: 1.0` |
+| `heavyarmor_setknockbackresistance_set` | double |  | `heavyarmor_setknockbackresistance_set: 1.0` |
+| `heavyarmor_setlightningresistance_add` | double |  | `heavyarmor_setlightningresistance_add: 1.0` |
+| `heavyarmor_setlightningresistance_set` | double |  | `heavyarmor_setlightningresistance_set: 1.0` |
+| `heavyarmor_setmagicresistance_add` | double |  | `heavyarmor_setmagicresistance_add: 1.0` |
+| `heavyarmor_setmagicresistance_set` | double |  | `heavyarmor_setmagicresistance_set: 1.0` |
+| `heavyarmor_setmeleeresistance_add` | double |  | `heavyarmor_setmeleeresistance_add: 1.0` |
+| `heavyarmor_setmeleeresistance_set` | double |  | `heavyarmor_setmeleeresistance_set: 1.0` |
+| `heavyarmor_setmovementspeed_add` | double |  | `heavyarmor_setmovementspeed_add: 1.0` |
+| `heavyarmor_setmovementspeed_set` | double |  | `heavyarmor_setmovementspeed_set: 1.0` |
+| `heavyarmor_setnecroticresistance_add` | double |  | `heavyarmor_setnecroticresistance_add: 1.0` |
+| `heavyarmor_setnecroticresistance_set` | double |  | `heavyarmor_setnecroticresistance_set: 1.0` |
+| `heavyarmor_setpoisonresistance_add` | double |  | `heavyarmor_setpoisonresistance_add: 1.0` |
+| `heavyarmor_setpoisonresistance_set` | double |  | `heavyarmor_setpoisonresistance_set: 1.0` |
+| `heavyarmor_setprojectileresistance_add` | double |  | `heavyarmor_setprojectileresistance_add: 1.0` |
+| `heavyarmor_setprojectileresistance_set` | double |  | `heavyarmor_setprojectileresistance_set: 1.0` |
+| `heavyarmor_setpvpresistance_add` | double |  | `heavyarmor_setpvpresistance_add: 1.0` |
+| `heavyarmor_setpvpresistance_set` | double |  | `heavyarmor_setpvpresistance_set: 1.0` |
+| `heavyarmor_setradiantresistance_add` | double |  | `heavyarmor_setradiantresistance_add: 1.0` |
+| `heavyarmor_setradiantresistance_set` | double |  | `heavyarmor_setradiantresistance_set: 1.0` |
+| `heavyarmor_setreflectchance_add` | double |  | `heavyarmor_setreflectchance_add: 1.0` |
+| `heavyarmor_setreflectchance_set` | double |  | `heavyarmor_setreflectchance_set: 1.0` |
+| `heavyarmor_setreflectfraction_add` | double |  | `heavyarmor_setreflectfraction_add: 1.0` |
+| `heavyarmor_setreflectfraction_set` | double |  | `heavyarmor_setreflectfraction_set: 1.0` |
+| `heavyarmor_setstunresistance_add` | double |  | `heavyarmor_setstunresistance_add: 1.0` |
+| `heavyarmor_setstunresistance_set` | double |  | `heavyarmor_setstunresistance_set: 1.0` |
+| `heavyarmor_stunresistanceperpiece_add` | double |  | `heavyarmor_stunresistanceperpiece_add: 1.0` |
+| `heavyarmor_stunresistanceperpiece_set` | double |  | `heavyarmor_stunresistanceperpiece_set: 1.0` |
+| `heavyweapons_attackreachbonus_add` | double |  | `heavyweapons_attackreachbonus_add: 1.0` |
+| `heavyweapons_attackreachbonus_set` | double |  | `heavyweapons_attackreachbonus_set: 1.0` |
+| `heavyweapons_attackreachmultiplier_add` | double |  | `heavyweapons_attackreachmultiplier_add: 1.0` |
+| `heavyweapons_attackreachmultiplier_set` | double |  | `heavyweapons_attackreachmultiplier_set: 1.0` |
+| `heavyweapons_attackspeedmultiplier_add` | double |  | `heavyweapons_attackspeedmultiplier_add: 1.0` |
+| `heavyweapons_attackspeedmultiplier_set` | double |  | `heavyweapons_attackspeedmultiplier_set: 1.0` |
+| `heavyweapons_bleedchance_add` | double |  | `heavyweapons_bleedchance_add: 1.0` |
+| `heavyweapons_bleedchance_set` | double |  | `heavyweapons_bleedchance_set: 1.0` |
+| `heavyweapons_bleeddamage_add` | double |  | `heavyweapons_bleeddamage_add: 1.0` |
+| `heavyweapons_bleeddamage_set` | double |  | `heavyweapons_bleeddamage_set: 1.0` |
+| `heavyweapons_bleedduration_add` | integer |  | `heavyweapons_bleedduration_add: 1` |
+| `heavyweapons_bleedduration_set` | integer |  | `heavyweapons_bleedduration_set: 1` |
+| `heavyweapons_bleedoncrit_set` | boolean |  | `heavyweapons_bleedoncrit_set: true` |
+| `heavyweapons_bleedoncrit_toggle` | any |  | `heavyweapons_bleedoncrit_toggle: []` |
+| `heavyweapons_coatingamplifiermultiplier_add` | double |  | `heavyweapons_coatingamplifiermultiplier_add: 1.0` |
+| `heavyweapons_coatingamplifiermultiplier_set` | double |  | `heavyweapons_coatingamplifiermultiplier_set: 1.0` |
+| `heavyweapons_coatingcharges_add` | integer |  | `heavyweapons_coatingcharges_add: 1` |
+| `heavyweapons_coatingcharges_set` | integer |  | `heavyweapons_coatingcharges_set: 1` |
+| `heavyweapons_coatingdurationmultiplier_add` | double |  | `heavyweapons_coatingdurationmultiplier_add: 1.0` |
+| `heavyweapons_coatingdurationmultiplier_set` | double |  | `heavyweapons_coatingdurationmultiplier_set: 1.0` |
+| `heavyweapons_coatingunlocked_set` | boolean |  | `heavyweapons_coatingunlocked_set: true` |
+| `heavyweapons_coatingunlocked_toggle` | any |  | `heavyweapons_coatingunlocked_toggle: []` |
+| `heavyweapons_critchance_add` | double |  | `heavyweapons_critchance_add: 1.0` |
+| `heavyweapons_critchance_set` | double |  | `heavyweapons_critchance_set: 1.0` |
+| `heavyweapons_critdamage_add` | double |  | `heavyweapons_critdamage_add: 1.0` |
+| `heavyweapons_critdamage_set` | double |  | `heavyweapons_critdamage_set: 1.0` |
+| `heavyweapons_critonbleed_set` | boolean |  | `heavyweapons_critonbleed_set: true` |
+| `heavyweapons_critonbleed_toggle` | any |  | `heavyweapons_critonbleed_toggle: []` |
+| `heavyweapons_critonstealth_set` | boolean |  | `heavyweapons_critonstealth_set: true` |
+| `heavyweapons_critonstealth_toggle` | any |  | `heavyweapons_critonstealth_toggle: []` |
+| `heavyweapons_critonstun_set` | boolean |  | `heavyweapons_critonstun_set: true` |
+| `heavyweapons_critonstun_toggle` | any |  | `heavyweapons_critonstun_toggle: []` |
+| `heavyweapons_damagemultiplier_add` | double |  | `heavyweapons_damagemultiplier_add: 1.0` |
+| `heavyweapons_damagemultiplier_set` | double |  | `heavyweapons_damagemultiplier_set: 1.0` |
+| `heavyweapons_damagetoheavyarmormultiplier_add` | double |  | `heavyweapons_damagetoheavyarmormultiplier_add: 1.0` |
+| `heavyweapons_damagetoheavyarmormultiplier_set` | double |  | `heavyweapons_damagetoheavyarmormultiplier_set: 1.0` |
+| `heavyweapons_damagetolightarmormultiplier_add` | double |  | `heavyweapons_damagetolightarmormultiplier_add: 1.0` |
+| `heavyweapons_damagetolightarmormultiplier_set` | double |  | `heavyweapons_damagetolightarmormultiplier_set: 1.0` |
+| `heavyweapons_dropsmultiplier_add` | double |  | `heavyweapons_dropsmultiplier_add: 1.0` |
+| `heavyweapons_dropsmultiplier_set` | double |  | `heavyweapons_dropsmultiplier_set: 1.0` |
+| `heavyweapons_heavyweaponsexpmultiplier_add` | double |  | `heavyweapons_heavyweaponsexpmultiplier_add: 1.0` |
+| `heavyweapons_heavyweaponsexpmultiplier_set` | double |  | `heavyweapons_heavyweaponsexpmultiplier_set: 1.0` |
+| `heavyweapons_immunityreductionfraction_add` | double |  | `heavyweapons_immunityreductionfraction_add: 1.0` |
+| `heavyweapons_immunityreductionfraction_set` | double |  | `heavyweapons_immunityreductionfraction_set: 1.0` |
+| `heavyweapons_knockbackmultiplier_add` | double |  | `heavyweapons_knockbackmultiplier_add: 1.0` |
+| `heavyweapons_knockbackmultiplier_set` | double |  | `heavyweapons_knockbackmultiplier_set: 1.0` |
+| `heavyweapons_lifesteal_add` | double |  | `heavyweapons_lifesteal_add: 1.0` |
+| `heavyweapons_lifesteal_set` | double |  | `heavyweapons_lifesteal_set: 1.0` |
+| `heavyweapons_maxallowedlevel_add` | integer |  | `heavyweapons_maxallowedlevel_add: 1` |
+| `heavyweapons_maxallowedlevel_set` | integer |  | `heavyweapons_maxallowedlevel_set: 1` |
+| `heavyweapons_newgameplus_add` | integer |  | `heavyweapons_newgameplus_add: 1` |
+| `heavyweapons_newgameplus_set` | integer |  | `heavyweapons_newgameplus_set: 1` |
+| `heavyweapons_parrycooldown_add` | integer |  | `heavyweapons_parrycooldown_add: 1` |
+| `heavyweapons_parrycooldown_set` | integer |  | `heavyweapons_parrycooldown_set: 1` |
+| `heavyweapons_parrycooldownsuccessreduction_add` | double |  | `heavyweapons_parrycooldownsuccessreduction_add: 1.0` |
+| `heavyweapons_parrycooldownsuccessreduction_set` | double |  | `heavyweapons_parrycooldownsuccessreduction_set: 1.0` |
+| `heavyweapons_parrydamagereduction_add` | double |  | `heavyweapons_parrydamagereduction_add: 1.0` |
+| `heavyweapons_parrydamagereduction_set` | double |  | `heavyweapons_parrydamagereduction_set: 1.0` |
+| `heavyweapons_parryeffectiveduration_add` | integer |  | `heavyweapons_parryeffectiveduration_add: 1` |
+| `heavyweapons_parryeffectiveduration_set` | integer |  | `heavyweapons_parryeffectiveduration_set: 1` |
+| `heavyweapons_parryenemydebuffduration_add` | integer |  | `heavyweapons_parryenemydebuffduration_add: 1` |
+| `heavyweapons_parryenemydebuffduration_set` | integer |  | `heavyweapons_parryenemydebuffduration_set: 1` |
+| `heavyweapons_parryselfdebuffduration_add` | integer |  | `heavyweapons_parryselfdebuffduration_add: 1` |
+| `heavyweapons_parryselfdebuffduration_set` | integer |  | `heavyweapons_parryselfdebuffduration_set: 1` |
+| `heavyweapons_parryvulnerableduration_add` | integer |  | `heavyweapons_parryvulnerableduration_add: 1` |
+| `heavyweapons_parryvulnerableduration_set` | integer |  | `heavyweapons_parryvulnerableduration_set: 1` |
+| `heavyweapons_penetrationflat_add` | double |  | `heavyweapons_penetrationflat_add: 1.0` |
+| `heavyweapons_penetrationflat_set` | double |  | `heavyweapons_penetrationflat_set: 1.0` |
+| `heavyweapons_penetrationflatheavy_add` | double |  | `heavyweapons_penetrationflatheavy_add: 1.0` |
+| `heavyweapons_penetrationflatheavy_set` | double |  | `heavyweapons_penetrationflatheavy_set: 1.0` |
+| `heavyweapons_penetrationflatlight_add` | double |  | `heavyweapons_penetrationflatlight_add: 1.0` |
+| `heavyweapons_penetrationflatlight_set` | double |  | `heavyweapons_penetrationflatlight_set: 1.0` |
+| `heavyweapons_penetrationfraction_add` | double |  | `heavyweapons_penetrationfraction_add: 1.0` |
+| `heavyweapons_penetrationfraction_set` | double |  | `heavyweapons_penetrationfraction_set: 1.0` |
+| `heavyweapons_penetrationfractionheavy_add` | double |  | `heavyweapons_penetrationfractionheavy_add: 1.0` |
+| `heavyweapons_penetrationfractionheavy_set` | double |  | `heavyweapons_penetrationfractionheavy_set: 1.0` |
+| `heavyweapons_penetrationfractionlight_add` | double |  | `heavyweapons_penetrationfractionlight_add: 1.0` |
+| `heavyweapons_penetrationfractionlight_set` | double |  | `heavyweapons_penetrationfractionlight_set: 1.0` |
+| `heavyweapons_powerattackdamagemultiplier_add` | double |  | `heavyweapons_powerattackdamagemultiplier_add: 1.0` |
+| `heavyweapons_powerattackdamagemultiplier_set` | double |  | `heavyweapons_powerattackdamagemultiplier_set: 1.0` |
+| `heavyweapons_powerattackfraction_add` | double |  | `heavyweapons_powerattackfraction_add: 1.0` |
+| `heavyweapons_powerattackfraction_set` | double |  | `heavyweapons_powerattackfraction_set: 1.0` |
+| `heavyweapons_powerattackradius_add` | double |  | `heavyweapons_powerattackradius_add: 1.0` |
+| `heavyweapons_powerattackradius_set` | double |  | `heavyweapons_powerattackradius_set: 1.0` |
+| `heavyweapons_raredropsmultiplier_add` | double |  | `heavyweapons_raredropsmultiplier_add: 1.0` |
+| `heavyweapons_raredropsmultiplier_set` | double |  | `heavyweapons_raredropsmultiplier_set: 1.0` |
+| `heavyweapons_shielddisarming_add` | double |  | `heavyweapons_shielddisarming_add: 1.0` |
+| `heavyweapons_shielddisarming_set` | double |  | `heavyweapons_shielddisarming_set: 1.0` |
+| `heavyweapons_stunchance_add` | double |  | `heavyweapons_stunchance_add: 1.0` |
+| `heavyweapons_stunchance_set` | double |  | `heavyweapons_stunchance_set: 1.0` |
+| `heavyweapons_stunduration_add` | integer |  | `heavyweapons_stunduration_add: 1` |
+| `heavyweapons_stunduration_set` | integer |  | `heavyweapons_stunduration_set: 1` |
+| `heavyweapons_stunoncrit_set` | boolean |  | `heavyweapons_stunoncrit_set: true` |
+| `heavyweapons_stunoncrit_toggle` | any |  | `heavyweapons_stunoncrit_toggle: []` |
+| `lightarmor_add_immune_effect` | list |  | ```
 lightarmor_add_immune_effect: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `lightarmor_adrenalinecooldown_add` | integer | FILL DESCRIPTION HERE | `lightarmor_adrenalinecooldown_add: 1` |
-| `lightarmor_adrenalinecooldown_set` | integer | FILL DESCRIPTION HERE | `lightarmor_adrenalinecooldown_set: 1` |
-| `lightarmor_adrenalinelevel_add` | integer | FILL DESCRIPTION HERE | `lightarmor_adrenalinelevel_add: 1` |
-| `lightarmor_adrenalinelevel_set` | integer | FILL DESCRIPTION HERE | `lightarmor_adrenalinelevel_set: 1` |
-| `lightarmor_adrenalinethreshold_add` | double | FILL DESCRIPTION HERE | `lightarmor_adrenalinethreshold_add: 1.0` |
-| `lightarmor_adrenalinethreshold_set` | double | FILL DESCRIPTION HERE | `lightarmor_adrenalinethreshold_set: 1.0` |
-| `lightarmor_adrenalineunlocked_set` | boolean | FILL DESCRIPTION HERE | `lightarmor_adrenalineunlocked_set: true` |
-| `lightarmor_adrenalineunlocked_toggle` | any | FILL DESCRIPTION HERE | `lightarmor_adrenalineunlocked_toggle: []` |
-| `lightarmor_armorbonusperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_armorbonusperpiece_add: 1.0` |
-| `lightarmor_armorbonusperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_armorbonusperpiece_set: 1.0` |
-| `lightarmor_armormultiplierperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_armormultiplierperpiece_add: 1.0` |
-| `lightarmor_armormultiplierperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_armormultiplierperpiece_set: 1.0` |
-| `lightarmor_bleedresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_bleedresistanceperpiece_add: 1.0` |
-| `lightarmor_bleedresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_bleedresistanceperpiece_set: 1.0` |
-| `lightarmor_bludgeoningresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_bludgeoningresistanceperpiece_add: 1.0` |
-| `lightarmor_bludgeoningresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_bludgeoningresistanceperpiece_set: 1.0` |
-| `lightarmor_clear_immune_effects` | any | FILL DESCRIPTION HERE | `lightarmor_clear_immune_effects: []` |
-| `lightarmor_critchanceresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_critchanceresistanceperpiece_add: 1.0` |
-| `lightarmor_critchanceresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_critchanceresistanceperpiece_set: 1.0` |
-| `lightarmor_critdamageresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_critdamageresistanceperpiece_add: 1.0` |
-| `lightarmor_critdamageresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_critdamageresistanceperpiece_set: 1.0` |
-| `lightarmor_damageresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_damageresistanceperpiece_add: 1.0` |
-| `lightarmor_damageresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_damageresistanceperpiece_set: 1.0` |
-| `lightarmor_dodgechanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_dodgechanceperpiece_add: 1.0` |
-| `lightarmor_dodgechanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_dodgechanceperpiece_set: 1.0` |
-| `lightarmor_explosionresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_explosionresistanceperpiece_add: 1.0` |
-| `lightarmor_explosionresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_explosionresistanceperpiece_set: 1.0` |
-| `lightarmor_falldamageresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_falldamageresistanceperpiece_add: 1.0` |
-| `lightarmor_falldamageresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_falldamageresistanceperpiece_set: 1.0` |
-| `lightarmor_fireresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_fireresistanceperpiece_add: 1.0` |
-| `lightarmor_fireresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_fireresistanceperpiece_set: 1.0` |
-| `lightarmor_freezingresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_freezingresistanceperpiece_add: 1.0` |
-| `lightarmor_freezingresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_freezingresistanceperpiece_set: 1.0` |
-| `lightarmor_healingbonusperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_healingbonusperpiece_add: 1.0` |
-| `lightarmor_healingbonusperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_healingbonusperpiece_set: 1.0` |
-| `lightarmor_hungersavechanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_hungersavechanceperpiece_add: 1.0` |
-| `lightarmor_hungersavechanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_hungersavechanceperpiece_set: 1.0` |
-| `lightarmor_immunityflatbonusperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_immunityflatbonusperpiece_add: 1.0` |
-| `lightarmor_immunityflatbonusperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_immunityflatbonusperpiece_set: 1.0` |
-| `lightarmor_immunityfractionbonusperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_immunityfractionbonusperpiece_add: 1.0` |
-| `lightarmor_immunityfractionbonusperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_immunityfractionbonusperpiece_set: 1.0` |
-| `lightarmor_knockbackresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_knockbackresistanceperpiece_add: 1.0` |
-| `lightarmor_knockbackresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_knockbackresistanceperpiece_set: 1.0` |
-| `lightarmor_lightarmorexpmultiplier_add` | double | FILL DESCRIPTION HERE | `lightarmor_lightarmorexpmultiplier_add: 1.0` |
-| `lightarmor_lightarmorexpmultiplier_set` | double | FILL DESCRIPTION HERE | `lightarmor_lightarmorexpmultiplier_set: 1.0` |
-| `lightarmor_lightarmormultiplier_add` | double | FILL DESCRIPTION HERE | `lightarmor_lightarmormultiplier_add: 1.0` |
-| `lightarmor_lightarmormultiplier_set` | double | FILL DESCRIPTION HERE | `lightarmor_lightarmormultiplier_set: 1.0` |
-| `lightarmor_lightningresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_lightningresistanceperpiece_add: 1.0` |
-| `lightarmor_lightningresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_lightningresistanceperpiece_set: 1.0` |
-| `lightarmor_magicresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_magicresistanceperpiece_add: 1.0` |
-| `lightarmor_magicresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_magicresistanceperpiece_set: 1.0` |
-| `lightarmor_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `lightarmor_maxallowedlevel_add: 1` |
-| `lightarmor_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `lightarmor_maxallowedlevel_set: 1` |
-| `lightarmor_meleeresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_meleeresistanceperpiece_add: 1.0` |
-| `lightarmor_meleeresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_meleeresistanceperpiece_set: 1.0` |
-| `lightarmor_movementspeedperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_movementspeedperpiece_add: 1.0` |
-| `lightarmor_movementspeedperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_movementspeedperpiece_set: 1.0` |
-| `lightarmor_necroticresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_necroticresistanceperpiece_add: 1.0` |
-| `lightarmor_necroticresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_necroticresistanceperpiece_set: 1.0` |
-| `lightarmor_newgameplus_add` | integer | FILL DESCRIPTION HERE | `lightarmor_newgameplus_add: 1` |
-| `lightarmor_newgameplus_set` | integer | FILL DESCRIPTION HERE | `lightarmor_newgameplus_set: 1` |
-| `lightarmor_poisonresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_poisonresistanceperpiece_add: 1.0` |
-| `lightarmor_poisonresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_poisonresistanceperpiece_set: 1.0` |
-| `lightarmor_projectileresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_projectileresistanceperpiece_add: 1.0` |
-| `lightarmor_projectileresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_projectileresistanceperpiece_set: 1.0` |
-| `lightarmor_pvpresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_pvpresistanceperpiece_add: 1.0` |
-| `lightarmor_pvpresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_pvpresistanceperpiece_set: 1.0` |
-| `lightarmor_radiantresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_radiantresistanceperpiece_add: 1.0` |
-| `lightarmor_radiantresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_radiantresistanceperpiece_set: 1.0` |
-| `lightarmor_reflectchanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_reflectchanceperpiece_add: 1.0` |
-| `lightarmor_reflectchanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_reflectchanceperpiece_set: 1.0` |
-| `lightarmor_reflectfractionperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_reflectfractionperpiece_add: 1.0` |
-| `lightarmor_reflectfractionperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_reflectfractionperpiece_set: 1.0` |
-| `lightarmor_remove_immune_effect` | list | FILL DESCRIPTION HERE | ```
+| `lightarmor_adrenalinecooldown_add` | integer |  | `lightarmor_adrenalinecooldown_add: 1` |
+| `lightarmor_adrenalinecooldown_set` | integer |  | `lightarmor_adrenalinecooldown_set: 1` |
+| `lightarmor_adrenalinelevel_add` | integer |  | `lightarmor_adrenalinelevel_add: 1` |
+| `lightarmor_adrenalinelevel_set` | integer |  | `lightarmor_adrenalinelevel_set: 1` |
+| `lightarmor_adrenalinethreshold_add` | double |  | `lightarmor_adrenalinethreshold_add: 1.0` |
+| `lightarmor_adrenalinethreshold_set` | double |  | `lightarmor_adrenalinethreshold_set: 1.0` |
+| `lightarmor_adrenalineunlocked_set` | boolean |  | `lightarmor_adrenalineunlocked_set: true` |
+| `lightarmor_adrenalineunlocked_toggle` | any |  | `lightarmor_adrenalineunlocked_toggle: []` |
+| `lightarmor_armorbonusperpiece_add` | double |  | `lightarmor_armorbonusperpiece_add: 1.0` |
+| `lightarmor_armorbonusperpiece_set` | double |  | `lightarmor_armorbonusperpiece_set: 1.0` |
+| `lightarmor_armormultiplierperpiece_add` | double |  | `lightarmor_armormultiplierperpiece_add: 1.0` |
+| `lightarmor_armormultiplierperpiece_set` | double |  | `lightarmor_armormultiplierperpiece_set: 1.0` |
+| `lightarmor_bleedresistanceperpiece_add` | double |  | `lightarmor_bleedresistanceperpiece_add: 1.0` |
+| `lightarmor_bleedresistanceperpiece_set` | double |  | `lightarmor_bleedresistanceperpiece_set: 1.0` |
+| `lightarmor_bludgeoningresistanceperpiece_add` | double |  | `lightarmor_bludgeoningresistanceperpiece_add: 1.0` |
+| `lightarmor_bludgeoningresistanceperpiece_set` | double |  | `lightarmor_bludgeoningresistanceperpiece_set: 1.0` |
+| `lightarmor_clear_immune_effects` | any |  | `lightarmor_clear_immune_effects: []` |
+| `lightarmor_critchanceresistanceperpiece_add` | double |  | `lightarmor_critchanceresistanceperpiece_add: 1.0` |
+| `lightarmor_critchanceresistanceperpiece_set` | double |  | `lightarmor_critchanceresistanceperpiece_set: 1.0` |
+| `lightarmor_critdamageresistanceperpiece_add` | double |  | `lightarmor_critdamageresistanceperpiece_add: 1.0` |
+| `lightarmor_critdamageresistanceperpiece_set` | double |  | `lightarmor_critdamageresistanceperpiece_set: 1.0` |
+| `lightarmor_damageresistanceperpiece_add` | double |  | `lightarmor_damageresistanceperpiece_add: 1.0` |
+| `lightarmor_damageresistanceperpiece_set` | double |  | `lightarmor_damageresistanceperpiece_set: 1.0` |
+| `lightarmor_dodgechanceperpiece_add` | double |  | `lightarmor_dodgechanceperpiece_add: 1.0` |
+| `lightarmor_dodgechanceperpiece_set` | double |  | `lightarmor_dodgechanceperpiece_set: 1.0` |
+| `lightarmor_explosionresistanceperpiece_add` | double |  | `lightarmor_explosionresistanceperpiece_add: 1.0` |
+| `lightarmor_explosionresistanceperpiece_set` | double |  | `lightarmor_explosionresistanceperpiece_set: 1.0` |
+| `lightarmor_falldamageresistanceperpiece_add` | double |  | `lightarmor_falldamageresistanceperpiece_add: 1.0` |
+| `lightarmor_falldamageresistanceperpiece_set` | double |  | `lightarmor_falldamageresistanceperpiece_set: 1.0` |
+| `lightarmor_fireresistanceperpiece_add` | double |  | `lightarmor_fireresistanceperpiece_add: 1.0` |
+| `lightarmor_fireresistanceperpiece_set` | double |  | `lightarmor_fireresistanceperpiece_set: 1.0` |
+| `lightarmor_freezingresistanceperpiece_add` | double |  | `lightarmor_freezingresistanceperpiece_add: 1.0` |
+| `lightarmor_freezingresistanceperpiece_set` | double |  | `lightarmor_freezingresistanceperpiece_set: 1.0` |
+| `lightarmor_healingbonusperpiece_add` | double |  | `lightarmor_healingbonusperpiece_add: 1.0` |
+| `lightarmor_healingbonusperpiece_set` | double |  | `lightarmor_healingbonusperpiece_set: 1.0` |
+| `lightarmor_hungersavechanceperpiece_add` | double |  | `lightarmor_hungersavechanceperpiece_add: 1.0` |
+| `lightarmor_hungersavechanceperpiece_set` | double |  | `lightarmor_hungersavechanceperpiece_set: 1.0` |
+| `lightarmor_immunityflatbonusperpiece_add` | double |  | `lightarmor_immunityflatbonusperpiece_add: 1.0` |
+| `lightarmor_immunityflatbonusperpiece_set` | double |  | `lightarmor_immunityflatbonusperpiece_set: 1.0` |
+| `lightarmor_immunityfractionbonusperpiece_add` | double |  | `lightarmor_immunityfractionbonusperpiece_add: 1.0` |
+| `lightarmor_immunityfractionbonusperpiece_set` | double |  | `lightarmor_immunityfractionbonusperpiece_set: 1.0` |
+| `lightarmor_knockbackresistanceperpiece_add` | double |  | `lightarmor_knockbackresistanceperpiece_add: 1.0` |
+| `lightarmor_knockbackresistanceperpiece_set` | double |  | `lightarmor_knockbackresistanceperpiece_set: 1.0` |
+| `lightarmor_lightarmorexpmultiplier_add` | double |  | `lightarmor_lightarmorexpmultiplier_add: 1.0` |
+| `lightarmor_lightarmorexpmultiplier_set` | double |  | `lightarmor_lightarmorexpmultiplier_set: 1.0` |
+| `lightarmor_lightarmormultiplier_add` | double |  | `lightarmor_lightarmormultiplier_add: 1.0` |
+| `lightarmor_lightarmormultiplier_set` | double |  | `lightarmor_lightarmormultiplier_set: 1.0` |
+| `lightarmor_lightningresistanceperpiece_add` | double |  | `lightarmor_lightningresistanceperpiece_add: 1.0` |
+| `lightarmor_lightningresistanceperpiece_set` | double |  | `lightarmor_lightningresistanceperpiece_set: 1.0` |
+| `lightarmor_magicresistanceperpiece_add` | double |  | `lightarmor_magicresistanceperpiece_add: 1.0` |
+| `lightarmor_magicresistanceperpiece_set` | double |  | `lightarmor_magicresistanceperpiece_set: 1.0` |
+| `lightarmor_maxallowedlevel_add` | integer |  | `lightarmor_maxallowedlevel_add: 1` |
+| `lightarmor_maxallowedlevel_set` | integer |  | `lightarmor_maxallowedlevel_set: 1` |
+| `lightarmor_meleeresistanceperpiece_add` | double |  | `lightarmor_meleeresistanceperpiece_add: 1.0` |
+| `lightarmor_meleeresistanceperpiece_set` | double |  | `lightarmor_meleeresistanceperpiece_set: 1.0` |
+| `lightarmor_movementspeedperpiece_add` | double |  | `lightarmor_movementspeedperpiece_add: 1.0` |
+| `lightarmor_movementspeedperpiece_set` | double |  | `lightarmor_movementspeedperpiece_set: 1.0` |
+| `lightarmor_necroticresistanceperpiece_add` | double |  | `lightarmor_necroticresistanceperpiece_add: 1.0` |
+| `lightarmor_necroticresistanceperpiece_set` | double |  | `lightarmor_necroticresistanceperpiece_set: 1.0` |
+| `lightarmor_newgameplus_add` | integer |  | `lightarmor_newgameplus_add: 1` |
+| `lightarmor_newgameplus_set` | integer |  | `lightarmor_newgameplus_set: 1` |
+| `lightarmor_poisonresistanceperpiece_add` | double |  | `lightarmor_poisonresistanceperpiece_add: 1.0` |
+| `lightarmor_poisonresistanceperpiece_set` | double |  | `lightarmor_poisonresistanceperpiece_set: 1.0` |
+| `lightarmor_projectileresistanceperpiece_add` | double |  | `lightarmor_projectileresistanceperpiece_add: 1.0` |
+| `lightarmor_projectileresistanceperpiece_set` | double |  | `lightarmor_projectileresistanceperpiece_set: 1.0` |
+| `lightarmor_pvpresistanceperpiece_add` | double |  | `lightarmor_pvpresistanceperpiece_add: 1.0` |
+| `lightarmor_pvpresistanceperpiece_set` | double |  | `lightarmor_pvpresistanceperpiece_set: 1.0` |
+| `lightarmor_radiantresistanceperpiece_add` | double |  | `lightarmor_radiantresistanceperpiece_add: 1.0` |
+| `lightarmor_radiantresistanceperpiece_set` | double |  | `lightarmor_radiantresistanceperpiece_set: 1.0` |
+| `lightarmor_reflectchanceperpiece_add` | double |  | `lightarmor_reflectchanceperpiece_add: 1.0` |
+| `lightarmor_reflectchanceperpiece_set` | double |  | `lightarmor_reflectchanceperpiece_set: 1.0` |
+| `lightarmor_reflectfractionperpiece_add` | double |  | `lightarmor_reflectfractionperpiece_add: 1.0` |
+| `lightarmor_reflectfractionperpiece_set` | double |  | `lightarmor_reflectfractionperpiece_set: 1.0` |
+| `lightarmor_remove_immune_effect` | list |  | ```
 lightarmor_remove_immune_effect: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `lightarmor_setamount_add` | integer | FILL DESCRIPTION HERE | `lightarmor_setamount_add: 1` |
-| `lightarmor_setamount_set` | integer | FILL DESCRIPTION HERE | `lightarmor_setamount_set: 1` |
-| `lightarmor_setarmorbonus_add` | double | FILL DESCRIPTION HERE | `lightarmor_setarmorbonus_add: 1.0` |
-| `lightarmor_setarmorbonus_set` | double | FILL DESCRIPTION HERE | `lightarmor_setarmorbonus_set: 1.0` |
-| `lightarmor_setarmormultiplier_add` | double | FILL DESCRIPTION HERE | `lightarmor_setarmormultiplier_add: 1.0` |
-| `lightarmor_setarmormultiplier_set` | double | FILL DESCRIPTION HERE | `lightarmor_setarmormultiplier_set: 1.0` |
-| `lightarmor_setbleedresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setbleedresistance_add: 1.0` |
-| `lightarmor_setbleedresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setbleedresistance_set: 1.0` |
-| `lightarmor_setbludgeoningresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setbludgeoningresistance_add: 1.0` |
-| `lightarmor_setbludgeoningresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setbludgeoningresistance_set: 1.0` |
-| `lightarmor_setcritchanceresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setcritchanceresistance_add: 1.0` |
-| `lightarmor_setcritchanceresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setcritchanceresistance_set: 1.0` |
-| `lightarmor_setcritdamageresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setcritdamageresistance_add: 1.0` |
-| `lightarmor_setcritdamageresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setcritdamageresistance_set: 1.0` |
-| `lightarmor_setdamageresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setdamageresistance_add: 1.0` |
-| `lightarmor_setdamageresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setdamageresistance_set: 1.0` |
-| `lightarmor_setdodgechance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setdodgechance_add: 1.0` |
-| `lightarmor_setdodgechance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setdodgechance_set: 1.0` |
-| `lightarmor_setexplosionresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setexplosionresistance_add: 1.0` |
-| `lightarmor_setexplosionresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setexplosionresistance_set: 1.0` |
-| `lightarmor_setfalldamageresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setfalldamageresistance_add: 1.0` |
-| `lightarmor_setfalldamageresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setfalldamageresistance_set: 1.0` |
-| `lightarmor_setfireresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setfireresistance_add: 1.0` |
-| `lightarmor_setfireresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setfireresistance_set: 1.0` |
-| `lightarmor_setfreezingresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setfreezingresistance_add: 1.0` |
-| `lightarmor_setfreezingresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setfreezingresistance_set: 1.0` |
-| `lightarmor_sethealingbonus_add` | double | FILL DESCRIPTION HERE | `lightarmor_sethealingbonus_add: 1.0` |
-| `lightarmor_sethealingbonus_set` | double | FILL DESCRIPTION HERE | `lightarmor_sethealingbonus_set: 1.0` |
-| `lightarmor_sethungersavechance_add` | double | FILL DESCRIPTION HERE | `lightarmor_sethungersavechance_add: 1.0` |
-| `lightarmor_sethungersavechance_set` | double | FILL DESCRIPTION HERE | `lightarmor_sethungersavechance_set: 1.0` |
-| `lightarmor_setimmunityflatbonus_add` | double | FILL DESCRIPTION HERE | `lightarmor_setimmunityflatbonus_add: 1.0` |
-| `lightarmor_setimmunityflatbonus_set` | double | FILL DESCRIPTION HERE | `lightarmor_setimmunityflatbonus_set: 1.0` |
-| `lightarmor_setimmunityfractionbonus_add` | double | FILL DESCRIPTION HERE | `lightarmor_setimmunityfractionbonus_add: 1.0` |
-| `lightarmor_setimmunityfractionbonus_set` | double | FILL DESCRIPTION HERE | `lightarmor_setimmunityfractionbonus_set: 1.0` |
-| `lightarmor_setknockbackresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setknockbackresistance_add: 1.0` |
-| `lightarmor_setknockbackresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setknockbackresistance_set: 1.0` |
-| `lightarmor_setlightningresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setlightningresistance_add: 1.0` |
-| `lightarmor_setlightningresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setlightningresistance_set: 1.0` |
-| `lightarmor_setmagicresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setmagicresistance_add: 1.0` |
-| `lightarmor_setmagicresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setmagicresistance_set: 1.0` |
-| `lightarmor_setmeleeresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setmeleeresistance_add: 1.0` |
-| `lightarmor_setmeleeresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setmeleeresistance_set: 1.0` |
-| `lightarmor_setmovementspeed_add` | double | FILL DESCRIPTION HERE | `lightarmor_setmovementspeed_add: 1.0` |
-| `lightarmor_setmovementspeed_set` | double | FILL DESCRIPTION HERE | `lightarmor_setmovementspeed_set: 1.0` |
-| `lightarmor_setnecroticresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setnecroticresistance_add: 1.0` |
-| `lightarmor_setnecroticresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setnecroticresistance_set: 1.0` |
-| `lightarmor_setpoisonresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setpoisonresistance_add: 1.0` |
-| `lightarmor_setpoisonresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setpoisonresistance_set: 1.0` |
-| `lightarmor_setprojectileresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setprojectileresistance_add: 1.0` |
-| `lightarmor_setprojectileresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setprojectileresistance_set: 1.0` |
-| `lightarmor_setpvpresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setpvpresistance_add: 1.0` |
-| `lightarmor_setpvpresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setpvpresistance_set: 1.0` |
-| `lightarmor_setradiantresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setradiantresistance_add: 1.0` |
-| `lightarmor_setradiantresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setradiantresistance_set: 1.0` |
-| `lightarmor_setreflectchance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setreflectchance_add: 1.0` |
-| `lightarmor_setreflectchance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setreflectchance_set: 1.0` |
-| `lightarmor_setreflectfraction_add` | double | FILL DESCRIPTION HERE | `lightarmor_setreflectfraction_add: 1.0` |
-| `lightarmor_setreflectfraction_set` | double | FILL DESCRIPTION HERE | `lightarmor_setreflectfraction_set: 1.0` |
-| `lightarmor_setstunresistance_add` | double | FILL DESCRIPTION HERE | `lightarmor_setstunresistance_add: 1.0` |
-| `lightarmor_setstunresistance_set` | double | FILL DESCRIPTION HERE | `lightarmor_setstunresistance_set: 1.0` |
-| `lightarmor_stunresistanceperpiece_add` | double | FILL DESCRIPTION HERE | `lightarmor_stunresistanceperpiece_add: 1.0` |
-| `lightarmor_stunresistanceperpiece_set` | double | FILL DESCRIPTION HERE | `lightarmor_stunresistanceperpiece_set: 1.0` |
-| `lightweapons_attackreachbonus_add` | double | FILL DESCRIPTION HERE | `lightweapons_attackreachbonus_add: 1.0` |
-| `lightweapons_attackreachbonus_set` | double | FILL DESCRIPTION HERE | `lightweapons_attackreachbonus_set: 1.0` |
-| `lightweapons_attackreachmultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_attackreachmultiplier_add: 1.0` |
-| `lightweapons_attackreachmultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_attackreachmultiplier_set: 1.0` |
-| `lightweapons_attackspeedmultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_attackspeedmultiplier_add: 1.0` |
-| `lightweapons_attackspeedmultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_attackspeedmultiplier_set: 1.0` |
-| `lightweapons_bleedchance_add` | double | FILL DESCRIPTION HERE | `lightweapons_bleedchance_add: 1.0` |
-| `lightweapons_bleedchance_set` | double | FILL DESCRIPTION HERE | `lightweapons_bleedchance_set: 1.0` |
-| `lightweapons_bleeddamage_add` | double | FILL DESCRIPTION HERE | `lightweapons_bleeddamage_add: 1.0` |
-| `lightweapons_bleeddamage_set` | double | FILL DESCRIPTION HERE | `lightweapons_bleeddamage_set: 1.0` |
-| `lightweapons_bleedduration_add` | integer | FILL DESCRIPTION HERE | `lightweapons_bleedduration_add: 1` |
-| `lightweapons_bleedduration_set` | integer | FILL DESCRIPTION HERE | `lightweapons_bleedduration_set: 1` |
-| `lightweapons_bleedoncrit_set` | boolean | FILL DESCRIPTION HERE | `lightweapons_bleedoncrit_set: true` |
-| `lightweapons_bleedoncrit_toggle` | any | FILL DESCRIPTION HERE | `lightweapons_bleedoncrit_toggle: []` |
-| `lightweapons_coatingamplifiermultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_coatingamplifiermultiplier_add: 1.0` |
-| `lightweapons_coatingamplifiermultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_coatingamplifiermultiplier_set: 1.0` |
-| `lightweapons_coatingcharges_add` | integer | FILL DESCRIPTION HERE | `lightweapons_coatingcharges_add: 1` |
-| `lightweapons_coatingcharges_set` | integer | FILL DESCRIPTION HERE | `lightweapons_coatingcharges_set: 1` |
-| `lightweapons_coatingdurationmultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_coatingdurationmultiplier_add: 1.0` |
-| `lightweapons_coatingdurationmultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_coatingdurationmultiplier_set: 1.0` |
-| `lightweapons_coatingunlocked_set` | boolean | FILL DESCRIPTION HERE | `lightweapons_coatingunlocked_set: true` |
-| `lightweapons_coatingunlocked_toggle` | any | FILL DESCRIPTION HERE | `lightweapons_coatingunlocked_toggle: []` |
-| `lightweapons_critchance_add` | double | FILL DESCRIPTION HERE | `lightweapons_critchance_add: 1.0` |
-| `lightweapons_critchance_set` | double | FILL DESCRIPTION HERE | `lightweapons_critchance_set: 1.0` |
-| `lightweapons_critdamage_add` | double | FILL DESCRIPTION HERE | `lightweapons_critdamage_add: 1.0` |
-| `lightweapons_critdamage_set` | double | FILL DESCRIPTION HERE | `lightweapons_critdamage_set: 1.0` |
-| `lightweapons_critonbleed_set` | boolean | FILL DESCRIPTION HERE | `lightweapons_critonbleed_set: true` |
-| `lightweapons_critonbleed_toggle` | any | FILL DESCRIPTION HERE | `lightweapons_critonbleed_toggle: []` |
-| `lightweapons_critonstealth_set` | boolean | FILL DESCRIPTION HERE | `lightweapons_critonstealth_set: true` |
-| `lightweapons_critonstealth_toggle` | any | FILL DESCRIPTION HERE | `lightweapons_critonstealth_toggle: []` |
-| `lightweapons_critonstun_set` | boolean | FILL DESCRIPTION HERE | `lightweapons_critonstun_set: true` |
-| `lightweapons_critonstun_toggle` | any | FILL DESCRIPTION HERE | `lightweapons_critonstun_toggle: []` |
-| `lightweapons_damagemultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_damagemultiplier_add: 1.0` |
-| `lightweapons_damagemultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_damagemultiplier_set: 1.0` |
-| `lightweapons_damagetoheavyarmormultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_damagetoheavyarmormultiplier_add: 1.0` |
-| `lightweapons_damagetoheavyarmormultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_damagetoheavyarmormultiplier_set: 1.0` |
-| `lightweapons_damagetolightarmormultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_damagetolightarmormultiplier_add: 1.0` |
-| `lightweapons_damagetolightarmormultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_damagetolightarmormultiplier_set: 1.0` |
-| `lightweapons_dropsmultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_dropsmultiplier_add: 1.0` |
-| `lightweapons_dropsmultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_dropsmultiplier_set: 1.0` |
-| `lightweapons_immunityreductionfraction_add` | double | FILL DESCRIPTION HERE | `lightweapons_immunityreductionfraction_add: 1.0` |
-| `lightweapons_immunityreductionfraction_set` | double | FILL DESCRIPTION HERE | `lightweapons_immunityreductionfraction_set: 1.0` |
-| `lightweapons_knockbackmultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_knockbackmultiplier_add: 1.0` |
-| `lightweapons_knockbackmultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_knockbackmultiplier_set: 1.0` |
-| `lightweapons_lifesteal_add` | double | FILL DESCRIPTION HERE | `lightweapons_lifesteal_add: 1.0` |
-| `lightweapons_lifesteal_set` | double | FILL DESCRIPTION HERE | `lightweapons_lifesteal_set: 1.0` |
-| `lightweapons_lightweaponsexpmultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_lightweaponsexpmultiplier_add: 1.0` |
-| `lightweapons_lightweaponsexpmultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_lightweaponsexpmultiplier_set: 1.0` |
-| `lightweapons_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `lightweapons_maxallowedlevel_add: 1` |
-| `lightweapons_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `lightweapons_maxallowedlevel_set: 1` |
-| `lightweapons_newgameplus_add` | integer | FILL DESCRIPTION HERE | `lightweapons_newgameplus_add: 1` |
-| `lightweapons_newgameplus_set` | integer | FILL DESCRIPTION HERE | `lightweapons_newgameplus_set: 1` |
-| `lightweapons_parrycooldown_add` | integer | FILL DESCRIPTION HERE | `lightweapons_parrycooldown_add: 1` |
-| `lightweapons_parrycooldown_set` | integer | FILL DESCRIPTION HERE | `lightweapons_parrycooldown_set: 1` |
-| `lightweapons_parrycooldownsuccessreduction_add` | double | FILL DESCRIPTION HERE | `lightweapons_parrycooldownsuccessreduction_add: 1.0` |
-| `lightweapons_parrycooldownsuccessreduction_set` | double | FILL DESCRIPTION HERE | `lightweapons_parrycooldownsuccessreduction_set: 1.0` |
-| `lightweapons_parrydamagereduction_add` | double | FILL DESCRIPTION HERE | `lightweapons_parrydamagereduction_add: 1.0` |
-| `lightweapons_parrydamagereduction_set` | double | FILL DESCRIPTION HERE | `lightweapons_parrydamagereduction_set: 1.0` |
-| `lightweapons_parryeffectiveduration_add` | integer | FILL DESCRIPTION HERE | `lightweapons_parryeffectiveduration_add: 1` |
-| `lightweapons_parryeffectiveduration_set` | integer | FILL DESCRIPTION HERE | `lightweapons_parryeffectiveduration_set: 1` |
-| `lightweapons_parryenemydebuffduration_add` | integer | FILL DESCRIPTION HERE | `lightweapons_parryenemydebuffduration_add: 1` |
-| `lightweapons_parryenemydebuffduration_set` | integer | FILL DESCRIPTION HERE | `lightweapons_parryenemydebuffduration_set: 1` |
-| `lightweapons_parryselfdebuffduration_add` | integer | FILL DESCRIPTION HERE | `lightweapons_parryselfdebuffduration_add: 1` |
-| `lightweapons_parryselfdebuffduration_set` | integer | FILL DESCRIPTION HERE | `lightweapons_parryselfdebuffduration_set: 1` |
-| `lightweapons_parryvulnerableduration_add` | integer | FILL DESCRIPTION HERE | `lightweapons_parryvulnerableduration_add: 1` |
-| `lightweapons_parryvulnerableduration_set` | integer | FILL DESCRIPTION HERE | `lightweapons_parryvulnerableduration_set: 1` |
-| `lightweapons_penetrationflat_add` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationflat_add: 1.0` |
-| `lightweapons_penetrationflat_set` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationflat_set: 1.0` |
-| `lightweapons_penetrationflatheavy_add` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationflatheavy_add: 1.0` |
-| `lightweapons_penetrationflatheavy_set` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationflatheavy_set: 1.0` |
-| `lightweapons_penetrationflatlight_add` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationflatlight_add: 1.0` |
-| `lightweapons_penetrationflatlight_set` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationflatlight_set: 1.0` |
-| `lightweapons_penetrationfraction_add` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationfraction_add: 1.0` |
-| `lightweapons_penetrationfraction_set` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationfraction_set: 1.0` |
-| `lightweapons_penetrationfractionheavy_add` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationfractionheavy_add: 1.0` |
-| `lightweapons_penetrationfractionheavy_set` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationfractionheavy_set: 1.0` |
-| `lightweapons_penetrationfractionlight_add` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationfractionlight_add: 1.0` |
-| `lightweapons_penetrationfractionlight_set` | double | FILL DESCRIPTION HERE | `lightweapons_penetrationfractionlight_set: 1.0` |
-| `lightweapons_powerattackdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_powerattackdamagemultiplier_add: 1.0` |
-| `lightweapons_powerattackdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_powerattackdamagemultiplier_set: 1.0` |
-| `lightweapons_powerattackfraction_add` | double | FILL DESCRIPTION HERE | `lightweapons_powerattackfraction_add: 1.0` |
-| `lightweapons_powerattackfraction_set` | double | FILL DESCRIPTION HERE | `lightweapons_powerattackfraction_set: 1.0` |
-| `lightweapons_powerattackradius_add` | double | FILL DESCRIPTION HERE | `lightweapons_powerattackradius_add: 1.0` |
-| `lightweapons_powerattackradius_set` | double | FILL DESCRIPTION HERE | `lightweapons_powerattackradius_set: 1.0` |
-| `lightweapons_raredropsmultiplier_add` | double | FILL DESCRIPTION HERE | `lightweapons_raredropsmultiplier_add: 1.0` |
-| `lightweapons_raredropsmultiplier_set` | double | FILL DESCRIPTION HERE | `lightweapons_raredropsmultiplier_set: 1.0` |
-| `lightweapons_shielddisarming_add` | double | FILL DESCRIPTION HERE | `lightweapons_shielddisarming_add: 1.0` |
-| `lightweapons_shielddisarming_set` | double | FILL DESCRIPTION HERE | `lightweapons_shielddisarming_set: 1.0` |
-| `lightweapons_stunchance_add` | double | FILL DESCRIPTION HERE | `lightweapons_stunchance_add: 1.0` |
-| `lightweapons_stunchance_set` | double | FILL DESCRIPTION HERE | `lightweapons_stunchance_set: 1.0` |
-| `lightweapons_stunduration_add` | integer | FILL DESCRIPTION HERE | `lightweapons_stunduration_add: 1` |
-| `lightweapons_stunduration_set` | integer | FILL DESCRIPTION HERE | `lightweapons_stunduration_set: 1` |
-| `lightweapons_stunoncrit_set` | boolean | FILL DESCRIPTION HERE | `lightweapons_stunoncrit_set: true` |
-| `lightweapons_stunoncrit_toggle` | any | FILL DESCRIPTION HERE | `lightweapons_stunoncrit_toggle: []` |
-| `mining_blastfortunelevel_add` | integer | FILL DESCRIPTION HERE | `mining_blastfortunelevel_add: 1` |
-| `mining_blastfortunelevel_set` | integer | FILL DESCRIPTION HERE | `mining_blastfortunelevel_set: 1` |
-| `mining_blastingdrops_add` | double | FILL DESCRIPTION HERE | `mining_blastingdrops_add: 1.0` |
-| `mining_blastingdrops_set` | double | FILL DESCRIPTION HERE | `mining_blastingdrops_set: 1.0` |
-| `mining_blastinginstantpickup_set` | boolean | FILL DESCRIPTION HERE | `mining_blastinginstantpickup_set: true` |
-| `mining_blastinginstantpickup_toggle` | any | FILL DESCRIPTION HERE | `mining_blastinginstantpickup_toggle: []` |
-| `mining_blastingitemimmunity_set` | boolean | FILL DESCRIPTION HERE | `mining_blastingitemimmunity_set: true` |
-| `mining_blastingitemimmunity_toggle` | any | FILL DESCRIPTION HERE | `mining_blastingitemimmunity_toggle: []` |
-| `mining_blastingluck_add` | double | FILL DESCRIPTION HERE | `mining_blastingluck_add: 1.0` |
-| `mining_blastingluck_set` | double | FILL DESCRIPTION HERE | `mining_blastingluck_set: 1.0` |
-| `mining_blockexperiencemultiplier_add` | double | FILL DESCRIPTION HERE | `mining_blockexperiencemultiplier_add: 1.0` |
-| `mining_blockexperiencemultiplier_set` | double | FILL DESCRIPTION HERE | `mining_blockexperiencemultiplier_set: 1.0` |
-| `mining_blockexperiencerate_add` | double | FILL DESCRIPTION HERE | `mining_blockexperiencerate_add: 1.0` |
-| `mining_blockexperiencerate_set` | double | FILL DESCRIPTION HERE | `mining_blockexperiencerate_set: 1.0` |
-| `mining_drillingcooldown_add` | integer | FILL DESCRIPTION HERE | `mining_drillingcooldown_add: 1` |
-| `mining_drillingcooldown_set` | integer | FILL DESCRIPTION HERE | `mining_drillingcooldown_set: 1` |
-| `mining_drillingduration_add` | integer | FILL DESCRIPTION HERE | `mining_drillingduration_add: 1` |
-| `mining_drillingduration_set` | integer | FILL DESCRIPTION HERE | `mining_drillingduration_set: 1` |
-| `mining_drillingspeedbonus_add` | double | FILL DESCRIPTION HERE | `mining_drillingspeedbonus_add: 1.0` |
-| `mining_drillingspeedbonus_set` | double | FILL DESCRIPTION HERE | `mining_drillingspeedbonus_set: 1.0` |
-| `mining_drillingunlocked_set` | boolean | FILL DESCRIPTION HERE | `mining_drillingunlocked_set: true` |
-| `mining_drillingunlocked_toggle` | any | FILL DESCRIPTION HERE | `mining_drillingunlocked_toggle: []` |
-| `mining_emptyhandtoolfortune_add` | integer | FILL DESCRIPTION HERE | `mining_emptyhandtoolfortune_add: 1` |
-| `mining_emptyhandtoolfortune_set` | integer | FILL DESCRIPTION HERE | `mining_emptyhandtoolfortune_set: 1` |
-| `mining_emptyhandtoolminingstrength_add` | double | FILL DESCRIPTION HERE | `mining_emptyhandtoolminingstrength_add: 1.0` |
-| `mining_emptyhandtoolminingstrength_set` | double | FILL DESCRIPTION HERE | `mining_emptyhandtoolminingstrength_set: 1.0` |
-| `mining_emptyhandtooltype_remove` | any | FILL DESCRIPTION HERE | `mining_emptyhandtooltype_remove: []` |
-| `mining_emptyhandtooltype_set` | string | FILL DESCRIPTION HERE | `mining_emptyhandtooltype_set: 'example'` |
-| `mining_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `mining_maxallowedlevel_add: 1` |
-| `mining_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `mining_maxallowedlevel_set: 1` |
-| `mining_miningdrops_add` | double | FILL DESCRIPTION HERE | `mining_miningdrops_add: 1.0` |
-| `mining_miningdrops_set` | double | FILL DESCRIPTION HERE | `mining_miningdrops_set: 1.0` |
-| `mining_miningexpmultiplier_add` | double | FILL DESCRIPTION HERE | `mining_miningexpmultiplier_add: 1.0` |
-| `mining_miningexpmultiplier_set` | double | FILL DESCRIPTION HERE | `mining_miningexpmultiplier_set: 1.0` |
-| `mining_miningluck_add` | double | FILL DESCRIPTION HERE | `mining_miningluck_add: 1.0` |
-| `mining_miningluck_set` | double | FILL DESCRIPTION HERE | `mining_miningluck_set: 1.0` |
-| `mining_miningspeedbonus_add` | double | FILL DESCRIPTION HERE | `mining_miningspeedbonus_add: 1.0` |
-| `mining_miningspeedbonus_set` | double | FILL DESCRIPTION HERE | `mining_miningspeedbonus_set: 1.0` |
-| `mining_newgameplus_add` | integer | FILL DESCRIPTION HERE | `mining_newgameplus_add: 1` |
-| `mining_newgameplus_set` | integer | FILL DESCRIPTION HERE | `mining_newgameplus_set: 1` |
-| `mining_tntblastradius_add` | double | FILL DESCRIPTION HERE | `mining_tntblastradius_add: 1.0` |
-| `mining_tntblastradius_set` | double | FILL DESCRIPTION HERE | `mining_tntblastradius_set: 1.0` |
-| `mining_tntdamagereduction_add` | double | FILL DESCRIPTION HERE | `mining_tntdamagereduction_add: 1.0` |
-| `mining_tntdamagereduction_set` | double | FILL DESCRIPTION HERE | `mining_tntdamagereduction_set: 1.0` |
-| `mining_unbreakableblocks_add` | list | FILL DESCRIPTION HERE | ```
+| `lightarmor_setamount_add` | integer |  | `lightarmor_setamount_add: 1` |
+| `lightarmor_setamount_set` | integer |  | `lightarmor_setamount_set: 1` |
+| `lightarmor_setarmorbonus_add` | double |  | `lightarmor_setarmorbonus_add: 1.0` |
+| `lightarmor_setarmorbonus_set` | double |  | `lightarmor_setarmorbonus_set: 1.0` |
+| `lightarmor_setarmormultiplier_add` | double |  | `lightarmor_setarmormultiplier_add: 1.0` |
+| `lightarmor_setarmormultiplier_set` | double |  | `lightarmor_setarmormultiplier_set: 1.0` |
+| `lightarmor_setbleedresistance_add` | double |  | `lightarmor_setbleedresistance_add: 1.0` |
+| `lightarmor_setbleedresistance_set` | double |  | `lightarmor_setbleedresistance_set: 1.0` |
+| `lightarmor_setbludgeoningresistance_add` | double |  | `lightarmor_setbludgeoningresistance_add: 1.0` |
+| `lightarmor_setbludgeoningresistance_set` | double |  | `lightarmor_setbludgeoningresistance_set: 1.0` |
+| `lightarmor_setcritchanceresistance_add` | double |  | `lightarmor_setcritchanceresistance_add: 1.0` |
+| `lightarmor_setcritchanceresistance_set` | double |  | `lightarmor_setcritchanceresistance_set: 1.0` |
+| `lightarmor_setcritdamageresistance_add` | double |  | `lightarmor_setcritdamageresistance_add: 1.0` |
+| `lightarmor_setcritdamageresistance_set` | double |  | `lightarmor_setcritdamageresistance_set: 1.0` |
+| `lightarmor_setdamageresistance_add` | double |  | `lightarmor_setdamageresistance_add: 1.0` |
+| `lightarmor_setdamageresistance_set` | double |  | `lightarmor_setdamageresistance_set: 1.0` |
+| `lightarmor_setdodgechance_add` | double |  | `lightarmor_setdodgechance_add: 1.0` |
+| `lightarmor_setdodgechance_set` | double |  | `lightarmor_setdodgechance_set: 1.0` |
+| `lightarmor_setexplosionresistance_add` | double |  | `lightarmor_setexplosionresistance_add: 1.0` |
+| `lightarmor_setexplosionresistance_set` | double |  | `lightarmor_setexplosionresistance_set: 1.0` |
+| `lightarmor_setfalldamageresistance_add` | double |  | `lightarmor_setfalldamageresistance_add: 1.0` |
+| `lightarmor_setfalldamageresistance_set` | double |  | `lightarmor_setfalldamageresistance_set: 1.0` |
+| `lightarmor_setfireresistance_add` | double |  | `lightarmor_setfireresistance_add: 1.0` |
+| `lightarmor_setfireresistance_set` | double |  | `lightarmor_setfireresistance_set: 1.0` |
+| `lightarmor_setfreezingresistance_add` | double |  | `lightarmor_setfreezingresistance_add: 1.0` |
+| `lightarmor_setfreezingresistance_set` | double |  | `lightarmor_setfreezingresistance_set: 1.0` |
+| `lightarmor_sethealingbonus_add` | double |  | `lightarmor_sethealingbonus_add: 1.0` |
+| `lightarmor_sethealingbonus_set` | double |  | `lightarmor_sethealingbonus_set: 1.0` |
+| `lightarmor_sethungersavechance_add` | double |  | `lightarmor_sethungersavechance_add: 1.0` |
+| `lightarmor_sethungersavechance_set` | double |  | `lightarmor_sethungersavechance_set: 1.0` |
+| `lightarmor_setimmunityflatbonus_add` | double |  | `lightarmor_setimmunityflatbonus_add: 1.0` |
+| `lightarmor_setimmunityflatbonus_set` | double |  | `lightarmor_setimmunityflatbonus_set: 1.0` |
+| `lightarmor_setimmunityfractionbonus_add` | double |  | `lightarmor_setimmunityfractionbonus_add: 1.0` |
+| `lightarmor_setimmunityfractionbonus_set` | double |  | `lightarmor_setimmunityfractionbonus_set: 1.0` |
+| `lightarmor_setknockbackresistance_add` | double |  | `lightarmor_setknockbackresistance_add: 1.0` |
+| `lightarmor_setknockbackresistance_set` | double |  | `lightarmor_setknockbackresistance_set: 1.0` |
+| `lightarmor_setlightningresistance_add` | double |  | `lightarmor_setlightningresistance_add: 1.0` |
+| `lightarmor_setlightningresistance_set` | double |  | `lightarmor_setlightningresistance_set: 1.0` |
+| `lightarmor_setmagicresistance_add` | double |  | `lightarmor_setmagicresistance_add: 1.0` |
+| `lightarmor_setmagicresistance_set` | double |  | `lightarmor_setmagicresistance_set: 1.0` |
+| `lightarmor_setmeleeresistance_add` | double |  | `lightarmor_setmeleeresistance_add: 1.0` |
+| `lightarmor_setmeleeresistance_set` | double |  | `lightarmor_setmeleeresistance_set: 1.0` |
+| `lightarmor_setmovementspeed_add` | double |  | `lightarmor_setmovementspeed_add: 1.0` |
+| `lightarmor_setmovementspeed_set` | double |  | `lightarmor_setmovementspeed_set: 1.0` |
+| `lightarmor_setnecroticresistance_add` | double |  | `lightarmor_setnecroticresistance_add: 1.0` |
+| `lightarmor_setnecroticresistance_set` | double |  | `lightarmor_setnecroticresistance_set: 1.0` |
+| `lightarmor_setpoisonresistance_add` | double |  | `lightarmor_setpoisonresistance_add: 1.0` |
+| `lightarmor_setpoisonresistance_set` | double |  | `lightarmor_setpoisonresistance_set: 1.0` |
+| `lightarmor_setprojectileresistance_add` | double |  | `lightarmor_setprojectileresistance_add: 1.0` |
+| `lightarmor_setprojectileresistance_set` | double |  | `lightarmor_setprojectileresistance_set: 1.0` |
+| `lightarmor_setpvpresistance_add` | double |  | `lightarmor_setpvpresistance_add: 1.0` |
+| `lightarmor_setpvpresistance_set` | double |  | `lightarmor_setpvpresistance_set: 1.0` |
+| `lightarmor_setradiantresistance_add` | double |  | `lightarmor_setradiantresistance_add: 1.0` |
+| `lightarmor_setradiantresistance_set` | double |  | `lightarmor_setradiantresistance_set: 1.0` |
+| `lightarmor_setreflectchance_add` | double |  | `lightarmor_setreflectchance_add: 1.0` |
+| `lightarmor_setreflectchance_set` | double |  | `lightarmor_setreflectchance_set: 1.0` |
+| `lightarmor_setreflectfraction_add` | double |  | `lightarmor_setreflectfraction_add: 1.0` |
+| `lightarmor_setreflectfraction_set` | double |  | `lightarmor_setreflectfraction_set: 1.0` |
+| `lightarmor_setstunresistance_add` | double |  | `lightarmor_setstunresistance_add: 1.0` |
+| `lightarmor_setstunresistance_set` | double |  | `lightarmor_setstunresistance_set: 1.0` |
+| `lightarmor_stunresistanceperpiece_add` | double |  | `lightarmor_stunresistanceperpiece_add: 1.0` |
+| `lightarmor_stunresistanceperpiece_set` | double |  | `lightarmor_stunresistanceperpiece_set: 1.0` |
+| `lightweapons_attackreachbonus_add` | double |  | `lightweapons_attackreachbonus_add: 1.0` |
+| `lightweapons_attackreachbonus_set` | double |  | `lightweapons_attackreachbonus_set: 1.0` |
+| `lightweapons_attackreachmultiplier_add` | double |  | `lightweapons_attackreachmultiplier_add: 1.0` |
+| `lightweapons_attackreachmultiplier_set` | double |  | `lightweapons_attackreachmultiplier_set: 1.0` |
+| `lightweapons_attackspeedmultiplier_add` | double |  | `lightweapons_attackspeedmultiplier_add: 1.0` |
+| `lightweapons_attackspeedmultiplier_set` | double |  | `lightweapons_attackspeedmultiplier_set: 1.0` |
+| `lightweapons_bleedchance_add` | double |  | `lightweapons_bleedchance_add: 1.0` |
+| `lightweapons_bleedchance_set` | double |  | `lightweapons_bleedchance_set: 1.0` |
+| `lightweapons_bleeddamage_add` | double |  | `lightweapons_bleeddamage_add: 1.0` |
+| `lightweapons_bleeddamage_set` | double |  | `lightweapons_bleeddamage_set: 1.0` |
+| `lightweapons_bleedduration_add` | integer |  | `lightweapons_bleedduration_add: 1` |
+| `lightweapons_bleedduration_set` | integer |  | `lightweapons_bleedduration_set: 1` |
+| `lightweapons_bleedoncrit_set` | boolean |  | `lightweapons_bleedoncrit_set: true` |
+| `lightweapons_bleedoncrit_toggle` | any |  | `lightweapons_bleedoncrit_toggle: []` |
+| `lightweapons_coatingamplifiermultiplier_add` | double |  | `lightweapons_coatingamplifiermultiplier_add: 1.0` |
+| `lightweapons_coatingamplifiermultiplier_set` | double |  | `lightweapons_coatingamplifiermultiplier_set: 1.0` |
+| `lightweapons_coatingcharges_add` | integer |  | `lightweapons_coatingcharges_add: 1` |
+| `lightweapons_coatingcharges_set` | integer |  | `lightweapons_coatingcharges_set: 1` |
+| `lightweapons_coatingdurationmultiplier_add` | double |  | `lightweapons_coatingdurationmultiplier_add: 1.0` |
+| `lightweapons_coatingdurationmultiplier_set` | double |  | `lightweapons_coatingdurationmultiplier_set: 1.0` |
+| `lightweapons_coatingunlocked_set` | boolean |  | `lightweapons_coatingunlocked_set: true` |
+| `lightweapons_coatingunlocked_toggle` | any |  | `lightweapons_coatingunlocked_toggle: []` |
+| `lightweapons_critchance_add` | double |  | `lightweapons_critchance_add: 1.0` |
+| `lightweapons_critchance_set` | double |  | `lightweapons_critchance_set: 1.0` |
+| `lightweapons_critdamage_add` | double |  | `lightweapons_critdamage_add: 1.0` |
+| `lightweapons_critdamage_set` | double |  | `lightweapons_critdamage_set: 1.0` |
+| `lightweapons_critonbleed_set` | boolean |  | `lightweapons_critonbleed_set: true` |
+| `lightweapons_critonbleed_toggle` | any |  | `lightweapons_critonbleed_toggle: []` |
+| `lightweapons_critonstealth_set` | boolean |  | `lightweapons_critonstealth_set: true` |
+| `lightweapons_critonstealth_toggle` | any |  | `lightweapons_critonstealth_toggle: []` |
+| `lightweapons_critonstun_set` | boolean |  | `lightweapons_critonstun_set: true` |
+| `lightweapons_critonstun_toggle` | any |  | `lightweapons_critonstun_toggle: []` |
+| `lightweapons_damagemultiplier_add` | double |  | `lightweapons_damagemultiplier_add: 1.0` |
+| `lightweapons_damagemultiplier_set` | double |  | `lightweapons_damagemultiplier_set: 1.0` |
+| `lightweapons_damagetoheavyarmormultiplier_add` | double |  | `lightweapons_damagetoheavyarmormultiplier_add: 1.0` |
+| `lightweapons_damagetoheavyarmormultiplier_set` | double |  | `lightweapons_damagetoheavyarmormultiplier_set: 1.0` |
+| `lightweapons_damagetolightarmormultiplier_add` | double |  | `lightweapons_damagetolightarmormultiplier_add: 1.0` |
+| `lightweapons_damagetolightarmormultiplier_set` | double |  | `lightweapons_damagetolightarmormultiplier_set: 1.0` |
+| `lightweapons_dropsmultiplier_add` | double |  | `lightweapons_dropsmultiplier_add: 1.0` |
+| `lightweapons_dropsmultiplier_set` | double |  | `lightweapons_dropsmultiplier_set: 1.0` |
+| `lightweapons_immunityreductionfraction_add` | double |  | `lightweapons_immunityreductionfraction_add: 1.0` |
+| `lightweapons_immunityreductionfraction_set` | double |  | `lightweapons_immunityreductionfraction_set: 1.0` |
+| `lightweapons_knockbackmultiplier_add` | double |  | `lightweapons_knockbackmultiplier_add: 1.0` |
+| `lightweapons_knockbackmultiplier_set` | double |  | `lightweapons_knockbackmultiplier_set: 1.0` |
+| `lightweapons_lifesteal_add` | double |  | `lightweapons_lifesteal_add: 1.0` |
+| `lightweapons_lifesteal_set` | double |  | `lightweapons_lifesteal_set: 1.0` |
+| `lightweapons_lightweaponsexpmultiplier_add` | double |  | `lightweapons_lightweaponsexpmultiplier_add: 1.0` |
+| `lightweapons_lightweaponsexpmultiplier_set` | double |  | `lightweapons_lightweaponsexpmultiplier_set: 1.0` |
+| `lightweapons_maxallowedlevel_add` | integer |  | `lightweapons_maxallowedlevel_add: 1` |
+| `lightweapons_maxallowedlevel_set` | integer |  | `lightweapons_maxallowedlevel_set: 1` |
+| `lightweapons_newgameplus_add` | integer |  | `lightweapons_newgameplus_add: 1` |
+| `lightweapons_newgameplus_set` | integer |  | `lightweapons_newgameplus_set: 1` |
+| `lightweapons_parrycooldown_add` | integer |  | `lightweapons_parrycooldown_add: 1` |
+| `lightweapons_parrycooldown_set` | integer |  | `lightweapons_parrycooldown_set: 1` |
+| `lightweapons_parrycooldownsuccessreduction_add` | double |  | `lightweapons_parrycooldownsuccessreduction_add: 1.0` |
+| `lightweapons_parrycooldownsuccessreduction_set` | double |  | `lightweapons_parrycooldownsuccessreduction_set: 1.0` |
+| `lightweapons_parrydamagereduction_add` | double |  | `lightweapons_parrydamagereduction_add: 1.0` |
+| `lightweapons_parrydamagereduction_set` | double |  | `lightweapons_parrydamagereduction_set: 1.0` |
+| `lightweapons_parryeffectiveduration_add` | integer |  | `lightweapons_parryeffectiveduration_add: 1` |
+| `lightweapons_parryeffectiveduration_set` | integer |  | `lightweapons_parryeffectiveduration_set: 1` |
+| `lightweapons_parryenemydebuffduration_add` | integer |  | `lightweapons_parryenemydebuffduration_add: 1` |
+| `lightweapons_parryenemydebuffduration_set` | integer |  | `lightweapons_parryenemydebuffduration_set: 1` |
+| `lightweapons_parryselfdebuffduration_add` | integer |  | `lightweapons_parryselfdebuffduration_add: 1` |
+| `lightweapons_parryselfdebuffduration_set` | integer |  | `lightweapons_parryselfdebuffduration_set: 1` |
+| `lightweapons_parryvulnerableduration_add` | integer |  | `lightweapons_parryvulnerableduration_add: 1` |
+| `lightweapons_parryvulnerableduration_set` | integer |  | `lightweapons_parryvulnerableduration_set: 1` |
+| `lightweapons_penetrationflat_add` | double |  | `lightweapons_penetrationflat_add: 1.0` |
+| `lightweapons_penetrationflat_set` | double |  | `lightweapons_penetrationflat_set: 1.0` |
+| `lightweapons_penetrationflatheavy_add` | double |  | `lightweapons_penetrationflatheavy_add: 1.0` |
+| `lightweapons_penetrationflatheavy_set` | double |  | `lightweapons_penetrationflatheavy_set: 1.0` |
+| `lightweapons_penetrationflatlight_add` | double |  | `lightweapons_penetrationflatlight_add: 1.0` |
+| `lightweapons_penetrationflatlight_set` | double |  | `lightweapons_penetrationflatlight_set: 1.0` |
+| `lightweapons_penetrationfraction_add` | double |  | `lightweapons_penetrationfraction_add: 1.0` |
+| `lightweapons_penetrationfraction_set` | double |  | `lightweapons_penetrationfraction_set: 1.0` |
+| `lightweapons_penetrationfractionheavy_add` | double |  | `lightweapons_penetrationfractionheavy_add: 1.0` |
+| `lightweapons_penetrationfractionheavy_set` | double |  | `lightweapons_penetrationfractionheavy_set: 1.0` |
+| `lightweapons_penetrationfractionlight_add` | double |  | `lightweapons_penetrationfractionlight_add: 1.0` |
+| `lightweapons_penetrationfractionlight_set` | double |  | `lightweapons_penetrationfractionlight_set: 1.0` |
+| `lightweapons_powerattackdamagemultiplier_add` | double |  | `lightweapons_powerattackdamagemultiplier_add: 1.0` |
+| `lightweapons_powerattackdamagemultiplier_set` | double |  | `lightweapons_powerattackdamagemultiplier_set: 1.0` |
+| `lightweapons_powerattackfraction_add` | double |  | `lightweapons_powerattackfraction_add: 1.0` |
+| `lightweapons_powerattackfraction_set` | double |  | `lightweapons_powerattackfraction_set: 1.0` |
+| `lightweapons_powerattackradius_add` | double |  | `lightweapons_powerattackradius_add: 1.0` |
+| `lightweapons_powerattackradius_set` | double |  | `lightweapons_powerattackradius_set: 1.0` |
+| `lightweapons_raredropsmultiplier_add` | double |  | `lightweapons_raredropsmultiplier_add: 1.0` |
+| `lightweapons_raredropsmultiplier_set` | double |  | `lightweapons_raredropsmultiplier_set: 1.0` |
+| `lightweapons_shielddisarming_add` | double |  | `lightweapons_shielddisarming_add: 1.0` |
+| `lightweapons_shielddisarming_set` | double |  | `lightweapons_shielddisarming_set: 1.0` |
+| `lightweapons_stunchance_add` | double |  | `lightweapons_stunchance_add: 1.0` |
+| `lightweapons_stunchance_set` | double |  | `lightweapons_stunchance_set: 1.0` |
+| `lightweapons_stunduration_add` | integer |  | `lightweapons_stunduration_add: 1` |
+| `lightweapons_stunduration_set` | integer |  | `lightweapons_stunduration_set: 1` |
+| `lightweapons_stunoncrit_set` | boolean |  | `lightweapons_stunoncrit_set: true` |
+| `lightweapons_stunoncrit_toggle` | any |  | `lightweapons_stunoncrit_toggle: []` |
+| `mining_blastfortunelevel_add` | integer |  | `mining_blastfortunelevel_add: 1` |
+| `mining_blastfortunelevel_set` | integer |  | `mining_blastfortunelevel_set: 1` |
+| `mining_blastingdrops_add` | double |  | `mining_blastingdrops_add: 1.0` |
+| `mining_blastingdrops_set` | double |  | `mining_blastingdrops_set: 1.0` |
+| `mining_blastinginstantpickup_set` | boolean |  | `mining_blastinginstantpickup_set: true` |
+| `mining_blastinginstantpickup_toggle` | any |  | `mining_blastinginstantpickup_toggle: []` |
+| `mining_blastingitemimmunity_set` | boolean |  | `mining_blastingitemimmunity_set: true` |
+| `mining_blastingitemimmunity_toggle` | any |  | `mining_blastingitemimmunity_toggle: []` |
+| `mining_blastingluck_add` | double |  | `mining_blastingluck_add: 1.0` |
+| `mining_blastingluck_set` | double |  | `mining_blastingluck_set: 1.0` |
+| `mining_blockexperiencemultiplier_add` | double |  | `mining_blockexperiencemultiplier_add: 1.0` |
+| `mining_blockexperiencemultiplier_set` | double |  | `mining_blockexperiencemultiplier_set: 1.0` |
+| `mining_blockexperiencerate_add` | double |  | `mining_blockexperiencerate_add: 1.0` |
+| `mining_blockexperiencerate_set` | double |  | `mining_blockexperiencerate_set: 1.0` |
+| `mining_drillingcooldown_add` | integer |  | `mining_drillingcooldown_add: 1` |
+| `mining_drillingcooldown_set` | integer |  | `mining_drillingcooldown_set: 1` |
+| `mining_drillingduration_add` | integer |  | `mining_drillingduration_add: 1` |
+| `mining_drillingduration_set` | integer |  | `mining_drillingduration_set: 1` |
+| `mining_drillingspeedbonus_add` | double |  | `mining_drillingspeedbonus_add: 1.0` |
+| `mining_drillingspeedbonus_set` | double |  | `mining_drillingspeedbonus_set: 1.0` |
+| `mining_drillingunlocked_set` | boolean |  | `mining_drillingunlocked_set: true` |
+| `mining_drillingunlocked_toggle` | any |  | `mining_drillingunlocked_toggle: []` |
+| `mining_emptyhandtoolfortune_add` | integer |  | `mining_emptyhandtoolfortune_add: 1` |
+| `mining_emptyhandtoolfortune_set` | integer |  | `mining_emptyhandtoolfortune_set: 1` |
+| `mining_emptyhandtoolminingstrength_add` | double |  | `mining_emptyhandtoolminingstrength_add: 1.0` |
+| `mining_emptyhandtoolminingstrength_set` | double |  | `mining_emptyhandtoolminingstrength_set: 1.0` |
+| `mining_emptyhandtooltype_remove` | any |  | `mining_emptyhandtooltype_remove: []` |
+| `mining_emptyhandtooltype_set` | string |  | `mining_emptyhandtooltype_set: 'example'` |
+| `mining_maxallowedlevel_add` | integer |  | `mining_maxallowedlevel_add: 1` |
+| `mining_maxallowedlevel_set` | integer |  | `mining_maxallowedlevel_set: 1` |
+| `mining_miningdrops_add` | double |  | `mining_miningdrops_add: 1.0` |
+| `mining_miningdrops_set` | double |  | `mining_miningdrops_set: 1.0` |
+| `mining_miningexpmultiplier_add` | double |  | `mining_miningexpmultiplier_add: 1.0` |
+| `mining_miningexpmultiplier_set` | double |  | `mining_miningexpmultiplier_set: 1.0` |
+| `mining_miningluck_add` | double |  | `mining_miningluck_add: 1.0` |
+| `mining_miningluck_set` | double |  | `mining_miningluck_set: 1.0` |
+| `mining_miningspeedbonus_add` | double |  | `mining_miningspeedbonus_add: 1.0` |
+| `mining_miningspeedbonus_set` | double |  | `mining_miningspeedbonus_set: 1.0` |
+| `mining_newgameplus_add` | integer |  | `mining_newgameplus_add: 1` |
+| `mining_newgameplus_set` | integer |  | `mining_newgameplus_set: 1` |
+| `mining_tntblastradius_add` | double |  | `mining_tntblastradius_add: 1.0` |
+| `mining_tntblastradius_set` | double |  | `mining_tntblastradius_set: 1.0` |
+| `mining_tntdamagereduction_add` | double |  | `mining_tntdamagereduction_add: 1.0` |
+| `mining_tntdamagereduction_set` | double |  | `mining_tntdamagereduction_set: 1.0` |
+| `mining_unbreakableblocks_add` | list |  | ```
 mining_unbreakableblocks_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `mining_unbreakableblocks_clear` | any | FILL DESCRIPTION HERE | `mining_unbreakableblocks_clear: []` |
-| `mining_unbreakableblocks_remove` | list | FILL DESCRIPTION HERE | ```
+| `mining_unbreakableblocks_clear` | any |  | `mining_unbreakableblocks_clear: []` |
+| `mining_unbreakableblocks_remove` | list |  | ```
 mining_unbreakableblocks_remove: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `mining_veinminerblocks_add` | list | FILL DESCRIPTION HERE | ```
+| `mining_veinminerblocks_add` | list |  | ```
 mining_veinminerblocks_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `mining_veinminerblocks_clear` | any | FILL DESCRIPTION HERE | `mining_veinminerblocks_clear: []` |
-| `mining_veinminerblocks_remove` | list | FILL DESCRIPTION HERE | ```
+| `mining_veinminerblocks_clear` | any |  | `mining_veinminerblocks_clear: []` |
+| `mining_veinminerblocks_remove` | list |  | ```
 mining_veinminerblocks_remove: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `mining_veinminingcooldown_add` | integer | FILL DESCRIPTION HERE | `mining_veinminingcooldown_add: 1` |
-| `mining_veinminingcooldown_set` | integer | FILL DESCRIPTION HERE | `mining_veinminingcooldown_set: 1` |
-| `mining_veinmininginstantpickup_set` | boolean | FILL DESCRIPTION HERE | `mining_veinmininginstantpickup_set: true` |
-| `mining_veinmininginstantpickup_toggle` | any | FILL DESCRIPTION HERE | `mining_veinmininginstantpickup_toggle: []` |
-| `mining_veinminingunlocked_set` | boolean | FILL DESCRIPTION HERE | `mining_veinminingunlocked_set: true` |
-| `mining_veinminingunlocked_toggle` | any | FILL DESCRIPTION HERE | `mining_veinminingunlocked_toggle: []` |
-| `perks_fake_unlock_add` | list | FILL DESCRIPTION HERE | ```
+| `mining_veinminingcooldown_add` | integer |  | `mining_veinminingcooldown_add: 1` |
+| `mining_veinminingcooldown_set` | integer |  | `mining_veinminingcooldown_set: 1` |
+| `mining_veinmininginstantpickup_set` | boolean |  | `mining_veinmininginstantpickup_set: true` |
+| `mining_veinmininginstantpickup_toggle` | any |  | `mining_veinmininginstantpickup_toggle: []` |
+| `mining_veinminingunlocked_set` | boolean |  | `mining_veinminingunlocked_set: true` |
+| `mining_veinminingunlocked_toggle` | any |  | `mining_veinminingunlocked_toggle: []` |
+| `perks_fake_unlock_add` | list |  | ```
 perks_fake_unlock_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `perks_fake_unlock_clear` | any | FILL DESCRIPTION HERE | `perks_fake_unlock_clear: []` |
-| `perks_fake_unlock_remove` | list | FILL DESCRIPTION HERE | ```
+| `perks_fake_unlock_clear` | any |  | `perks_fake_unlock_clear: []` |
+| `perks_fake_unlock_remove` | list |  | ```
 perks_fake_unlock_remove: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `perks_locked_add` | list | FILL DESCRIPTION HERE | ```
+| `perks_locked_add` | list |  | ```
 perks_locked_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `perks_locked_clear` | any | FILL DESCRIPTION HERE | `perks_locked_clear: []` |
-| `perks_permanently_unlocked_add` | list | FILL DESCRIPTION HERE | ```
+| `perks_locked_clear` | any |  | `perks_locked_clear: []` |
+| `perks_permanently_unlocked_add` | list |  | ```
 perks_permanently_unlocked_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `perks_permanently_unlocked_remove` | list | FILL DESCRIPTION HERE | ```
+| `perks_permanently_unlocked_remove` | list |  | ```
 perks_permanently_unlocked_remove: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `perks_unlocked_add` | list | FILL DESCRIPTION HERE | ```
+| `perks_unlocked_add` | list |  | ```
 perks_unlocked_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `perks_unlocked_remove` | list | FILL DESCRIPTION HERE | ```
+| `perks_unlocked_remove` | list |  | ```
 perks_unlocked_remove: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `permanent_effects_add` | list | FILL DESCRIPTION HERE | ```
+| `permanent_effects_add` | list |  | ```
 permanent_effects_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `permanent_effects_clear` | any | FILL DESCRIPTION HERE | `permanent_effects_clear: []` |
-| `permanent_effects_remove` | list | FILL DESCRIPTION HERE | ```
+| `permanent_effects_clear` | any |  | `permanent_effects_clear: []` |
+| `permanent_effects_remove` | list |  | ```
 permanent_effects_remove: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `power_allskillexpmultiplier_add` | double | FILL DESCRIPTION HERE | `power_allskillexpmultiplier_add: 1.0` |
-| `power_allskillexpmultiplier_set` | double | FILL DESCRIPTION HERE | `power_allskillexpmultiplier_set: 1.0` |
-| `power_armorbonus_add` | double | FILL DESCRIPTION HERE | `power_armorbonus_add: 1.0` |
-| `power_armorbonus_set` | double | FILL DESCRIPTION HERE | `power_armorbonus_set: 1.0` |
-| `power_armorlessarmor_add` | double | FILL DESCRIPTION HERE | `power_armorlessarmor_add: 1.0` |
-| `power_armorlessarmor_set` | double | FILL DESCRIPTION HERE | `power_armorlessarmor_set: 1.0` |
-| `power_armormultiplierbonus_add` | double | FILL DESCRIPTION HERE | `power_armormultiplierbonus_add: 1.0` |
-| `power_armormultiplierbonus_set` | double | FILL DESCRIPTION HERE | `power_armormultiplierbonus_set: 1.0` |
-| `power_attackdamagebonus_add` | double | FILL DESCRIPTION HERE | `power_attackdamagebonus_add: 1.0` |
-| `power_attackdamagebonus_set` | double | FILL DESCRIPTION HERE | `power_attackdamagebonus_set: 1.0` |
-| `power_attackdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_attackdamagemultiplier_add: 1.0` |
-| `power_attackdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_attackdamagemultiplier_set: 1.0` |
-| `power_attackknockbackbonus_add` | double | FILL DESCRIPTION HERE | `power_attackknockbackbonus_add: 1.0` |
-| `power_attackknockbackbonus_set` | double | FILL DESCRIPTION HERE | `power_attackknockbackbonus_set: 1.0` |
-| `power_attackreachbonus_add` | double | FILL DESCRIPTION HERE | `power_attackreachbonus_add: 1.0` |
-| `power_attackreachbonus_set` | double | FILL DESCRIPTION HERE | `power_attackreachbonus_set: 1.0` |
-| `power_attackreachmultiplier_add` | double | FILL DESCRIPTION HERE | `power_attackreachmultiplier_add: 1.0` |
-| `power_attackreachmultiplier_set` | double | FILL DESCRIPTION HERE | `power_attackreachmultiplier_set: 1.0` |
-| `power_attackspeedbonus_add` | double | FILL DESCRIPTION HERE | `power_attackspeedbonus_add: 1.0` |
-| `power_attackspeedbonus_set` | double | FILL DESCRIPTION HERE | `power_attackspeedbonus_set: 1.0` |
-| `power_backdamagereduction_add` | double | FILL DESCRIPTION HERE | `power_backdamagereduction_add: 1.0` |
-| `power_backdamagereduction_set` | double | FILL DESCRIPTION HERE | `power_backdamagereduction_set: 1.0` |
-| `power_badfoodimmune_set` | boolean | FILL DESCRIPTION HERE | `power_badfoodimmune_set: true` |
-| `power_badfoodimmune_toggle` | any | FILL DESCRIPTION HERE | `power_badfoodimmune_toggle: []` |
-| `power_bleedchance_add` | double | FILL DESCRIPTION HERE | `power_bleedchance_add: 1.0` |
-| `power_bleedchance_set` | double | FILL DESCRIPTION HERE | `power_bleedchance_set: 1.0` |
-| `power_bleeddamage_add` | double | FILL DESCRIPTION HERE | `power_bleeddamage_add: 1.0` |
-| `power_bleeddamage_set` | double | FILL DESCRIPTION HERE | `power_bleeddamage_set: 1.0` |
-| `power_bleedduration_add` | double | FILL DESCRIPTION HERE | `power_bleedduration_add: 1.0` |
-| `power_bleedduration_set` | double | FILL DESCRIPTION HERE | `power_bleedduration_set: 1.0` |
-| `power_bleedresistance_add` | double | FILL DESCRIPTION HERE | `power_bleedresistance_add: 1.0` |
-| `power_bleedresistance_set` | double | FILL DESCRIPTION HERE | `power_bleedresistance_set: 1.0` |
-| `power_blockreachbonus_add` | double | FILL DESCRIPTION HERE | `power_blockreachbonus_add: 1.0` |
-| `power_blockreachbonus_set` | double | FILL DESCRIPTION HERE | `power_blockreachbonus_set: 1.0` |
-| `power_bludgeoningdamagebonus_add` | double | FILL DESCRIPTION HERE | `power_bludgeoningdamagebonus_add: 1.0` |
-| `power_bludgeoningdamagebonus_set` | double | FILL DESCRIPTION HERE | `power_bludgeoningdamagebonus_set: 1.0` |
-| `power_bludgeoningdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_bludgeoningdamagemultiplier_add: 1.0` |
-| `power_bludgeoningdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_bludgeoningdamagemultiplier_set: 1.0` |
-| `power_bludgeoningresistance_add` | double | FILL DESCRIPTION HERE | `power_bludgeoningresistance_add: 1.0` |
-| `power_bludgeoningresistance_set` | double | FILL DESCRIPTION HERE | `power_bludgeoningresistance_set: 1.0` |
-| `power_cookingspeedbonus_add` | double | FILL DESCRIPTION HERE | `power_cookingspeedbonus_add: 1.0` |
-| `power_cookingspeedbonus_set` | double | FILL DESCRIPTION HERE | `power_cookingspeedbonus_set: 1.0` |
-| `power_cooldownreduction_add` | double | FILL DESCRIPTION HERE | `power_cooldownreduction_add: 1.0` |
-| `power_cooldownreduction_set` | double | FILL DESCRIPTION HERE | `power_cooldownreduction_set: 1.0` |
-| `power_craftingtimereduction_add` | double | FILL DESCRIPTION HERE | `power_craftingtimereduction_add: 1.0` |
-| `power_craftingtimereduction_set` | double | FILL DESCRIPTION HERE | `power_craftingtimereduction_set: 1.0` |
-| `power_critchance_add` | double | FILL DESCRIPTION HERE | `power_critchance_add: 1.0` |
-| `power_critchance_set` | double | FILL DESCRIPTION HERE | `power_critchance_set: 1.0` |
-| `power_critchanceresistance_add` | double | FILL DESCRIPTION HERE | `power_critchanceresistance_add: 1.0` |
-| `power_critchanceresistance_set` | double | FILL DESCRIPTION HERE | `power_critchanceresistance_set: 1.0` |
-| `power_critdamage_add` | double | FILL DESCRIPTION HERE | `power_critdamage_add: 1.0` |
-| `power_critdamage_set` | double | FILL DESCRIPTION HERE | `power_critdamage_set: 1.0` |
-| `power_critdamageresistance_add` | double | FILL DESCRIPTION HERE | `power_critdamageresistance_add: 1.0` |
-| `power_critdamageresistance_set` | double | FILL DESCRIPTION HERE | `power_critdamageresistance_set: 1.0` |
-| `power_crossbowmagazine_add` | integer | FILL DESCRIPTION HERE | `power_crossbowmagazine_add: 1` |
-| `power_crossbowmagazine_set` | integer | FILL DESCRIPTION HERE | `power_crossbowmagazine_set: 1` |
-| `power_damageabsorption_add` | double | FILL DESCRIPTION HERE | `power_damageabsorption_add: 1.0` |
-| `power_damageabsorption_set` | double | FILL DESCRIPTION HERE | `power_damageabsorption_set: 1.0` |
-| `power_damageresistance_add` | double | FILL DESCRIPTION HERE | `power_damageresistance_add: 1.0` |
-| `power_damageresistance_set` | double | FILL DESCRIPTION HERE | `power_damageresistance_set: 1.0` |
-| `power_dismountchance_add` | double | FILL DESCRIPTION HERE | `power_dismountchance_add: 1.0` |
-| `power_dismountchance_set` | double | FILL DESCRIPTION HERE | `power_dismountchance_set: 1.0` |
-| `power_dodgechance_add` | double | FILL DESCRIPTION HERE | `power_dodgechance_add: 1.0` |
-| `power_dodgechance_set` | double | FILL DESCRIPTION HERE | `power_dodgechance_set: 1.0` |
-| `power_durabilitymultiplier_add` | double | FILL DESCRIPTION HERE | `power_durabilitymultiplier_add: 1.0` |
-| `power_durabilitymultiplier_set` | double | FILL DESCRIPTION HERE | `power_durabilitymultiplier_set: 1.0` |
-| `power_entitydropmultiplier_add` | double | FILL DESCRIPTION HERE | `power_entitydropmultiplier_add: 1.0` |
-| `power_entitydropmultiplier_set` | double | FILL DESCRIPTION HERE | `power_entitydropmultiplier_set: 1.0` |
-| `power_entityraredropmultiplier_add` | double | FILL DESCRIPTION HERE | `power_entityraredropmultiplier_add: 1.0` |
-| `power_entityraredropmultiplier_set` | double | FILL DESCRIPTION HERE | `power_entityraredropmultiplier_set: 1.0` |
-| `power_explosiondamagebonus_add` | double | FILL DESCRIPTION HERE | `power_explosiondamagebonus_add: 1.0` |
-| `power_explosiondamagebonus_set` | double | FILL DESCRIPTION HERE | `power_explosiondamagebonus_set: 1.0` |
-| `power_explosiondamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_explosiondamagemultiplier_add: 1.0` |
-| `power_explosiondamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_explosiondamagemultiplier_set: 1.0` |
-| `power_explosionresistance_add` | double | FILL DESCRIPTION HERE | `power_explosionresistance_add: 1.0` |
-| `power_explosionresistance_set` | double | FILL DESCRIPTION HERE | `power_explosionresistance_set: 1.0` |
-| `power_falldamageresistance_add` | double | FILL DESCRIPTION HERE | `power_falldamageresistance_add: 1.0` |
-| `power_falldamageresistance_set` | double | FILL DESCRIPTION HERE | `power_falldamageresistance_set: 1.0` |
-| `power_firedamagebonus_add` | double | FILL DESCRIPTION HERE | `power_firedamagebonus_add: 1.0` |
-| `power_firedamagebonus_set` | double | FILL DESCRIPTION HERE | `power_firedamagebonus_set: 1.0` |
-| `power_firedamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_firedamagemultiplier_add: 1.0` |
-| `power_firedamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_firedamagemultiplier_set: 1.0` |
-| `power_fireresistance_add` | double | FILL DESCRIPTION HERE | `power_fireresistance_add: 1.0` |
-| `power_fireresistance_set` | double | FILL DESCRIPTION HERE | `power_fireresistance_set: 1.0` |
-| `power_foodbonusalcoholic_add` | double | FILL DESCRIPTION HERE | `power_foodbonusalcoholic_add: 1.0` |
-| `power_foodbonusalcoholic_set` | double | FILL DESCRIPTION HERE | `power_foodbonusalcoholic_set: 1.0` |
-| `power_foodbonusbeverage_add` | double | FILL DESCRIPTION HERE | `power_foodbonusbeverage_add: 1.0` |
-| `power_foodbonusbeverage_set` | double | FILL DESCRIPTION HERE | `power_foodbonusbeverage_set: 1.0` |
-| `power_foodbonusdairy_add` | double | FILL DESCRIPTION HERE | `power_foodbonusdairy_add: 1.0` |
-| `power_foodbonusdairy_set` | double | FILL DESCRIPTION HERE | `power_foodbonusdairy_set: 1.0` |
-| `power_foodbonusfats_add` | double | FILL DESCRIPTION HERE | `power_foodbonusfats_add: 1.0` |
-| `power_foodbonusfats_set` | double | FILL DESCRIPTION HERE | `power_foodbonusfats_set: 1.0` |
-| `power_foodbonusfruit_add` | double | FILL DESCRIPTION HERE | `power_foodbonusfruit_add: 1.0` |
-| `power_foodbonusfruit_set` | double | FILL DESCRIPTION HERE | `power_foodbonusfruit_set: 1.0` |
-| `power_foodbonusgrain_add` | double | FILL DESCRIPTION HERE | `power_foodbonusgrain_add: 1.0` |
-| `power_foodbonusgrain_set` | double | FILL DESCRIPTION HERE | `power_foodbonusgrain_set: 1.0` |
-| `power_foodbonusmagical_add` | double | FILL DESCRIPTION HERE | `power_foodbonusmagical_add: 1.0` |
-| `power_foodbonusmagical_set` | double | FILL DESCRIPTION HERE | `power_foodbonusmagical_set: 1.0` |
-| `power_foodbonusmeat_add` | double | FILL DESCRIPTION HERE | `power_foodbonusmeat_add: 1.0` |
-| `power_foodbonusmeat_set` | double | FILL DESCRIPTION HERE | `power_foodbonusmeat_set: 1.0` |
-| `power_foodbonusnuts_add` | double | FILL DESCRIPTION HERE | `power_foodbonusnuts_add: 1.0` |
-| `power_foodbonusnuts_set` | double | FILL DESCRIPTION HERE | `power_foodbonusnuts_set: 1.0` |
-| `power_foodbonusseafood_add` | double | FILL DESCRIPTION HERE | `power_foodbonusseafood_add: 1.0` |
-| `power_foodbonusseafood_set` | double | FILL DESCRIPTION HERE | `power_foodbonusseafood_set: 1.0` |
-| `power_foodbonusseasoning_add` | double | FILL DESCRIPTION HERE | `power_foodbonusseasoning_add: 1.0` |
-| `power_foodbonusseasoning_set` | double | FILL DESCRIPTION HERE | `power_foodbonusseasoning_set: 1.0` |
-| `power_foodbonusspoiled_add` | double | FILL DESCRIPTION HERE | `power_foodbonusspoiled_add: 1.0` |
-| `power_foodbonusspoiled_set` | double | FILL DESCRIPTION HERE | `power_foodbonusspoiled_set: 1.0` |
-| `power_foodbonussweet_add` | double | FILL DESCRIPTION HERE | `power_foodbonussweet_add: 1.0` |
-| `power_foodbonussweet_set` | double | FILL DESCRIPTION HERE | `power_foodbonussweet_set: 1.0` |
-| `power_foodbonusvegetable_add` | double | FILL DESCRIPTION HERE | `power_foodbonusvegetable_add: 1.0` |
-| `power_foodbonusvegetable_set` | double | FILL DESCRIPTION HERE | `power_foodbonusvegetable_set: 1.0` |
-| `power_freezingdamagebonus_add` | double | FILL DESCRIPTION HERE | `power_freezingdamagebonus_add: 1.0` |
-| `power_freezingdamagebonus_set` | double | FILL DESCRIPTION HERE | `power_freezingdamagebonus_set: 1.0` |
-| `power_freezingdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_freezingdamagemultiplier_add: 1.0` |
-| `power_freezingdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_freezingdamagemultiplier_set: 1.0` |
-| `power_freezingresistance_add` | double | FILL DESCRIPTION HERE | `power_freezingresistance_add: 1.0` |
-| `power_freezingresistance_set` | double | FILL DESCRIPTION HERE | `power_freezingresistance_set: 1.0` |
-| `power_frontdamagereduction_add` | double | FILL DESCRIPTION HERE | `power_frontdamagereduction_add: 1.0` |
-| `power_frontdamagereduction_set` | double | FILL DESCRIPTION HERE | `power_frontdamagereduction_set: 1.0` |
-| `power_gravity_add` | double | FILL DESCRIPTION HERE | `power_gravity_add: 1.0` |
-| `power_gravity_set` | double | FILL DESCRIPTION HERE | `power_gravity_set: 1.0` |
-| `power_healthbonus_add` | double | FILL DESCRIPTION HERE | `power_healthbonus_add: 1.0` |
-| `power_healthbonus_set` | double | FILL DESCRIPTION HERE | `power_healthbonus_set: 1.0` |
-| `power_healthmultiplier_add` | double | FILL DESCRIPTION HERE | `power_healthmultiplier_add: 1.0` |
-| `power_healthmultiplier_set` | double | FILL DESCRIPTION HERE | `power_healthmultiplier_set: 1.0` |
-| `power_healthregenerationbonus_add` | double | FILL DESCRIPTION HERE | `power_healthregenerationbonus_add: 1.0` |
-| `power_healthregenerationbonus_set` | double | FILL DESCRIPTION HERE | `power_healthregenerationbonus_set: 1.0` |
-| `power_hidecraftingeffects_set` | boolean | FILL DESCRIPTION HERE | `power_hidecraftingeffects_set: true` |
-| `power_hidecraftingeffects_toggle` | any | FILL DESCRIPTION HERE | `power_hidecraftingeffects_toggle: []` |
-| `power_hideexperiencegain_set` | boolean | FILL DESCRIPTION HERE | `power_hideexperiencegain_set: true` |
-| `power_hideexperiencegain_toggle` | any | FILL DESCRIPTION HERE | `power_hideexperiencegain_toggle: []` |
-| `power_hideglobalbuffs_set` | boolean | FILL DESCRIPTION HERE | `power_hideglobalbuffs_set: true` |
-| `power_hideglobalbuffs_toggle` | any | FILL DESCRIPTION HERE | `power_hideglobalbuffs_toggle: []` |
-| `power_hidepotioneffectbar_set` | boolean | FILL DESCRIPTION HERE | `power_hidepotioneffectbar_set: true` |
-| `power_hidepotioneffectbar_toggle` | any | FILL DESCRIPTION HERE | `power_hidepotioneffectbar_toggle: []` |
-| `power_hungersavechance_add` | double | FILL DESCRIPTION HERE | `power_hungersavechance_add: 1.0` |
-| `power_hungersavechance_set` | double | FILL DESCRIPTION HERE | `power_hungersavechance_set: 1.0` |
-| `power_immunityframebonus_add` | integer | FILL DESCRIPTION HERE | `power_immunityframebonus_add: 1` |
-| `power_immunityframebonus_set` | integer | FILL DESCRIPTION HERE | `power_immunityframebonus_set: 1` |
-| `power_immunityframemultiplier_add` | double | FILL DESCRIPTION HERE | `power_immunityframemultiplier_add: 1.0` |
-| `power_immunityframemultiplier_set` | double | FILL DESCRIPTION HERE | `power_immunityframemultiplier_set: 1.0` |
-| `power_inventoryrepairingkeepenchanting_set` | boolean | FILL DESCRIPTION HERE | `power_inventoryrepairingkeepenchanting_set: true` |
-| `power_inventoryrepairingkeepenchanting_toggle` | any | FILL DESCRIPTION HERE | `power_inventoryrepairingkeepenchanting_toggle: []` |
-| `power_itemcounterlimit_add` | integer | FILL DESCRIPTION HERE | `power_itemcounterlimit_add: 1` |
-| `power_itemcounterlimit_set` | integer | FILL DESCRIPTION HERE | `power_itemcounterlimit_set: 1` |
-| `power_jumpbonus_add` | integer | FILL DESCRIPTION HERE | `power_jumpbonus_add: 1` |
-| `power_jumpbonus_set` | integer | FILL DESCRIPTION HERE | `power_jumpbonus_set: 1` |
-| `power_jumpheightbonus_add` | double | FILL DESCRIPTION HERE | `power_jumpheightbonus_add: 1.0` |
-| `power_jumpheightbonus_set` | double | FILL DESCRIPTION HERE | `power_jumpheightbonus_set: 1.0` |
-| `power_knockbackresistancebonus_add` | double | FILL DESCRIPTION HERE | `power_knockbackresistancebonus_add: 1.0` |
-| `power_knockbackresistancebonus_set` | double | FILL DESCRIPTION HERE | `power_knockbackresistancebonus_set: 1.0` |
-| `power_lifesteal_add` | double | FILL DESCRIPTION HERE | `power_lifesteal_add: 1.0` |
-| `power_lifesteal_set` | double | FILL DESCRIPTION HERE | `power_lifesteal_set: 1.0` |
-| `power_lightningdamagebonus_add` | double | FILL DESCRIPTION HERE | `power_lightningdamagebonus_add: 1.0` |
-| `power_lightningdamagebonus_set` | double | FILL DESCRIPTION HERE | `power_lightningdamagebonus_set: 1.0` |
-| `power_lightningdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_lightningdamagemultiplier_add: 1.0` |
-| `power_lightningdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_lightningdamagemultiplier_set: 1.0` |
-| `power_lightningresistance_add` | double | FILL DESCRIPTION HERE | `power_lightningresistance_add: 1.0` |
-| `power_lightningresistance_set` | double | FILL DESCRIPTION HERE | `power_lightningresistance_set: 1.0` |
-| `power_luckbonus_add` | double | FILL DESCRIPTION HERE | `power_luckbonus_add: 1.0` |
-| `power_luckbonus_set` | double | FILL DESCRIPTION HERE | `power_luckbonus_set: 1.0` |
-| `power_magicdamagebonus_add` | double | FILL DESCRIPTION HERE | `power_magicdamagebonus_add: 1.0` |
-| `power_magicdamagebonus_set` | double | FILL DESCRIPTION HERE | `power_magicdamagebonus_set: 1.0` |
-| `power_magicdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_magicdamagemultiplier_add: 1.0` |
-| `power_magicdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_magicdamagemultiplier_set: 1.0` |
-| `power_magicresistance_add` | double | FILL DESCRIPTION HERE | `power_magicresistance_add: 1.0` |
-| `power_magicresistance_set` | double | FILL DESCRIPTION HERE | `power_magicresistance_set: 1.0` |
-| `power_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `power_maxallowedlevel_add: 1` |
-| `power_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `power_maxallowedlevel_set: 1` |
-| `power_meleeattackdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_meleeattackdamagemultiplier_add: 1.0` |
-| `power_meleeattackdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_meleeattackdamagemultiplier_set: 1.0` |
-| `power_meleeresistance_add` | double | FILL DESCRIPTION HERE | `power_meleeresistance_add: 1.0` |
-| `power_meleeresistance_set` | double | FILL DESCRIPTION HERE | `power_meleeresistance_set: 1.0` |
-| `power_miningaffinityair_set` | boolean | FILL DESCRIPTION HERE | `power_miningaffinityair_set: true` |
-| `power_miningaffinityair_toggle` | any | FILL DESCRIPTION HERE | `power_miningaffinityair_toggle: []` |
-| `power_miningaffinitywater_set` | boolean | FILL DESCRIPTION HERE | `power_miningaffinitywater_set: true` |
-| `power_miningaffinitywater_toggle` | any | FILL DESCRIPTION HERE | `power_miningaffinitywater_toggle: []` |
-| `power_mounteddamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_mounteddamagemultiplier_add: 1.0` |
-| `power_mounteddamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_mounteddamagemultiplier_set: 1.0` |
-| `power_movementspeedbonus_add` | double | FILL DESCRIPTION HERE | `power_movementspeedbonus_add: 1.0` |
-| `power_movementspeedbonus_set` | double | FILL DESCRIPTION HERE | `power_movementspeedbonus_set: 1.0` |
-| `power_necroticdamagebonus_add` | double | FILL DESCRIPTION HERE | `power_necroticdamagebonus_add: 1.0` |
-| `power_necroticdamagebonus_set` | double | FILL DESCRIPTION HERE | `power_necroticdamagebonus_set: 1.0` |
-| `power_necroticdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_necroticdamagemultiplier_add: 1.0` |
-| `power_necroticdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_necroticdamagemultiplier_set: 1.0` |
-| `power_necroticresistance_add` | double | FILL DESCRIPTION HERE | `power_necroticresistance_add: 1.0` |
-| `power_necroticresistance_set` | double | FILL DESCRIPTION HERE | `power_necroticresistance_set: 1.0` |
-| `power_newgameplus_add` | integer | FILL DESCRIPTION HERE | `power_newgameplus_add: 1` |
-| `power_newgameplus_set` | integer | FILL DESCRIPTION HERE | `power_newgameplus_set: 1` |
-| `power_oneshotprotectioncooldown_add` | integer | FILL DESCRIPTION HERE | `power_oneshotprotectioncooldown_add: 1` |
-| `power_oneshotprotectioncooldown_set` | integer | FILL DESCRIPTION HERE | `power_oneshotprotectioncooldown_set: 1` |
-| `power_oneshotprotectionfraction_add` | double | FILL DESCRIPTION HERE | `power_oneshotprotectionfraction_add: 1.0` |
-| `power_oneshotprotectionfraction_set` | double | FILL DESCRIPTION HERE | `power_oneshotprotectionfraction_set: 1.0` |
-| `power_oxygenbonus_add` | double | FILL DESCRIPTION HERE | `power_oxygenbonus_add: 1.0` |
-| `power_oxygenbonus_set` | double | FILL DESCRIPTION HERE | `power_oxygenbonus_set: 1.0` |
-| `power_parrycooldown_add` | integer | FILL DESCRIPTION HERE | `power_parrycooldown_add: 1` |
-| `power_parrycooldown_set` | integer | FILL DESCRIPTION HERE | `power_parrycooldown_set: 1` |
-| `power_parrycooldownsuccessreduction_add` | double | FILL DESCRIPTION HERE | `power_parrycooldownsuccessreduction_add: 1.0` |
-| `power_parrycooldownsuccessreduction_set` | double | FILL DESCRIPTION HERE | `power_parrycooldownsuccessreduction_set: 1.0` |
-| `power_parrydamagereduction_add` | double | FILL DESCRIPTION HERE | `power_parrydamagereduction_add: 1.0` |
-| `power_parrydamagereduction_set` | double | FILL DESCRIPTION HERE | `power_parrydamagereduction_set: 1.0` |
-| `power_parryeffectiveduration_add` | integer | FILL DESCRIPTION HERE | `power_parryeffectiveduration_add: 1` |
-| `power_parryeffectiveduration_set` | integer | FILL DESCRIPTION HERE | `power_parryeffectiveduration_set: 1` |
-| `power_parryenemydebuffduration_add` | integer | FILL DESCRIPTION HERE | `power_parryenemydebuffduration_add: 1` |
-| `power_parryenemydebuffduration_set` | integer | FILL DESCRIPTION HERE | `power_parryenemydebuffduration_set: 1` |
-| `power_parryselfdebuffduration_add` | integer | FILL DESCRIPTION HERE | `power_parryselfdebuffduration_add: 1` |
-| `power_parryselfdebuffduration_set` | integer | FILL DESCRIPTION HERE | `power_parryselfdebuffduration_set: 1` |
-| `power_parryvulnerableduration_add` | integer | FILL DESCRIPTION HERE | `power_parryvulnerableduration_add: 1` |
-| `power_parryvulnerableduration_set` | integer | FILL DESCRIPTION HERE | `power_parryvulnerableduration_set: 1` |
-| `power_playerdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_playerdamagemultiplier_add: 1.0` |
-| `power_playerdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_playerdamagemultiplier_set: 1.0` |
-| `power_poisondamagebonus_add` | double | FILL DESCRIPTION HERE | `power_poisondamagebonus_add: 1.0` |
-| `power_poisondamagebonus_set` | double | FILL DESCRIPTION HERE | `power_poisondamagebonus_set: 1.0` |
-| `power_poisondamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_poisondamagemultiplier_add: 1.0` |
-| `power_poisondamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_poisondamagemultiplier_set: 1.0` |
-| `power_poisonresistance_add` | double | FILL DESCRIPTION HERE | `power_poisonresistance_add: 1.0` |
-| `power_poisonresistance_set` | double | FILL DESCRIPTION HERE | `power_poisonresistance_set: 1.0` |
-| `power_powerattackdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_powerattackdamagemultiplier_add: 1.0` |
-| `power_powerattackdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_powerattackdamagemultiplier_set: 1.0` |
-| `power_powerattackfraction_add` | double | FILL DESCRIPTION HERE | `power_powerattackfraction_add: 1.0` |
-| `power_powerattackfraction_set` | double | FILL DESCRIPTION HERE | `power_powerattackfraction_set: 1.0` |
-| `power_powerattackradius_add` | double | FILL DESCRIPTION HERE | `power_powerattackradius_add: 1.0` |
-| `power_powerattackradius_set` | double | FILL DESCRIPTION HERE | `power_powerattackradius_set: 1.0` |
-| `power_projectileresistance_add` | double | FILL DESCRIPTION HERE | `power_projectileresistance_add: 1.0` |
-| `power_projectileresistance_set` | double | FILL DESCRIPTION HERE | `power_projectileresistance_set: 1.0` |
-| `power_pvpresistance_add` | double | FILL DESCRIPTION HERE | `power_pvpresistance_add: 1.0` |
-| `power_pvpresistance_set` | double | FILL DESCRIPTION HERE | `power_pvpresistance_set: 1.0` |
-| `power_radiantdamagebonus_add` | double | FILL DESCRIPTION HERE | `power_radiantdamagebonus_add: 1.0` |
-| `power_radiantdamagebonus_set` | double | FILL DESCRIPTION HERE | `power_radiantdamagebonus_set: 1.0` |
-| `power_radiantdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_radiantdamagemultiplier_add: 1.0` |
-| `power_radiantdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_radiantdamagemultiplier_set: 1.0` |
-| `power_radiantresistance_add` | double | FILL DESCRIPTION HERE | `power_radiantresistance_add: 1.0` |
-| `power_radiantresistance_set` | double | FILL DESCRIPTION HERE | `power_radiantresistance_set: 1.0` |
-| `power_rangedattackdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_rangedattackdamagemultiplier_add: 1.0` |
-| `power_rangedattackdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_rangedattackdamagemultiplier_set: 1.0` |
-| `power_redeemableexperience_add` | double | FILL DESCRIPTION HERE | `power_redeemableexperience_add: 1.0` |
-| `power_redeemableexperience_set` | double | FILL DESCRIPTION HERE | `power_redeemableexperience_set: 1.0` |
-| `power_redeemableleveltokens_add` | integer | FILL DESCRIPTION HERE | `power_redeemableleveltokens_add: 1` |
-| `power_redeemableleveltokens_set` | integer | FILL DESCRIPTION HERE | `power_redeemableleveltokens_set: 1` |
-| `power_reflectchance_add` | double | FILL DESCRIPTION HERE | `power_reflectchance_add: 1.0` |
-| `power_reflectchance_set` | double | FILL DESCRIPTION HERE | `power_reflectchance_set: 1.0` |
-| `power_reflectfraction_add` | double | FILL DESCRIPTION HERE | `power_reflectfraction_add: 1.0` |
-| `power_reflectfraction_set` | double | FILL DESCRIPTION HERE | `power_reflectfraction_set: 1.0` |
-| `power_safefallingdistance_add` | double | FILL DESCRIPTION HERE | `power_safefallingdistance_add: 1.0` |
-| `power_safefallingdistance_set` | double | FILL DESCRIPTION HERE | `power_safefallingdistance_set: 1.0` |
-| `power_scalemultiplier_add` | double | FILL DESCRIPTION HERE | `power_scalemultiplier_add: 1.0` |
-| `power_scalemultiplier_set` | double | FILL DESCRIPTION HERE | `power_scalemultiplier_set: 1.0` |
-| `power_shielddisarming_add` | double | FILL DESCRIPTION HERE | `power_shielddisarming_add: 1.0` |
-| `power_shielddisarming_set` | double | FILL DESCRIPTION HERE | `power_shielddisarming_set: 1.0` |
-| `power_sneakmovementspeedbonus_add` | double | FILL DESCRIPTION HERE | `power_sneakmovementspeedbonus_add: 1.0` |
-| `power_sneakmovementspeedbonus_set` | double | FILL DESCRIPTION HERE | `power_sneakmovementspeedbonus_set: 1.0` |
-| `power_spendableprestigepoints_add` | integer | FILL DESCRIPTION HERE | `power_spendableprestigepoints_add: 1` |
-| `power_spendableprestigepoints_set` | integer | FILL DESCRIPTION HERE | `power_spendableprestigepoints_set: 1` |
-| `power_spendableskillpoints_add` | integer | FILL DESCRIPTION HERE | `power_spendableskillpoints_add: 1` |
-| `power_spendableskillpoints_set` | integer | FILL DESCRIPTION HERE | `power_spendableskillpoints_set: 1` |
-| `power_spentprestigepoints_add` | integer | FILL DESCRIPTION HERE | `power_spentprestigepoints_add: 1` |
-| `power_spentprestigepoints_set` | integer | FILL DESCRIPTION HERE | `power_spentprestigepoints_set: 1` |
-| `power_spentskillpoints_add` | integer | FILL DESCRIPTION HERE | `power_spentskillpoints_add: 1` |
-| `power_spentskillpoints_set` | integer | FILL DESCRIPTION HERE | `power_spentskillpoints_set: 1` |
-| `power_sprintmovementspeedbonus_add` | double | FILL DESCRIPTION HERE | `power_sprintmovementspeedbonus_add: 1.0` |
-| `power_sprintmovementspeedbonus_set` | double | FILL DESCRIPTION HERE | `power_sprintmovementspeedbonus_set: 1.0` |
-| `power_stepheightbonus_add` | double | FILL DESCRIPTION HERE | `power_stepheightbonus_add: 1.0` |
-| `power_stepheightbonus_set` | double | FILL DESCRIPTION HERE | `power_stepheightbonus_set: 1.0` |
-| `power_stunchance_add` | double | FILL DESCRIPTION HERE | `power_stunchance_add: 1.0` |
-| `power_stunchance_set` | double | FILL DESCRIPTION HERE | `power_stunchance_set: 1.0` |
-| `power_stundurationbonus_add` | double | FILL DESCRIPTION HERE | `power_stundurationbonus_add: 1.0` |
-| `power_stundurationbonus_set` | double | FILL DESCRIPTION HERE | `power_stundurationbonus_set: 1.0` |
-| `power_stunresistance_add` | double | FILL DESCRIPTION HERE | `power_stunresistance_add: 1.0` |
-| `power_stunresistance_set` | double | FILL DESCRIPTION HERE | `power_stunresistance_set: 1.0` |
-| `power_submergedminingspeedbonus_add` | double | FILL DESCRIPTION HERE | `power_submergedminingspeedbonus_add: 1.0` |
-| `power_submergedminingspeedbonus_set` | double | FILL DESCRIPTION HERE | `power_submergedminingspeedbonus_set: 1.0` |
-| `power_toughnessbonus_add` | double | FILL DESCRIPTION HERE | `power_toughnessbonus_add: 1.0` |
-| `power_toughnessbonus_set` | double | FILL DESCRIPTION HERE | `power_toughnessbonus_set: 1.0` |
-| `power_unarmedattackdamagemultiplier_add` | double | FILL DESCRIPTION HERE | `power_unarmedattackdamagemultiplier_add: 1.0` |
-| `power_unarmedattackdamagemultiplier_set` | double | FILL DESCRIPTION HERE | `power_unarmedattackdamagemultiplier_set: 1.0` |
-| `power_watermovementefficiencybonus_add` | double | FILL DESCRIPTION HERE | `power_watermovementefficiencybonus_add: 1.0` |
-| `power_watermovementefficiencybonus_set` | double | FILL DESCRIPTION HERE | `power_watermovementefficiencybonus_set: 1.0` |
-| `recipes_lock` | list | FILL DESCRIPTION HERE | ```
+| `power_allskillexpmultiplier_add` | double |  | `power_allskillexpmultiplier_add: 1.0` |
+| `power_allskillexpmultiplier_set` | double |  | `power_allskillexpmultiplier_set: 1.0` |
+| `power_armorbonus_add` | double |  | `power_armorbonus_add: 1.0` |
+| `power_armorbonus_set` | double |  | `power_armorbonus_set: 1.0` |
+| `power_armorlessarmor_add` | double |  | `power_armorlessarmor_add: 1.0` |
+| `power_armorlessarmor_set` | double |  | `power_armorlessarmor_set: 1.0` |
+| `power_armormultiplierbonus_add` | double |  | `power_armormultiplierbonus_add: 1.0` |
+| `power_armormultiplierbonus_set` | double |  | `power_armormultiplierbonus_set: 1.0` |
+| `power_attackdamagebonus_add` | double |  | `power_attackdamagebonus_add: 1.0` |
+| `power_attackdamagebonus_set` | double |  | `power_attackdamagebonus_set: 1.0` |
+| `power_attackdamagemultiplier_add` | double |  | `power_attackdamagemultiplier_add: 1.0` |
+| `power_attackdamagemultiplier_set` | double |  | `power_attackdamagemultiplier_set: 1.0` |
+| `power_attackknockbackbonus_add` | double |  | `power_attackknockbackbonus_add: 1.0` |
+| `power_attackknockbackbonus_set` | double |  | `power_attackknockbackbonus_set: 1.0` |
+| `power_attackreachbonus_add` | double |  | `power_attackreachbonus_add: 1.0` |
+| `power_attackreachbonus_set` | double |  | `power_attackreachbonus_set: 1.0` |
+| `power_attackreachmultiplier_add` | double |  | `power_attackreachmultiplier_add: 1.0` |
+| `power_attackreachmultiplier_set` | double |  | `power_attackreachmultiplier_set: 1.0` |
+| `power_attackspeedbonus_add` | double |  | `power_attackspeedbonus_add: 1.0` |
+| `power_attackspeedbonus_set` | double |  | `power_attackspeedbonus_set: 1.0` |
+| `power_backdamagereduction_add` | double |  | `power_backdamagereduction_add: 1.0` |
+| `power_backdamagereduction_set` | double |  | `power_backdamagereduction_set: 1.0` |
+| `power_badfoodimmune_set` | boolean |  | `power_badfoodimmune_set: true` |
+| `power_badfoodimmune_toggle` | any |  | `power_badfoodimmune_toggle: []` |
+| `power_bleedchance_add` | double |  | `power_bleedchance_add: 1.0` |
+| `power_bleedchance_set` | double |  | `power_bleedchance_set: 1.0` |
+| `power_bleeddamage_add` | double |  | `power_bleeddamage_add: 1.0` |
+| `power_bleeddamage_set` | double |  | `power_bleeddamage_set: 1.0` |
+| `power_bleedduration_add` | double |  | `power_bleedduration_add: 1.0` |
+| `power_bleedduration_set` | double |  | `power_bleedduration_set: 1.0` |
+| `power_bleedresistance_add` | double |  | `power_bleedresistance_add: 1.0` |
+| `power_bleedresistance_set` | double |  | `power_bleedresistance_set: 1.0` |
+| `power_blockreachbonus_add` | double |  | `power_blockreachbonus_add: 1.0` |
+| `power_blockreachbonus_set` | double |  | `power_blockreachbonus_set: 1.0` |
+| `power_bludgeoningdamagebonus_add` | double |  | `power_bludgeoningdamagebonus_add: 1.0` |
+| `power_bludgeoningdamagebonus_set` | double |  | `power_bludgeoningdamagebonus_set: 1.0` |
+| `power_bludgeoningdamagemultiplier_add` | double |  | `power_bludgeoningdamagemultiplier_add: 1.0` |
+| `power_bludgeoningdamagemultiplier_set` | double |  | `power_bludgeoningdamagemultiplier_set: 1.0` |
+| `power_bludgeoningresistance_add` | double |  | `power_bludgeoningresistance_add: 1.0` |
+| `power_bludgeoningresistance_set` | double |  | `power_bludgeoningresistance_set: 1.0` |
+| `power_cookingspeedbonus_add` | double |  | `power_cookingspeedbonus_add: 1.0` |
+| `power_cookingspeedbonus_set` | double |  | `power_cookingspeedbonus_set: 1.0` |
+| `power_cooldownreduction_add` | double |  | `power_cooldownreduction_add: 1.0` |
+| `power_cooldownreduction_set` | double |  | `power_cooldownreduction_set: 1.0` |
+| `power_craftingtimereduction_add` | double |  | `power_craftingtimereduction_add: 1.0` |
+| `power_craftingtimereduction_set` | double |  | `power_craftingtimereduction_set: 1.0` |
+| `power_critchance_add` | double |  | `power_critchance_add: 1.0` |
+| `power_critchance_set` | double |  | `power_critchance_set: 1.0` |
+| `power_critchanceresistance_add` | double |  | `power_critchanceresistance_add: 1.0` |
+| `power_critchanceresistance_set` | double |  | `power_critchanceresistance_set: 1.0` |
+| `power_critdamage_add` | double |  | `power_critdamage_add: 1.0` |
+| `power_critdamage_set` | double |  | `power_critdamage_set: 1.0` |
+| `power_critdamageresistance_add` | double |  | `power_critdamageresistance_add: 1.0` |
+| `power_critdamageresistance_set` | double |  | `power_critdamageresistance_set: 1.0` |
+| `power_crossbowmagazine_add` | integer |  | `power_crossbowmagazine_add: 1` |
+| `power_crossbowmagazine_set` | integer |  | `power_crossbowmagazine_set: 1` |
+| `power_damageabsorption_add` | double |  | `power_damageabsorption_add: 1.0` |
+| `power_damageabsorption_set` | double |  | `power_damageabsorption_set: 1.0` |
+| `power_damageresistance_add` | double |  | `power_damageresistance_add: 1.0` |
+| `power_damageresistance_set` | double |  | `power_damageresistance_set: 1.0` |
+| `power_dismountchance_add` | double |  | `power_dismountchance_add: 1.0` |
+| `power_dismountchance_set` | double |  | `power_dismountchance_set: 1.0` |
+| `power_dodgechance_add` | double |  | `power_dodgechance_add: 1.0` |
+| `power_dodgechance_set` | double |  | `power_dodgechance_set: 1.0` |
+| `power_durabilitymultiplier_add` | double |  | `power_durabilitymultiplier_add: 1.0` |
+| `power_durabilitymultiplier_set` | double |  | `power_durabilitymultiplier_set: 1.0` |
+| `power_entitydropmultiplier_add` | double |  | `power_entitydropmultiplier_add: 1.0` |
+| `power_entitydropmultiplier_set` | double |  | `power_entitydropmultiplier_set: 1.0` |
+| `power_entityraredropmultiplier_add` | double |  | `power_entityraredropmultiplier_add: 1.0` |
+| `power_entityraredropmultiplier_set` | double |  | `power_entityraredropmultiplier_set: 1.0` |
+| `power_explosiondamagebonus_add` | double |  | `power_explosiondamagebonus_add: 1.0` |
+| `power_explosiondamagebonus_set` | double |  | `power_explosiondamagebonus_set: 1.0` |
+| `power_explosiondamagemultiplier_add` | double |  | `power_explosiondamagemultiplier_add: 1.0` |
+| `power_explosiondamagemultiplier_set` | double |  | `power_explosiondamagemultiplier_set: 1.0` |
+| `power_explosionresistance_add` | double |  | `power_explosionresistance_add: 1.0` |
+| `power_explosionresistance_set` | double |  | `power_explosionresistance_set: 1.0` |
+| `power_falldamageresistance_add` | double |  | `power_falldamageresistance_add: 1.0` |
+| `power_falldamageresistance_set` | double |  | `power_falldamageresistance_set: 1.0` |
+| `power_firedamagebonus_add` | double |  | `power_firedamagebonus_add: 1.0` |
+| `power_firedamagebonus_set` | double |  | `power_firedamagebonus_set: 1.0` |
+| `power_firedamagemultiplier_add` | double |  | `power_firedamagemultiplier_add: 1.0` |
+| `power_firedamagemultiplier_set` | double |  | `power_firedamagemultiplier_set: 1.0` |
+| `power_fireresistance_add` | double |  | `power_fireresistance_add: 1.0` |
+| `power_fireresistance_set` | double |  | `power_fireresistance_set: 1.0` |
+| `power_foodbonusalcoholic_add` | double |  | `power_foodbonusalcoholic_add: 1.0` |
+| `power_foodbonusalcoholic_set` | double |  | `power_foodbonusalcoholic_set: 1.0` |
+| `power_foodbonusbeverage_add` | double |  | `power_foodbonusbeverage_add: 1.0` |
+| `power_foodbonusbeverage_set` | double |  | `power_foodbonusbeverage_set: 1.0` |
+| `power_foodbonusdairy_add` | double |  | `power_foodbonusdairy_add: 1.0` |
+| `power_foodbonusdairy_set` | double |  | `power_foodbonusdairy_set: 1.0` |
+| `power_foodbonusfats_add` | double |  | `power_foodbonusfats_add: 1.0` |
+| `power_foodbonusfats_set` | double |  | `power_foodbonusfats_set: 1.0` |
+| `power_foodbonusfruit_add` | double |  | `power_foodbonusfruit_add: 1.0` |
+| `power_foodbonusfruit_set` | double |  | `power_foodbonusfruit_set: 1.0` |
+| `power_foodbonusgrain_add` | double |  | `power_foodbonusgrain_add: 1.0` |
+| `power_foodbonusgrain_set` | double |  | `power_foodbonusgrain_set: 1.0` |
+| `power_foodbonusmagical_add` | double |  | `power_foodbonusmagical_add: 1.0` |
+| `power_foodbonusmagical_set` | double |  | `power_foodbonusmagical_set: 1.0` |
+| `power_foodbonusmeat_add` | double |  | `power_foodbonusmeat_add: 1.0` |
+| `power_foodbonusmeat_set` | double |  | `power_foodbonusmeat_set: 1.0` |
+| `power_foodbonusnuts_add` | double |  | `power_foodbonusnuts_add: 1.0` |
+| `power_foodbonusnuts_set` | double |  | `power_foodbonusnuts_set: 1.0` |
+| `power_foodbonusseafood_add` | double |  | `power_foodbonusseafood_add: 1.0` |
+| `power_foodbonusseafood_set` | double |  | `power_foodbonusseafood_set: 1.0` |
+| `power_foodbonusseasoning_add` | double |  | `power_foodbonusseasoning_add: 1.0` |
+| `power_foodbonusseasoning_set` | double |  | `power_foodbonusseasoning_set: 1.0` |
+| `power_foodbonusspoiled_add` | double |  | `power_foodbonusspoiled_add: 1.0` |
+| `power_foodbonusspoiled_set` | double |  | `power_foodbonusspoiled_set: 1.0` |
+| `power_foodbonussweet_add` | double |  | `power_foodbonussweet_add: 1.0` |
+| `power_foodbonussweet_set` | double |  | `power_foodbonussweet_set: 1.0` |
+| `power_foodbonusvegetable_add` | double |  | `power_foodbonusvegetable_add: 1.0` |
+| `power_foodbonusvegetable_set` | double |  | `power_foodbonusvegetable_set: 1.0` |
+| `power_freezingdamagebonus_add` | double |  | `power_freezingdamagebonus_add: 1.0` |
+| `power_freezingdamagebonus_set` | double |  | `power_freezingdamagebonus_set: 1.0` |
+| `power_freezingdamagemultiplier_add` | double |  | `power_freezingdamagemultiplier_add: 1.0` |
+| `power_freezingdamagemultiplier_set` | double |  | `power_freezingdamagemultiplier_set: 1.0` |
+| `power_freezingresistance_add` | double |  | `power_freezingresistance_add: 1.0` |
+| `power_freezingresistance_set` | double |  | `power_freezingresistance_set: 1.0` |
+| `power_frontdamagereduction_add` | double |  | `power_frontdamagereduction_add: 1.0` |
+| `power_frontdamagereduction_set` | double |  | `power_frontdamagereduction_set: 1.0` |
+| `power_gravity_add` | double |  | `power_gravity_add: 1.0` |
+| `power_gravity_set` | double |  | `power_gravity_set: 1.0` |
+| `power_healthbonus_add` | double |  | `power_healthbonus_add: 1.0` |
+| `power_healthbonus_set` | double |  | `power_healthbonus_set: 1.0` |
+| `power_healthmultiplier_add` | double |  | `power_healthmultiplier_add: 1.0` |
+| `power_healthmultiplier_set` | double |  | `power_healthmultiplier_set: 1.0` |
+| `power_healthregenerationbonus_add` | double |  | `power_healthregenerationbonus_add: 1.0` |
+| `power_healthregenerationbonus_set` | double |  | `power_healthregenerationbonus_set: 1.0` |
+| `power_hidecraftingeffects_set` | boolean |  | `power_hidecraftingeffects_set: true` |
+| `power_hidecraftingeffects_toggle` | any |  | `power_hidecraftingeffects_toggle: []` |
+| `power_hideexperiencegain_set` | boolean |  | `power_hideexperiencegain_set: true` |
+| `power_hideexperiencegain_toggle` | any |  | `power_hideexperiencegain_toggle: []` |
+| `power_hideglobalbuffs_set` | boolean |  | `power_hideglobalbuffs_set: true` |
+| `power_hideglobalbuffs_toggle` | any |  | `power_hideglobalbuffs_toggle: []` |
+| `power_hidepotioneffectbar_set` | boolean |  | `power_hidepotioneffectbar_set: true` |
+| `power_hidepotioneffectbar_toggle` | any |  | `power_hidepotioneffectbar_toggle: []` |
+| `power_hungersavechance_add` | double |  | `power_hungersavechance_add: 1.0` |
+| `power_hungersavechance_set` | double |  | `power_hungersavechance_set: 1.0` |
+| `power_immunityframebonus_add` | integer |  | `power_immunityframebonus_add: 1` |
+| `power_immunityframebonus_set` | integer |  | `power_immunityframebonus_set: 1` |
+| `power_immunityframemultiplier_add` | double |  | `power_immunityframemultiplier_add: 1.0` |
+| `power_immunityframemultiplier_set` | double |  | `power_immunityframemultiplier_set: 1.0` |
+| `power_inventoryrepairingkeepenchanting_set` | boolean |  | `power_inventoryrepairingkeepenchanting_set: true` |
+| `power_inventoryrepairingkeepenchanting_toggle` | any |  | `power_inventoryrepairingkeepenchanting_toggle: []` |
+| `power_itemcounterlimit_add` | integer |  | `power_itemcounterlimit_add: 1` |
+| `power_itemcounterlimit_set` | integer |  | `power_itemcounterlimit_set: 1` |
+| `power_jumpbonus_add` | integer |  | `power_jumpbonus_add: 1` |
+| `power_jumpbonus_set` | integer |  | `power_jumpbonus_set: 1` |
+| `power_jumpheightbonus_add` | double |  | `power_jumpheightbonus_add: 1.0` |
+| `power_jumpheightbonus_set` | double |  | `power_jumpheightbonus_set: 1.0` |
+| `power_knockbackresistancebonus_add` | double |  | `power_knockbackresistancebonus_add: 1.0` |
+| `power_knockbackresistancebonus_set` | double |  | `power_knockbackresistancebonus_set: 1.0` |
+| `power_lifesteal_add` | double |  | `power_lifesteal_add: 1.0` |
+| `power_lifesteal_set` | double |  | `power_lifesteal_set: 1.0` |
+| `power_lightningdamagebonus_add` | double |  | `power_lightningdamagebonus_add: 1.0` |
+| `power_lightningdamagebonus_set` | double |  | `power_lightningdamagebonus_set: 1.0` |
+| `power_lightningdamagemultiplier_add` | double |  | `power_lightningdamagemultiplier_add: 1.0` |
+| `power_lightningdamagemultiplier_set` | double |  | `power_lightningdamagemultiplier_set: 1.0` |
+| `power_lightningresistance_add` | double |  | `power_lightningresistance_add: 1.0` |
+| `power_lightningresistance_set` | double |  | `power_lightningresistance_set: 1.0` |
+| `power_luckbonus_add` | double |  | `power_luckbonus_add: 1.0` |
+| `power_luckbonus_set` | double |  | `power_luckbonus_set: 1.0` |
+| `power_magicdamagebonus_add` | double |  | `power_magicdamagebonus_add: 1.0` |
+| `power_magicdamagebonus_set` | double |  | `power_magicdamagebonus_set: 1.0` |
+| `power_magicdamagemultiplier_add` | double |  | `power_magicdamagemultiplier_add: 1.0` |
+| `power_magicdamagemultiplier_set` | double |  | `power_magicdamagemultiplier_set: 1.0` |
+| `power_magicresistance_add` | double |  | `power_magicresistance_add: 1.0` |
+| `power_magicresistance_set` | double |  | `power_magicresistance_set: 1.0` |
+| `power_maxallowedlevel_add` | integer |  | `power_maxallowedlevel_add: 1` |
+| `power_maxallowedlevel_set` | integer |  | `power_maxallowedlevel_set: 1` |
+| `power_meleeattackdamagemultiplier_add` | double |  | `power_meleeattackdamagemultiplier_add: 1.0` |
+| `power_meleeattackdamagemultiplier_set` | double |  | `power_meleeattackdamagemultiplier_set: 1.0` |
+| `power_meleeresistance_add` | double |  | `power_meleeresistance_add: 1.0` |
+| `power_meleeresistance_set` | double |  | `power_meleeresistance_set: 1.0` |
+| `power_miningaffinityair_set` | boolean |  | `power_miningaffinityair_set: true` |
+| `power_miningaffinityair_toggle` | any |  | `power_miningaffinityair_toggle: []` |
+| `power_miningaffinitywater_set` | boolean |  | `power_miningaffinitywater_set: true` |
+| `power_miningaffinitywater_toggle` | any |  | `power_miningaffinitywater_toggle: []` |
+| `power_mounteddamagemultiplier_add` | double |  | `power_mounteddamagemultiplier_add: 1.0` |
+| `power_mounteddamagemultiplier_set` | double |  | `power_mounteddamagemultiplier_set: 1.0` |
+| `power_movementspeedbonus_add` | double |  | `power_movementspeedbonus_add: 1.0` |
+| `power_movementspeedbonus_set` | double |  | `power_movementspeedbonus_set: 1.0` |
+| `power_necroticdamagebonus_add` | double |  | `power_necroticdamagebonus_add: 1.0` |
+| `power_necroticdamagebonus_set` | double |  | `power_necroticdamagebonus_set: 1.0` |
+| `power_necroticdamagemultiplier_add` | double |  | `power_necroticdamagemultiplier_add: 1.0` |
+| `power_necroticdamagemultiplier_set` | double |  | `power_necroticdamagemultiplier_set: 1.0` |
+| `power_necroticresistance_add` | double |  | `power_necroticresistance_add: 1.0` |
+| `power_necroticresistance_set` | double |  | `power_necroticresistance_set: 1.0` |
+| `power_newgameplus_add` | integer |  | `power_newgameplus_add: 1` |
+| `power_newgameplus_set` | integer |  | `power_newgameplus_set: 1` |
+| `power_oneshotprotectioncooldown_add` | integer |  | `power_oneshotprotectioncooldown_add: 1` |
+| `power_oneshotprotectioncooldown_set` | integer |  | `power_oneshotprotectioncooldown_set: 1` |
+| `power_oneshotprotectionfraction_add` | double |  | `power_oneshotprotectionfraction_add: 1.0` |
+| `power_oneshotprotectionfraction_set` | double |  | `power_oneshotprotectionfraction_set: 1.0` |
+| `power_oxygenbonus_add` | double |  | `power_oxygenbonus_add: 1.0` |
+| `power_oxygenbonus_set` | double |  | `power_oxygenbonus_set: 1.0` |
+| `power_parrycooldown_add` | integer |  | `power_parrycooldown_add: 1` |
+| `power_parrycooldown_set` | integer |  | `power_parrycooldown_set: 1` |
+| `power_parrycooldownsuccessreduction_add` | double |  | `power_parrycooldownsuccessreduction_add: 1.0` |
+| `power_parrycooldownsuccessreduction_set` | double |  | `power_parrycooldownsuccessreduction_set: 1.0` |
+| `power_parrydamagereduction_add` | double |  | `power_parrydamagereduction_add: 1.0` |
+| `power_parrydamagereduction_set` | double |  | `power_parrydamagereduction_set: 1.0` |
+| `power_parryeffectiveduration_add` | integer |  | `power_parryeffectiveduration_add: 1` |
+| `power_parryeffectiveduration_set` | integer |  | `power_parryeffectiveduration_set: 1` |
+| `power_parryenemydebuffduration_add` | integer |  | `power_parryenemydebuffduration_add: 1` |
+| `power_parryenemydebuffduration_set` | integer |  | `power_parryenemydebuffduration_set: 1` |
+| `power_parryselfdebuffduration_add` | integer |  | `power_parryselfdebuffduration_add: 1` |
+| `power_parryselfdebuffduration_set` | integer |  | `power_parryselfdebuffduration_set: 1` |
+| `power_parryvulnerableduration_add` | integer |  | `power_parryvulnerableduration_add: 1` |
+| `power_parryvulnerableduration_set` | integer |  | `power_parryvulnerableduration_set: 1` |
+| `power_playerdamagemultiplier_add` | double |  | `power_playerdamagemultiplier_add: 1.0` |
+| `power_playerdamagemultiplier_set` | double |  | `power_playerdamagemultiplier_set: 1.0` |
+| `power_poisondamagebonus_add` | double |  | `power_poisondamagebonus_add: 1.0` |
+| `power_poisondamagebonus_set` | double |  | `power_poisondamagebonus_set: 1.0` |
+| `power_poisondamagemultiplier_add` | double |  | `power_poisondamagemultiplier_add: 1.0` |
+| `power_poisondamagemultiplier_set` | double |  | `power_poisondamagemultiplier_set: 1.0` |
+| `power_poisonresistance_add` | double |  | `power_poisonresistance_add: 1.0` |
+| `power_poisonresistance_set` | double |  | `power_poisonresistance_set: 1.0` |
+| `power_powerattackdamagemultiplier_add` | double |  | `power_powerattackdamagemultiplier_add: 1.0` |
+| `power_powerattackdamagemultiplier_set` | double |  | `power_powerattackdamagemultiplier_set: 1.0` |
+| `power_powerattackfraction_add` | double |  | `power_powerattackfraction_add: 1.0` |
+| `power_powerattackfraction_set` | double |  | `power_powerattackfraction_set: 1.0` |
+| `power_powerattackradius_add` | double |  | `power_powerattackradius_add: 1.0` |
+| `power_powerattackradius_set` | double |  | `power_powerattackradius_set: 1.0` |
+| `power_projectileresistance_add` | double |  | `power_projectileresistance_add: 1.0` |
+| `power_projectileresistance_set` | double |  | `power_projectileresistance_set: 1.0` |
+| `power_pvpresistance_add` | double |  | `power_pvpresistance_add: 1.0` |
+| `power_pvpresistance_set` | double |  | `power_pvpresistance_set: 1.0` |
+| `power_radiantdamagebonus_add` | double |  | `power_radiantdamagebonus_add: 1.0` |
+| `power_radiantdamagebonus_set` | double |  | `power_radiantdamagebonus_set: 1.0` |
+| `power_radiantdamagemultiplier_add` | double |  | `power_radiantdamagemultiplier_add: 1.0` |
+| `power_radiantdamagemultiplier_set` | double |  | `power_radiantdamagemultiplier_set: 1.0` |
+| `power_radiantresistance_add` | double |  | `power_radiantresistance_add: 1.0` |
+| `power_radiantresistance_set` | double |  | `power_radiantresistance_set: 1.0` |
+| `power_rangedattackdamagemultiplier_add` | double |  | `power_rangedattackdamagemultiplier_add: 1.0` |
+| `power_rangedattackdamagemultiplier_set` | double |  | `power_rangedattackdamagemultiplier_set: 1.0` |
+| `power_redeemableexperience_add` | double |  | `power_redeemableexperience_add: 1.0` |
+| `power_redeemableexperience_set` | double |  | `power_redeemableexperience_set: 1.0` |
+| `power_redeemableleveltokens_add` | integer |  | `power_redeemableleveltokens_add: 1` |
+| `power_redeemableleveltokens_set` | integer |  | `power_redeemableleveltokens_set: 1` |
+| `power_reflectchance_add` | double |  | `power_reflectchance_add: 1.0` |
+| `power_reflectchance_set` | double |  | `power_reflectchance_set: 1.0` |
+| `power_reflectfraction_add` | double |  | `power_reflectfraction_add: 1.0` |
+| `power_reflectfraction_set` | double |  | `power_reflectfraction_set: 1.0` |
+| `power_safefallingdistance_add` | double |  | `power_safefallingdistance_add: 1.0` |
+| `power_safefallingdistance_set` | double |  | `power_safefallingdistance_set: 1.0` |
+| `power_scalemultiplier_add` | double |  | `power_scalemultiplier_add: 1.0` |
+| `power_scalemultiplier_set` | double |  | `power_scalemultiplier_set: 1.0` |
+| `power_shielddisarming_add` | double |  | `power_shielddisarming_add: 1.0` |
+| `power_shielddisarming_set` | double |  | `power_shielddisarming_set: 1.0` |
+| `power_sneakmovementspeedbonus_add` | double |  | `power_sneakmovementspeedbonus_add: 1.0` |
+| `power_sneakmovementspeedbonus_set` | double |  | `power_sneakmovementspeedbonus_set: 1.0` |
+| `power_spendableprestigepoints_add` | integer |  | `power_spendableprestigepoints_add: 1` |
+| `power_spendableprestigepoints_set` | integer |  | `power_spendableprestigepoints_set: 1` |
+| `power_spendableskillpoints_add` | integer |  | `power_spendableskillpoints_add: 1` |
+| `power_spendableskillpoints_set` | integer |  | `power_spendableskillpoints_set: 1` |
+| `power_spentprestigepoints_add` | integer |  | `power_spentprestigepoints_add: 1` |
+| `power_spentprestigepoints_set` | integer |  | `power_spentprestigepoints_set: 1` |
+| `power_spentskillpoints_add` | integer |  | `power_spentskillpoints_add: 1` |
+| `power_spentskillpoints_set` | integer |  | `power_spentskillpoints_set: 1` |
+| `power_sprintmovementspeedbonus_add` | double |  | `power_sprintmovementspeedbonus_add: 1.0` |
+| `power_sprintmovementspeedbonus_set` | double |  | `power_sprintmovementspeedbonus_set: 1.0` |
+| `power_stepheightbonus_add` | double |  | `power_stepheightbonus_add: 1.0` |
+| `power_stepheightbonus_set` | double |  | `power_stepheightbonus_set: 1.0` |
+| `power_stunchance_add` | double |  | `power_stunchance_add: 1.0` |
+| `power_stunchance_set` | double |  | `power_stunchance_set: 1.0` |
+| `power_stundurationbonus_add` | double |  | `power_stundurationbonus_add: 1.0` |
+| `power_stundurationbonus_set` | double |  | `power_stundurationbonus_set: 1.0` |
+| `power_stunresistance_add` | double |  | `power_stunresistance_add: 1.0` |
+| `power_stunresistance_set` | double |  | `power_stunresistance_set: 1.0` |
+| `power_submergedminingspeedbonus_add` | double |  | `power_submergedminingspeedbonus_add: 1.0` |
+| `power_submergedminingspeedbonus_set` | double |  | `power_submergedminingspeedbonus_set: 1.0` |
+| `power_toughnessbonus_add` | double |  | `power_toughnessbonus_add: 1.0` |
+| `power_toughnessbonus_set` | double |  | `power_toughnessbonus_set: 1.0` |
+| `power_unarmedattackdamagemultiplier_add` | double |  | `power_unarmedattackdamagemultiplier_add: 1.0` |
+| `power_unarmedattackdamagemultiplier_set` | double |  | `power_unarmedattackdamagemultiplier_set: 1.0` |
+| `power_watermovementefficiencybonus_add` | double |  | `power_watermovementefficiencybonus_add: 1.0` |
+| `power_watermovementefficiencybonus_set` | double |  | `power_watermovementefficiencybonus_set: 1.0` |
+| `recipes_lock` | list |  | ```
 recipes_lock: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `recipes_lock_all` | any | FILL DESCRIPTION HERE | `recipes_lock_all: []` |
-| `recipes_unlock` | list | FILL DESCRIPTION HERE | ```
+| `recipes_lock_all` | any |  | `recipes_lock_all: []` |
+| `recipes_unlock` | list |  | ```
 recipes_unlock: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `recipes_unlock_all` | any | FILL DESCRIPTION HERE | `recipes_unlock_all: []` |
-| `refund_skill_alchemy` | string | FILL DESCRIPTION HERE | `refund_skill_alchemy: 'example'` |
-| `refund_skill_archery` | string | FILL DESCRIPTION HERE | `refund_skill_archery: 'example'` |
-| `refund_skill_digging` | string | FILL DESCRIPTION HERE | `refund_skill_digging: 'example'` |
-| `refund_skill_enchanting` | string | FILL DESCRIPTION HERE | `refund_skill_enchanting: 'example'` |
-| `refund_skill_farming` | string | FILL DESCRIPTION HERE | `refund_skill_farming: 'example'` |
-| `refund_skill_fishing` | string | FILL DESCRIPTION HERE | `refund_skill_fishing: 'example'` |
-| `refund_skill_heavy_armor` | string | FILL DESCRIPTION HERE | `refund_skill_heavy_armor: 'example'` |
-| `refund_skill_heavy_weapons` | string | FILL DESCRIPTION HERE | `refund_skill_heavy_weapons: 'example'` |
-| `refund_skill_light_armor` | string | FILL DESCRIPTION HERE | `refund_skill_light_armor: 'example'` |
-| `refund_skill_light_weapons` | string | FILL DESCRIPTION HERE | `refund_skill_light_weapons: 'example'` |
-| `refund_skill_mining` | string | FILL DESCRIPTION HERE | `refund_skill_mining: 'example'` |
-| `refund_skill_power` | string | FILL DESCRIPTION HERE | `refund_skill_power: 'example'` |
-| `refund_skill_smithing` | string | FILL DESCRIPTION HERE | `refund_skill_smithing: 'example'` |
-| `refund_skill_woodcutting` | string | FILL DESCRIPTION HERE | `refund_skill_woodcutting: 'example'` |
-| `reset_skill_alchemy` | any | FILL DESCRIPTION HERE | `reset_skill_alchemy: []` |
-| `reset_skill_archery` | any | FILL DESCRIPTION HERE | `reset_skill_archery: []` |
-| `reset_skill_digging` | any | FILL DESCRIPTION HERE | `reset_skill_digging: []` |
-| `reset_skill_enchanting` | any | FILL DESCRIPTION HERE | `reset_skill_enchanting: []` |
-| `reset_skill_farming` | any | FILL DESCRIPTION HERE | `reset_skill_farming: []` |
-| `reset_skill_fishing` | any | FILL DESCRIPTION HERE | `reset_skill_fishing: []` |
-| `reset_skill_heavy_armor` | any | FILL DESCRIPTION HERE | `reset_skill_heavy_armor: []` |
-| `reset_skill_heavy_weapons` | any | FILL DESCRIPTION HERE | `reset_skill_heavy_weapons: []` |
-| `reset_skill_light_armor` | any | FILL DESCRIPTION HERE | `reset_skill_light_armor: []` |
-| `reset_skill_light_weapons` | any | FILL DESCRIPTION HERE | `reset_skill_light_weapons: []` |
-| `reset_skill_mining` | any | FILL DESCRIPTION HERE | `reset_skill_mining: []` |
-| `reset_skill_power` | any | FILL DESCRIPTION HERE | `reset_skill_power: []` |
-| `reset_skill_smithing` | any | FILL DESCRIPTION HERE | `reset_skill_smithing: []` |
-| `reset_skill_woodcutting` | any | FILL DESCRIPTION HERE | `reset_skill_woodcutting: []` |
-| `reset_skills_and_stats` | any | FILL DESCRIPTION HERE | `reset_skills_and_stats: []` |
-| `reset_skills_only` | any | FILL DESCRIPTION HERE | `reset_skills_only: []` |
-| `reset_skills_refund_exp` | any | FILL DESCRIPTION HERE | `reset_skills_refund_exp: []` |
-| `reset_stats_only` | any | FILL DESCRIPTION HERE | `reset_stats_only: []` |
-| `skill_exp_add_alchemy` | double | FILL DESCRIPTION HERE | `skill_exp_add_alchemy: 1.0` |
-| `skill_exp_add_archery` | double | FILL DESCRIPTION HERE | `skill_exp_add_archery: 1.0` |
-| `skill_exp_add_digging` | double | FILL DESCRIPTION HERE | `skill_exp_add_digging: 1.0` |
-| `skill_exp_add_enchanting` | double | FILL DESCRIPTION HERE | `skill_exp_add_enchanting: 1.0` |
-| `skill_exp_add_farming` | double | FILL DESCRIPTION HERE | `skill_exp_add_farming: 1.0` |
-| `skill_exp_add_fishing` | double | FILL DESCRIPTION HERE | `skill_exp_add_fishing: 1.0` |
-| `skill_exp_add_heavy_armor` | double | FILL DESCRIPTION HERE | `skill_exp_add_heavy_armor: 1.0` |
-| `skill_exp_add_heavy_weapons` | double | FILL DESCRIPTION HERE | `skill_exp_add_heavy_weapons: 1.0` |
-| `skill_exp_add_light_armor` | double | FILL DESCRIPTION HERE | `skill_exp_add_light_armor: 1.0` |
-| `skill_exp_add_light_weapons` | double | FILL DESCRIPTION HERE | `skill_exp_add_light_weapons: 1.0` |
-| `skill_exp_add_mining` | double | FILL DESCRIPTION HERE | `skill_exp_add_mining: 1.0` |
-| `skill_exp_add_power` | double | FILL DESCRIPTION HERE | `skill_exp_add_power: 1.0` |
-| `skill_exp_add_smithing` | double | FILL DESCRIPTION HERE | `skill_exp_add_smithing: 1.0` |
-| `skill_exp_add_woodcutting` | double | FILL DESCRIPTION HERE | `skill_exp_add_woodcutting: 1.0` |
-| `skill_levels_add_alchemy` | integer | FILL DESCRIPTION HERE | `skill_levels_add_alchemy: 1` |
-| `skill_levels_add_archery` | integer | FILL DESCRIPTION HERE | `skill_levels_add_archery: 1` |
-| `skill_levels_add_digging` | integer | FILL DESCRIPTION HERE | `skill_levels_add_digging: 1` |
-| `skill_levels_add_enchanting` | integer | FILL DESCRIPTION HERE | `skill_levels_add_enchanting: 1` |
-| `skill_levels_add_farming` | integer | FILL DESCRIPTION HERE | `skill_levels_add_farming: 1` |
-| `skill_levels_add_fishing` | integer | FILL DESCRIPTION HERE | `skill_levels_add_fishing: 1` |
-| `skill_levels_add_heavy_armor` | integer | FILL DESCRIPTION HERE | `skill_levels_add_heavy_armor: 1` |
-| `skill_levels_add_heavy_weapons` | integer | FILL DESCRIPTION HERE | `skill_levels_add_heavy_weapons: 1` |
-| `skill_levels_add_light_armor` | integer | FILL DESCRIPTION HERE | `skill_levels_add_light_armor: 1` |
-| `skill_levels_add_light_weapons` | integer | FILL DESCRIPTION HERE | `skill_levels_add_light_weapons: 1` |
-| `skill_levels_add_mining` | integer | FILL DESCRIPTION HERE | `skill_levels_add_mining: 1` |
-| `skill_levels_add_power` | integer | FILL DESCRIPTION HERE | `skill_levels_add_power: 1` |
-| `skill_levels_add_smithing` | integer | FILL DESCRIPTION HERE | `skill_levels_add_smithing: 1` |
-| `skill_levels_add_woodcutting` | integer | FILL DESCRIPTION HERE | `skill_levels_add_woodcutting: 1` |
-| `smithing_bowcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_bowcraftingskill_add: 1.0` |
-| `smithing_bowcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_bowcraftingskill_set: 1.0` |
-| `smithing_bowcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_bowcraftingskillfractionbonus_add: 1.0` |
-| `smithing_bowcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_bowcraftingskillfractionbonus_set: 1.0` |
-| `smithing_bowexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_bowexpmultiplier_add: 1.0` |
-| `smithing_bowexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_bowexpmultiplier_set: 1.0` |
-| `smithing_chaincraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_chaincraftingskill_add: 1.0` |
-| `smithing_chaincraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_chaincraftingskill_set: 1.0` |
-| `smithing_chaincraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_chaincraftingskillfractionbonus_add: 1.0` |
-| `smithing_chaincraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_chaincraftingskillfractionbonus_set: 1.0` |
-| `smithing_chainexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_chainexpmultiplier_add: 1.0` |
-| `smithing_chainexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_chainexpmultiplier_set: 1.0` |
-| `smithing_crossbowcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_crossbowcraftingskill_add: 1.0` |
-| `smithing_crossbowcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_crossbowcraftingskill_set: 1.0` |
-| `smithing_crossbowcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_crossbowcraftingskillfractionbonus_add: 1.0` |
-| `smithing_crossbowcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_crossbowcraftingskillfractionbonus_set: 1.0` |
-| `smithing_crossbowexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_crossbowexpmultiplier_add: 1.0` |
-| `smithing_crossbowexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_crossbowexpmultiplier_set: 1.0` |
-| `smithing_diamondcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_diamondcraftingskill_add: 1.0` |
-| `smithing_diamondcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_diamondcraftingskill_set: 1.0` |
-| `smithing_diamondcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_diamondcraftingskillfractionbonus_add: 1.0` |
-| `smithing_diamondcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_diamondcraftingskillfractionbonus_set: 1.0` |
-| `smithing_diamondexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_diamondexpmultiplier_add: 1.0` |
-| `smithing_diamondexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_diamondexpmultiplier_set: 1.0` |
-| `smithing_endericcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_endericcraftingskill_add: 1.0` |
-| `smithing_endericcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_endericcraftingskill_set: 1.0` |
-| `smithing_endericcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_endericcraftingskillfractionbonus_add: 1.0` |
-| `smithing_endericcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_endericcraftingskillfractionbonus_set: 1.0` |
-| `smithing_endericexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_endericexpmultiplier_add: 1.0` |
-| `smithing_endericexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_endericexpmultiplier_set: 1.0` |
-| `smithing_genericcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_genericcraftingskill_add: 1.0` |
-| `smithing_genericcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_genericcraftingskill_set: 1.0` |
-| `smithing_genericcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_genericcraftingskillfractionbonus_add: 1.0` |
-| `smithing_genericcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_genericcraftingskillfractionbonus_set: 1.0` |
-| `smithing_genericexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_genericexpmultiplier_add: 1.0` |
-| `smithing_genericexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_genericexpmultiplier_set: 1.0` |
-| `smithing_goldcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_goldcraftingskill_add: 1.0` |
-| `smithing_goldcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_goldcraftingskill_set: 1.0` |
-| `smithing_goldcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_goldcraftingskillfractionbonus_add: 1.0` |
-| `smithing_goldcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_goldcraftingskillfractionbonus_set: 1.0` |
-| `smithing_goldexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_goldexpmultiplier_add: 1.0` |
-| `smithing_goldexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_goldexpmultiplier_set: 1.0` |
-| `smithing_ironcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_ironcraftingskill_add: 1.0` |
-| `smithing_ironcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_ironcraftingskill_set: 1.0` |
-| `smithing_ironcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_ironcraftingskillfractionbonus_add: 1.0` |
-| `smithing_ironcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_ironcraftingskillfractionbonus_set: 1.0` |
-| `smithing_ironexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_ironexpmultiplier_add: 1.0` |
-| `smithing_ironexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_ironexpmultiplier_set: 1.0` |
-| `smithing_leathercraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_leathercraftingskill_add: 1.0` |
-| `smithing_leathercraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_leathercraftingskill_set: 1.0` |
-| `smithing_leathercraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_leathercraftingskillfractionbonus_add: 1.0` |
-| `smithing_leathercraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_leathercraftingskillfractionbonus_set: 1.0` |
-| `smithing_leatherexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_leatherexpmultiplier_add: 1.0` |
-| `smithing_leatherexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_leatherexpmultiplier_set: 1.0` |
-| `smithing_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `smithing_maxallowedlevel_add: 1` |
-| `smithing_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `smithing_maxallowedlevel_set: 1` |
-| `smithing_netheritecraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_netheritecraftingskill_add: 1.0` |
-| `smithing_netheritecraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_netheritecraftingskill_set: 1.0` |
-| `smithing_netheritecraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_netheritecraftingskillfractionbonus_add: 1.0` |
-| `smithing_netheritecraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_netheritecraftingskillfractionbonus_set: 1.0` |
-| `smithing_netheriteexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_netheriteexpmultiplier_add: 1.0` |
-| `smithing_netheriteexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_netheriteexpmultiplier_set: 1.0` |
-| `smithing_newgameplus_add` | integer | FILL DESCRIPTION HERE | `smithing_newgameplus_add: 1` |
-| `smithing_newgameplus_set` | integer | FILL DESCRIPTION HERE | `smithing_newgameplus_set: 1` |
-| `smithing_prismarinecraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_prismarinecraftingskill_add: 1.0` |
-| `smithing_prismarinecraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_prismarinecraftingskill_set: 1.0` |
-| `smithing_prismarinecraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_prismarinecraftingskillfractionbonus_add: 1.0` |
-| `smithing_prismarinecraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_prismarinecraftingskillfractionbonus_set: 1.0` |
-| `smithing_prismarineexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_prismarineexpmultiplier_add: 1.0` |
-| `smithing_prismarineexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_prismarineexpmultiplier_set: 1.0` |
-| `smithing_stonecraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_stonecraftingskill_add: 1.0` |
-| `smithing_stonecraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_stonecraftingskill_set: 1.0` |
-| `smithing_stonecraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_stonecraftingskillfractionbonus_add: 1.0` |
-| `smithing_stonecraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_stonecraftingskillfractionbonus_set: 1.0` |
-| `smithing_stoneexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_stoneexpmultiplier_add: 1.0` |
-| `smithing_stoneexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_stoneexpmultiplier_set: 1.0` |
-| `smithing_woodcraftingskill_add` | double | FILL DESCRIPTION HERE | `smithing_woodcraftingskill_add: 1.0` |
-| `smithing_woodcraftingskill_set` | double | FILL DESCRIPTION HERE | `smithing_woodcraftingskill_set: 1.0` |
-| `smithing_woodcraftingskillfractionbonus_add` | double | FILL DESCRIPTION HERE | `smithing_woodcraftingskillfractionbonus_add: 1.0` |
-| `smithing_woodcraftingskillfractionbonus_set` | double | FILL DESCRIPTION HERE | `smithing_woodcraftingskillfractionbonus_set: 1.0` |
-| `smithing_woodexpmultiplier_add` | double | FILL DESCRIPTION HERE | `smithing_woodexpmultiplier_add: 1.0` |
-| `smithing_woodexpmultiplier_set` | double | FILL DESCRIPTION HERE | `smithing_woodexpmultiplier_set: 1.0` |
-| `woodcutting_blockexperiencerate_add` | double | FILL DESCRIPTION HERE | `woodcutting_blockexperiencerate_add: 1.0` |
-| `woodcutting_blockexperiencerate_set` | double | FILL DESCRIPTION HERE | `woodcutting_blockexperiencerate_set: 1.0` |
-| `woodcutting_instantgrowthrate_add` | double | FILL DESCRIPTION HERE | `woodcutting_instantgrowthrate_add: 1.0` |
-| `woodcutting_instantgrowthrate_set` | double | FILL DESCRIPTION HERE | `woodcutting_instantgrowthrate_set: 1.0` |
-| `woodcutting_maxallowedlevel_add` | integer | FILL DESCRIPTION HERE | `woodcutting_maxallowedlevel_add: 1` |
-| `woodcutting_maxallowedlevel_set` | integer | FILL DESCRIPTION HERE | `woodcutting_maxallowedlevel_set: 1` |
-| `woodcutting_newgameplus_add` | integer | FILL DESCRIPTION HERE | `woodcutting_newgameplus_add: 1` |
-| `woodcutting_newgameplus_set` | integer | FILL DESCRIPTION HERE | `woodcutting_newgameplus_set: 1` |
-| `woodcutting_treecapitatorblocks_add` | list | FILL DESCRIPTION HERE | ```
+| `recipes_unlock_all` | any |  | `recipes_unlock_all: []` |
+| `refund_skill_alchemy` | string |  | `refund_skill_alchemy: 'example'` |
+| `refund_skill_archery` | string |  | `refund_skill_archery: 'example'` |
+| `refund_skill_digging` | string |  | `refund_skill_digging: 'example'` |
+| `refund_skill_enchanting` | string |  | `refund_skill_enchanting: 'example'` |
+| `refund_skill_farming` | string |  | `refund_skill_farming: 'example'` |
+| `refund_skill_fishing` | string |  | `refund_skill_fishing: 'example'` |
+| `refund_skill_heavy_armor` | string |  | `refund_skill_heavy_armor: 'example'` |
+| `refund_skill_heavy_weapons` | string |  | `refund_skill_heavy_weapons: 'example'` |
+| `refund_skill_light_armor` | string |  | `refund_skill_light_armor: 'example'` |
+| `refund_skill_light_weapons` | string |  | `refund_skill_light_weapons: 'example'` |
+| `refund_skill_mining` | string |  | `refund_skill_mining: 'example'` |
+| `refund_skill_power` | string |  | `refund_skill_power: 'example'` |
+| `refund_skill_smithing` | string |  | `refund_skill_smithing: 'example'` |
+| `refund_skill_woodcutting` | string |  | `refund_skill_woodcutting: 'example'` |
+| `reset_skill_alchemy` | any |  | `reset_skill_alchemy: []` |
+| `reset_skill_archery` | any |  | `reset_skill_archery: []` |
+| `reset_skill_digging` | any |  | `reset_skill_digging: []` |
+| `reset_skill_enchanting` | any |  | `reset_skill_enchanting: []` |
+| `reset_skill_farming` | any |  | `reset_skill_farming: []` |
+| `reset_skill_fishing` | any |  | `reset_skill_fishing: []` |
+| `reset_skill_heavy_armor` | any |  | `reset_skill_heavy_armor: []` |
+| `reset_skill_heavy_weapons` | any |  | `reset_skill_heavy_weapons: []` |
+| `reset_skill_light_armor` | any |  | `reset_skill_light_armor: []` |
+| `reset_skill_light_weapons` | any |  | `reset_skill_light_weapons: []` |
+| `reset_skill_mining` | any |  | `reset_skill_mining: []` |
+| `reset_skill_power` | any |  | `reset_skill_power: []` |
+| `reset_skill_smithing` | any |  | `reset_skill_smithing: []` |
+| `reset_skill_woodcutting` | any |  | `reset_skill_woodcutting: []` |
+| `reset_skills_and_stats` | any |  | `reset_skills_and_stats: []` |
+| `reset_skills_only` | any |  | `reset_skills_only: []` |
+| `reset_skills_refund_exp` | any |  | `reset_skills_refund_exp: []` |
+| `reset_stats_only` | any |  | `reset_stats_only: []` |
+| `skill_exp_add_alchemy` | double |  | `skill_exp_add_alchemy: 1.0` |
+| `skill_exp_add_archery` | double |  | `skill_exp_add_archery: 1.0` |
+| `skill_exp_add_digging` | double |  | `skill_exp_add_digging: 1.0` |
+| `skill_exp_add_enchanting` | double |  | `skill_exp_add_enchanting: 1.0` |
+| `skill_exp_add_farming` | double |  | `skill_exp_add_farming: 1.0` |
+| `skill_exp_add_fishing` | double |  | `skill_exp_add_fishing: 1.0` |
+| `skill_exp_add_heavy_armor` | double |  | `skill_exp_add_heavy_armor: 1.0` |
+| `skill_exp_add_heavy_weapons` | double |  | `skill_exp_add_heavy_weapons: 1.0` |
+| `skill_exp_add_light_armor` | double |  | `skill_exp_add_light_armor: 1.0` |
+| `skill_exp_add_light_weapons` | double |  | `skill_exp_add_light_weapons: 1.0` |
+| `skill_exp_add_mining` | double |  | `skill_exp_add_mining: 1.0` |
+| `skill_exp_add_power` | double |  | `skill_exp_add_power: 1.0` |
+| `skill_exp_add_smithing` | double |  | `skill_exp_add_smithing: 1.0` |
+| `skill_exp_add_woodcutting` | double |  | `skill_exp_add_woodcutting: 1.0` |
+| `skill_levels_add_alchemy` | integer |  | `skill_levels_add_alchemy: 1` |
+| `skill_levels_add_archery` | integer |  | `skill_levels_add_archery: 1` |
+| `skill_levels_add_digging` | integer |  | `skill_levels_add_digging: 1` |
+| `skill_levels_add_enchanting` | integer |  | `skill_levels_add_enchanting: 1` |
+| `skill_levels_add_farming` | integer |  | `skill_levels_add_farming: 1` |
+| `skill_levels_add_fishing` | integer |  | `skill_levels_add_fishing: 1` |
+| `skill_levels_add_heavy_armor` | integer |  | `skill_levels_add_heavy_armor: 1` |
+| `skill_levels_add_heavy_weapons` | integer |  | `skill_levels_add_heavy_weapons: 1` |
+| `skill_levels_add_light_armor` | integer |  | `skill_levels_add_light_armor: 1` |
+| `skill_levels_add_light_weapons` | integer |  | `skill_levels_add_light_weapons: 1` |
+| `skill_levels_add_mining` | integer |  | `skill_levels_add_mining: 1` |
+| `skill_levels_add_power` | integer |  | `skill_levels_add_power: 1` |
+| `skill_levels_add_smithing` | integer |  | `skill_levels_add_smithing: 1` |
+| `skill_levels_add_woodcutting` | integer |  | `skill_levels_add_woodcutting: 1` |
+| `smithing_bowcraftingskill_add` | double |  | `smithing_bowcraftingskill_add: 1.0` |
+| `smithing_bowcraftingskill_set` | double |  | `smithing_bowcraftingskill_set: 1.0` |
+| `smithing_bowcraftingskillfractionbonus_add` | double |  | `smithing_bowcraftingskillfractionbonus_add: 1.0` |
+| `smithing_bowcraftingskillfractionbonus_set` | double |  | `smithing_bowcraftingskillfractionbonus_set: 1.0` |
+| `smithing_bowexpmultiplier_add` | double |  | `smithing_bowexpmultiplier_add: 1.0` |
+| `smithing_bowexpmultiplier_set` | double |  | `smithing_bowexpmultiplier_set: 1.0` |
+| `smithing_chaincraftingskill_add` | double |  | `smithing_chaincraftingskill_add: 1.0` |
+| `smithing_chaincraftingskill_set` | double |  | `smithing_chaincraftingskill_set: 1.0` |
+| `smithing_chaincraftingskillfractionbonus_add` | double |  | `smithing_chaincraftingskillfractionbonus_add: 1.0` |
+| `smithing_chaincraftingskillfractionbonus_set` | double |  | `smithing_chaincraftingskillfractionbonus_set: 1.0` |
+| `smithing_chainexpmultiplier_add` | double |  | `smithing_chainexpmultiplier_add: 1.0` |
+| `smithing_chainexpmultiplier_set` | double |  | `smithing_chainexpmultiplier_set: 1.0` |
+| `smithing_crossbowcraftingskill_add` | double |  | `smithing_crossbowcraftingskill_add: 1.0` |
+| `smithing_crossbowcraftingskill_set` | double |  | `smithing_crossbowcraftingskill_set: 1.0` |
+| `smithing_crossbowcraftingskillfractionbonus_add` | double |  | `smithing_crossbowcraftingskillfractionbonus_add: 1.0` |
+| `smithing_crossbowcraftingskillfractionbonus_set` | double |  | `smithing_crossbowcraftingskillfractionbonus_set: 1.0` |
+| `smithing_crossbowexpmultiplier_add` | double |  | `smithing_crossbowexpmultiplier_add: 1.0` |
+| `smithing_crossbowexpmultiplier_set` | double |  | `smithing_crossbowexpmultiplier_set: 1.0` |
+| `smithing_diamondcraftingskill_add` | double |  | `smithing_diamondcraftingskill_add: 1.0` |
+| `smithing_diamondcraftingskill_set` | double |  | `smithing_diamondcraftingskill_set: 1.0` |
+| `smithing_diamondcraftingskillfractionbonus_add` | double |  | `smithing_diamondcraftingskillfractionbonus_add: 1.0` |
+| `smithing_diamondcraftingskillfractionbonus_set` | double |  | `smithing_diamondcraftingskillfractionbonus_set: 1.0` |
+| `smithing_diamondexpmultiplier_add` | double |  | `smithing_diamondexpmultiplier_add: 1.0` |
+| `smithing_diamondexpmultiplier_set` | double |  | `smithing_diamondexpmultiplier_set: 1.0` |
+| `smithing_endericcraftingskill_add` | double |  | `smithing_endericcraftingskill_add: 1.0` |
+| `smithing_endericcraftingskill_set` | double |  | `smithing_endericcraftingskill_set: 1.0` |
+| `smithing_endericcraftingskillfractionbonus_add` | double |  | `smithing_endericcraftingskillfractionbonus_add: 1.0` |
+| `smithing_endericcraftingskillfractionbonus_set` | double |  | `smithing_endericcraftingskillfractionbonus_set: 1.0` |
+| `smithing_endericexpmultiplier_add` | double |  | `smithing_endericexpmultiplier_add: 1.0` |
+| `smithing_endericexpmultiplier_set` | double |  | `smithing_endericexpmultiplier_set: 1.0` |
+| `smithing_genericcraftingskill_add` | double |  | `smithing_genericcraftingskill_add: 1.0` |
+| `smithing_genericcraftingskill_set` | double |  | `smithing_genericcraftingskill_set: 1.0` |
+| `smithing_genericcraftingskillfractionbonus_add` | double |  | `smithing_genericcraftingskillfractionbonus_add: 1.0` |
+| `smithing_genericcraftingskillfractionbonus_set` | double |  | `smithing_genericcraftingskillfractionbonus_set: 1.0` |
+| `smithing_genericexpmultiplier_add` | double |  | `smithing_genericexpmultiplier_add: 1.0` |
+| `smithing_genericexpmultiplier_set` | double |  | `smithing_genericexpmultiplier_set: 1.0` |
+| `smithing_goldcraftingskill_add` | double |  | `smithing_goldcraftingskill_add: 1.0` |
+| `smithing_goldcraftingskill_set` | double |  | `smithing_goldcraftingskill_set: 1.0` |
+| `smithing_goldcraftingskillfractionbonus_add` | double |  | `smithing_goldcraftingskillfractionbonus_add: 1.0` |
+| `smithing_goldcraftingskillfractionbonus_set` | double |  | `smithing_goldcraftingskillfractionbonus_set: 1.0` |
+| `smithing_goldexpmultiplier_add` | double |  | `smithing_goldexpmultiplier_add: 1.0` |
+| `smithing_goldexpmultiplier_set` | double |  | `smithing_goldexpmultiplier_set: 1.0` |
+| `smithing_ironcraftingskill_add` | double |  | `smithing_ironcraftingskill_add: 1.0` |
+| `smithing_ironcraftingskill_set` | double |  | `smithing_ironcraftingskill_set: 1.0` |
+| `smithing_ironcraftingskillfractionbonus_add` | double |  | `smithing_ironcraftingskillfractionbonus_add: 1.0` |
+| `smithing_ironcraftingskillfractionbonus_set` | double |  | `smithing_ironcraftingskillfractionbonus_set: 1.0` |
+| `smithing_ironexpmultiplier_add` | double |  | `smithing_ironexpmultiplier_add: 1.0` |
+| `smithing_ironexpmultiplier_set` | double |  | `smithing_ironexpmultiplier_set: 1.0` |
+| `smithing_leathercraftingskill_add` | double |  | `smithing_leathercraftingskill_add: 1.0` |
+| `smithing_leathercraftingskill_set` | double |  | `smithing_leathercraftingskill_set: 1.0` |
+| `smithing_leathercraftingskillfractionbonus_add` | double |  | `smithing_leathercraftingskillfractionbonus_add: 1.0` |
+| `smithing_leathercraftingskillfractionbonus_set` | double |  | `smithing_leathercraftingskillfractionbonus_set: 1.0` |
+| `smithing_leatherexpmultiplier_add` | double |  | `smithing_leatherexpmultiplier_add: 1.0` |
+| `smithing_leatherexpmultiplier_set` | double |  | `smithing_leatherexpmultiplier_set: 1.0` |
+| `smithing_maxallowedlevel_add` | integer |  | `smithing_maxallowedlevel_add: 1` |
+| `smithing_maxallowedlevel_set` | integer |  | `smithing_maxallowedlevel_set: 1` |
+| `smithing_netheritecraftingskill_add` | double |  | `smithing_netheritecraftingskill_add: 1.0` |
+| `smithing_netheritecraftingskill_set` | double |  | `smithing_netheritecraftingskill_set: 1.0` |
+| `smithing_netheritecraftingskillfractionbonus_add` | double |  | `smithing_netheritecraftingskillfractionbonus_add: 1.0` |
+| `smithing_netheritecraftingskillfractionbonus_set` | double |  | `smithing_netheritecraftingskillfractionbonus_set: 1.0` |
+| `smithing_netheriteexpmultiplier_add` | double |  | `smithing_netheriteexpmultiplier_add: 1.0` |
+| `smithing_netheriteexpmultiplier_set` | double |  | `smithing_netheriteexpmultiplier_set: 1.0` |
+| `smithing_newgameplus_add` | integer |  | `smithing_newgameplus_add: 1` |
+| `smithing_newgameplus_set` | integer |  | `smithing_newgameplus_set: 1` |
+| `smithing_prismarinecraftingskill_add` | double |  | `smithing_prismarinecraftingskill_add: 1.0` |
+| `smithing_prismarinecraftingskill_set` | double |  | `smithing_prismarinecraftingskill_set: 1.0` |
+| `smithing_prismarinecraftingskillfractionbonus_add` | double |  | `smithing_prismarinecraftingskillfractionbonus_add: 1.0` |
+| `smithing_prismarinecraftingskillfractionbonus_set` | double |  | `smithing_prismarinecraftingskillfractionbonus_set: 1.0` |
+| `smithing_prismarineexpmultiplier_add` | double |  | `smithing_prismarineexpmultiplier_add: 1.0` |
+| `smithing_prismarineexpmultiplier_set` | double |  | `smithing_prismarineexpmultiplier_set: 1.0` |
+| `smithing_stonecraftingskill_add` | double |  | `smithing_stonecraftingskill_add: 1.0` |
+| `smithing_stonecraftingskill_set` | double |  | `smithing_stonecraftingskill_set: 1.0` |
+| `smithing_stonecraftingskillfractionbonus_add` | double |  | `smithing_stonecraftingskillfractionbonus_add: 1.0` |
+| `smithing_stonecraftingskillfractionbonus_set` | double |  | `smithing_stonecraftingskillfractionbonus_set: 1.0` |
+| `smithing_stoneexpmultiplier_add` | double |  | `smithing_stoneexpmultiplier_add: 1.0` |
+| `smithing_stoneexpmultiplier_set` | double |  | `smithing_stoneexpmultiplier_set: 1.0` |
+| `smithing_woodcraftingskill_add` | double |  | `smithing_woodcraftingskill_add: 1.0` |
+| `smithing_woodcraftingskill_set` | double |  | `smithing_woodcraftingskill_set: 1.0` |
+| `smithing_woodcraftingskillfractionbonus_add` | double |  | `smithing_woodcraftingskillfractionbonus_add: 1.0` |
+| `smithing_woodcraftingskillfractionbonus_set` | double |  | `smithing_woodcraftingskillfractionbonus_set: 1.0` |
+| `smithing_woodexpmultiplier_add` | double |  | `smithing_woodexpmultiplier_add: 1.0` |
+| `smithing_woodexpmultiplier_set` | double |  | `smithing_woodexpmultiplier_set: 1.0` |
+| `woodcutting_blockexperiencerate_add` | double |  | `woodcutting_blockexperiencerate_add: 1.0` |
+| `woodcutting_blockexperiencerate_set` | double |  | `woodcutting_blockexperiencerate_set: 1.0` |
+| `woodcutting_instantgrowthrate_add` | double |  | `woodcutting_instantgrowthrate_add: 1.0` |
+| `woodcutting_instantgrowthrate_set` | double |  | `woodcutting_instantgrowthrate_set: 1.0` |
+| `woodcutting_maxallowedlevel_add` | integer |  | `woodcutting_maxallowedlevel_add: 1` |
+| `woodcutting_maxallowedlevel_set` | integer |  | `woodcutting_maxallowedlevel_set: 1` |
+| `woodcutting_newgameplus_add` | integer |  | `woodcutting_newgameplus_add: 1` |
+| `woodcutting_newgameplus_set` | integer |  | `woodcutting_newgameplus_set: 1` |
+| `woodcutting_treecapitatorblocks_add` | list |  | ```
 woodcutting_treecapitatorblocks_add: 
   - 'entry 1'
   - 'entry 2'
 ``` |
-| `woodcutting_treecapitatorblocks_add_all` | any | FILL DESCRIPTION HERE | `woodcutting_treecapitatorblocks_add_all: []` |
-| `woodcutting_treecapitatorblocks_clear` | any | FILL DESCRIPTION HERE | `woodcutting_treecapitatorblocks_clear: []` |
-| `woodcutting_treecapitatorblocks_remove` | any | FILL DESCRIPTION HERE | `woodcutting_treecapitatorblocks_remove: []` |
-| `woodcutting_treecapitatorcooldown_add` | integer | FILL DESCRIPTION HERE | `woodcutting_treecapitatorcooldown_add: 1` |
-| `woodcutting_treecapitatorcooldown_set` | integer | FILL DESCRIPTION HERE | `woodcutting_treecapitatorcooldown_set: 1` |
-| `woodcutting_treecapitatorinstantpickup_set` | boolean | FILL DESCRIPTION HERE | `woodcutting_treecapitatorinstantpickup_set: true` |
-| `woodcutting_treecapitatorinstantpickup_toggle` | any | FILL DESCRIPTION HERE | `woodcutting_treecapitatorinstantpickup_toggle: []` |
-| `woodcutting_treecapitatorlimit_add` | integer | FILL DESCRIPTION HERE | `woodcutting_treecapitatorlimit_add: 1` |
-| `woodcutting_treecapitatorlimit_set` | integer | FILL DESCRIPTION HERE | `woodcutting_treecapitatorlimit_set: 1` |
-| `woodcutting_treecapitatorunlocked_set` | boolean | FILL DESCRIPTION HERE | `woodcutting_treecapitatorunlocked_set: true` |
-| `woodcutting_treecapitatorunlocked_toggle` | any | FILL DESCRIPTION HERE | `woodcutting_treecapitatorunlocked_toggle: []` |
-| `woodcutting_woodcuttingdrops_add` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingdrops_add: 1.0` |
-| `woodcutting_woodcuttingdrops_set` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingdrops_set: 1.0` |
-| `woodcutting_woodcuttingexpmultiplier_add` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingexpmultiplier_add: 1.0` |
-| `woodcutting_woodcuttingexpmultiplier_set` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingexpmultiplier_set: 1.0` |
-| `woodcutting_woodcuttingluck_add` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingluck_add: 1.0` |
-| `woodcutting_woodcuttingluck_set` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingluck_set: 1.0` |
-| `woodcutting_woodcuttingspeedbonus_add` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingspeedbonus_add: 1.0` |
-| `woodcutting_woodcuttingspeedbonus_set` | double | FILL DESCRIPTION HERE | `woodcutting_woodcuttingspeedbonus_set: 1.0` |
+| `woodcutting_treecapitatorblocks_add_all` | any |  | `woodcutting_treecapitatorblocks_add_all: []` |
+| `woodcutting_treecapitatorblocks_clear` | any |  | `woodcutting_treecapitatorblocks_clear: []` |
+| `woodcutting_treecapitatorblocks_remove` | any |  | `woodcutting_treecapitatorblocks_remove: []` |
+| `woodcutting_treecapitatorcooldown_add` | integer |  | `woodcutting_treecapitatorcooldown_add: 1` |
+| `woodcutting_treecapitatorcooldown_set` | integer |  | `woodcutting_treecapitatorcooldown_set: 1` |
+| `woodcutting_treecapitatorinstantpickup_set` | boolean |  | `woodcutting_treecapitatorinstantpickup_set: true` |
+| `woodcutting_treecapitatorinstantpickup_toggle` | any |  | `woodcutting_treecapitatorinstantpickup_toggle: []` |
+| `woodcutting_treecapitatorlimit_add` | integer |  | `woodcutting_treecapitatorlimit_add: 1` |
+| `woodcutting_treecapitatorlimit_set` | integer |  | `woodcutting_treecapitatorlimit_set: 1` |
+| `woodcutting_treecapitatorunlocked_set` | boolean |  | `woodcutting_treecapitatorunlocked_set: true` |
+| `woodcutting_treecapitatorunlocked_toggle` | any |  | `woodcutting_treecapitatorunlocked_toggle: []` |
+| `woodcutting_woodcuttingdrops_add` | double |  | `woodcutting_woodcuttingdrops_add: 1.0` |
+| `woodcutting_woodcuttingdrops_set` | double |  | `woodcutting_woodcuttingdrops_set: 1.0` |
+| `woodcutting_woodcuttingexpmultiplier_add` | double |  | `woodcutting_woodcuttingexpmultiplier_add: 1.0` |
+| `woodcutting_woodcuttingexpmultiplier_set` | double |  | `woodcutting_woodcuttingexpmultiplier_set: 1.0` |
+| `woodcutting_woodcuttingluck_add` | double |  | `woodcutting_woodcuttingluck_add: 1.0` |
+| `woodcutting_woodcuttingluck_set` | double |  | `woodcutting_woodcuttingluck_set: 1.0` |
+| `woodcutting_woodcuttingspeedbonus_add` | double |  | `woodcutting_woodcuttingspeedbonus_add: 1.0` |
+| `woodcutting_woodcuttingspeedbonus_set` | double |  | `woodcutting_woodcuttingspeedbonus_set: 1.0` |
