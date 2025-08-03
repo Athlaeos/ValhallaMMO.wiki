@@ -20,14 +20,14 @@ System stats are ValhallaMMO's way of collecting stats from players and entities
 | `HEAVY_ARMOR_FRACTION_IGNORED` | Scalar | `0.0` | Offensive stat, your attacks deal damage as if your opponent has reduced heavy armor. e.g. `0.5`(50%) Armor Penetration would reduce `20.0` Armor to `10.0` Armor |
 | `ARMOR_FLAT_IGNORED` | Value | `0.0` | Offensive stat, your attacks deal damage as if your opponent has reduced armor(any type). e.g. `5.0` Armor Penetration would reduce `10.0` Armor to `5.0` Armor |
 | `ARMOR_FRACTION_IGNORED` | Scalar | `0.0` | Offensive stat, your attacks deal damage as if your opponent has reduced armor(any type). e.g. `0.5`(50%) Armor Penetration would reduce `20.0` Armor to `10.0` Armor |
-| `BACK_PROTECTION` | Scalar | `0.0` | Reduces damage taken while *not* facing the damage source. Only affects attacks from other entities |
-| `FRONT_PROTECTION` | Scalar | `0.0` | Reduces damage taken while facing the damage source. Only affects attacks from other entities |
-| `DAMAGE_ABSORPTION` | Value | `0.0` | Reduces physical damage taken by a flat amount. By default applies before resistances and armor (configurable in config.yml's `damage_formula_physical`) |
 | `HEALTH_BONUS` | Value | `20.0` | Adds to the creature's max health |
 | `HEALTH_MULTIPLIER_BONUS` | Scalar | `1.0` | Multiplies the creature's max health |
 | `MOVEMENT_SPEED_BONUS` | Scalar | `1.0` | Multiplies the creature's movement speed |
 | `KNOCKBACK_RESISTANCE` | Scalar | `0.0` | Adds to the creature's knockback resistance |
-| `TOUGHNESS_BONUS` | Value | `0.0` | Reduces damage from physical sources by 0.15 per point. Unlike TOUGHNESS, it's added as an attribute modifier to the creature |
+| `TOUGHNESS_BONUS` | Value | `0.0` | Reduces damage, but has greater effect the more damage is taken. At low damage taken, this barely does anything |
+| `DAMAGE_ABSORPTION` | Value | `0.0` | Reduces physical damage taken by the given value. Does not bypass the physical damage mitigation limit of 90% |
+| `FRONT_PROTECTION` | Scalar | `0.0` | Acts as a damage resistance stat for attacks taken in the entity's field of view, which by default is a cone of 90 degrees. Only affects attacks from other entities |
+| `BACK_PROTECTION` | Scalar | `0.0` | Like FRONT_PROTECTION, acts as a damage resistance stat for attacks, except this time OUTSIDE the entity's field of view (which would be a 270 degree angle) | 
 | `ATTACK_DAMAGE_BONUS` | Value | `1.0` | Adds to the creature's base attack damage |
 | `ATTACK_SPEED_BONUS` | Scalar | `1.0` | Multiplies the creature's attack speed |
 | `LUCK_BONUS` | Value | `0.0` | Adds to the creature's luck. See [Luck](https://github.com/Athlaeos/ValhallaMMO/wiki/Mechanics-%E2%9A%99#luck-) to see what it does |
