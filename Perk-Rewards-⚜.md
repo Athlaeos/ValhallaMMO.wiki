@@ -815,7 +815,7 @@ This list is massive, over 1000 entries. For this reason, I did not put a descri
 | `perks_unlocked_remove` | list | Removes a perk from the "unlocked perks" list | `perks_unlocked_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `permanent_effects_add` | list | Adds a potion effect to be repeatedly applied on the player. Should be formatted like `EFFECT:AMPLIFIER:DURATION:TRIGGER`. For more info read [this](https://github.com/Athlaeos/ValhallaMMO/wiki/%E2%8F%B1Permanent-Potion-Effects) | `permanent_effects_add:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `permanent_effects_clear` | any |  | `permanent_effects_clear: []` |
-| `permanent_effects_remove` | list | Removes a potion effect from being repeatedly applied on the player. Should be formatted like `EFFECT:AMPLIFIER`. Valid entries can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) | `permanent_effects_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
+| `permanent_effects_remove` | list | Removes a potion effect from being repeatedly applied on the player. Should be formatted like `EFFECT:AMPLIFIER:DURATION:TRIGGER`. For more info read [this](https://github.com/Athlaeos/ValhallaMMO/wiki/%E2%8F%B1Permanent-Potion-Effects) | `permanent_effects_remove:` <br>`  - 'entry 1'`<br>`  - 'entry 2'`<br> |
 | `power_allskillexpmultiplier_ad`<br>`d` | double |  | `power_allskillexpmultiplier_add: 1.0` |
 | `power_allskillexpmultiplier_se`<br>`t` | double |  | `power_allskillexpmultiplier_set: 1.0` |
 | `power_armorbonus_add` | double |  | `power_armorbonus_add: 1.0` |
