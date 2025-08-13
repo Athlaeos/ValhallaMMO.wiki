@@ -28,5 +28,6 @@ Content Packages are alternative configurations of ValhallaMMO with new or addit
 ### 💻[System Stats](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%92%BBSystem-Stats)
 ### 🌐[Languages](https://github.com/Athlaeos/ValhallaMMO/wiki/Languages%F0%9F%8C%90)
 ### 📃[Placeholders](https://github.com/Athlaeos/ValhallaMMO/wiki/%F0%9F%93%83Placeholders)
+### ⏱[Permanent Potion Effects](https://github.com/Athlaeos/ValhallaMMO/wiki/%E2%8F%B1Permanent-Potion-Effects)
 
 # API
