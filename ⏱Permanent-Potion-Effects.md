@@ -51,6 +51,8 @@ A list of triggers are here:
 | while_night_or_light | Triggers every 0.5 seconds while you're outside during nighttime, or are exposed to some light |
 | while_day_or_dark | Triggers every 0.5 seconds while you're outside during the day, or are in absolute darkness |
 | while_day_or_light | Triggers every 0.5 seconds while you're outside during the day, or are exposed to some light |
+| while_in_water | Triggers every 0.5 seconds while you're in water |
+| while_not_in_water | Triggers every 0.5 seconds while you're not touching water |
 
 (Got any suggestions for additional triggers? Let me know!)
 
