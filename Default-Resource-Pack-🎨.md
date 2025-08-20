@@ -4,6 +4,10 @@
 | 1.21.3 | https://github.com/user-attachments/files/21862578/ValhallaMMO_1.21.3.zip | 246e5bfbeb7c45acfe3b3daec004431a2d6f3dd1 | 19/08/2025 |
 | 1.21.4+| https://github.com/user-attachments/files/21862576/ValhallaMMO_1.21.4%2B.zip | 6895256e9751c8a270b00b9b7d8de21c80810549 | 19/08/2025 |
 
+[ValhallaMMO_1.21.4+.zip](https://github.com/user-attachments/files/21885745/ValhallaMMO_1.21.4%2B.zip) (06f146dbce0e500e5e2f25f610e41193771d9510)
+
+
+
 The following properties can be placed in your server.properties to manually install this pack, in case `/val resourcepack setup` doesn't work
 
 Of course, replace the placeholders with whatever resource pack you want from the list above<br>
