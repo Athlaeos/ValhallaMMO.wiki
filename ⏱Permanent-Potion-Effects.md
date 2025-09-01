@@ -44,13 +44,29 @@ A list of triggers are here:
 | while_in_combat | Triggers every 0.5 seconds while in active combat |
 | while_out_of_combat | Triggers every 0.5 seconds while out of combat |
 | while_light | Triggers every 0.5 seconds while you're exposed to light (does not include outside during daytime) |
-| while_day | Triggers every 0.5 seconds while you're outside during daytime |
+| while_day | Triggers every 0.5 seconds while it's day |
 | while_dark | Triggers every 0.5 seconds while in absolute darkness (does not include outside during nighttime) |
-| while_night | Triggers every 0.5 seconds while you're outside during nighttime |
-| while_night_or_dark | Triggers every 0.5 seconds while you're outside during nighttime, or are in absolute darkness |
-| while_night_or_light | Triggers every 0.5 seconds while you're outside during nighttime, or are exposed to some light |
-| while_day_or_dark | Triggers every 0.5 seconds while you're outside during the day, or are in absolute darkness |
-| while_day_or_light | Triggers every 0.5 seconds while you're outside during the day, or are exposed to some light |
+| while_night | Triggers every 0.5 seconds while it's nighttime |
+| while_night_or_dark | Triggers every 0.5 seconds while it's nighttime, or are in absolute darkness |
+| while_night_or_light | Triggers every 0.5 seconds while it's nighttime, or are exposed to some light |
+| while_day_or_dark | Triggers every 0.5 seconds while it's day, or are in absolute darkness |
+| while_day_or_light | Triggers every 0.5 seconds while it's day, or are exposed to some light |
+| while_light_and_outside | Triggers every 0.5 seconds while you're outside and it's light |
+| while_light_and_sheltered | Triggers every 0.5 seconds while you're sheltered and it's light |
+| while_day_and_outside | Triggers every 0.5 seconds while you're outside during the day |
+| while_day_and_sheltered | Triggers every 0.5 seconds while you're sheltered during the day |
+| while_dark_and_outside | Triggers every 0.5 seconds while you're outside and it's dark |
+| while_dark_and_sheltered | Triggers every 0.5 seconds while you're sheltered and it's dark |
+| while_night_and_outside | Triggers every 0.5 seconds while you're outside during nighttime |
+| while_night_and_sheltered | Triggers every 0.5 seconds while you're sheltered during nighttime |
+| while_night_or_dark_and_outside | Triggers every 0.5 seconds while you're outside in the dark or during nighttime |
+| while_night_or_dark_and_sheltered | Triggers every 0.5 seconds while you're sheltered in the dark or during nighttime |
+| while_night_or_light_and_outside | Triggers every 0.5 seconds while you're outside in some light or during nighttime |
+| while_night_or_light_and_sheltered | Triggers every 0.5 seconds while you're sheltered in some light or during nighttime |
+| while_day_or_dark_and_outside | Triggers every 0.5 seconds while you're outside in the dark or during daytime |
+| while_day_or_dark_and_sheltered | Triggers every 0.5 seconds while you're sheltered in the dark or during daytime |
+| while_day_or_light_and_outside | Triggers every 0.5 seconds while you're outside in some light or during daytime |
+| while_day_or_light_and_sheltered | Triggers every 0.5 seconds while you're sheltered in some light or during daytime |
 | while_in_water | Triggers every 0.5 seconds while you're in water |
 | while_not_in_water | Triggers every 0.5 seconds while you're not touching water |
 
