@@ -2,9 +2,7 @@
 | --- | --- | --- | --- |
 | 1.19-1.21.1 | https://github.com/user-attachments/files/21862579/ValhallaMMO_1.21.2-.zip | 22d0d3d72ac3c2266ff95b1aff2526b288841155 | 19/08/2025 |
 | 1.21.3 | https://github.com/user-attachments/files/21862578/ValhallaMMO_1.21.3.zip | 246e5bfbeb7c45acfe3b3daec004431a2d6f3dd1 | 19/08/2025 |
-| 1.21.4+| https://github.com/user-attachments/files/21862576/ValhallaMMO_1.21.4%2B.zip | 6895256e9751c8a270b00b9b7d8de21c80810549 | 19/08/2025 |
-
-[ValhallaMMO_1.21.4+.zip](https://github.com/user-attachments/files/21885745/ValhallaMMO_1.21.4%2B.zip) (06f146dbce0e500e5e2f25f610e41193771d9510)
+| 1.21.4+| https://github.com/user-attachments/files/22643432/ValhallaMMO_1.21.4%2B.zip | 9ad5df64c86f0d5f1636e8a2bb8922dba6055b27 | 19/08/2025 |
 
 
 
