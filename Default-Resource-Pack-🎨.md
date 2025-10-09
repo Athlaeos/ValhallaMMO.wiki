@@ -1,3 +1,4 @@
+## Resource pack downloads
 | Version | Resource Pack | Sha-1 | Last Updated (DD/MM/YYYY) |
 | --- | --- | --- | --- |
 | 1.19-1.21.1 | https://github.com/user-attachments/files/21862579/ValhallaMMO_1.21.2-.zip | 22d0d3d72ac3c2266ff95b1aff2526b288841155 | 19/08/2025 |
@@ -12,4 +13,10 @@ Of course, replace the placeholders with whatever resource pack you want from th
 resource-pack={resource pack link}<br>
 resource-pack-sha1={sha1}<br><br>
 
+## Geyser
+
 For a bedrock resource pack, refer to [this page](https://github.com/Athlaeos/ValhallaMMO/wiki/Geyser-Resource-Pack-%F0%9F%8E%A8)
+
+## ItemsAdder 
+
+ValhallaMMO's resource pack does not by default work with ItemsAdder. You can use [this patch](https://github.com/Shimamura-Tako/ValhallaMMO-ItemsadderFIX) to add ValhallaMMO's assets to IA. 
