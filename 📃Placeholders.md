@@ -21,6 +21,8 @@ Predefined hardcoded placeholders.
 - `%difficulty_regional_rounded%` Shows the calculated area difficulty, but rounded to a whole number
 - `%party_name%` Shows your current party name
 - `%party_description%` Shows your current party description
+- `%recipe_unlocked_<recipe>%` Returns true if the given recipe is craftable by the player, or false otherwise
+- `%perk_unlocked_<perk>%` Returns true if the given perk is unlocked by the player, or false otherwise
 
 ## Leaderboard Placeholders
 - `%leaderboard_<leaderboard>_<place>%` Shows the player entry in the given leaderboard, on the given place. For example `%leaderboard_smithing_3%` shows #3 in smithing. 
