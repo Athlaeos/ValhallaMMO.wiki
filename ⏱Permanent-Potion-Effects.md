@@ -34,10 +34,10 @@ A list of triggers are here:
 | on_bludgeoning_damage | Triggers when taking bludgeoning (morningstars and warhammers) damage |
 | on_other_damage | Triggers when taking some other damage (can be cramming, suffocation, or undefined damage) |
 | on_damaged | Triggers when taking damage of any kind |
-| on_attack_inflict_enemy | Triggers when you attack an enemy, and the enemy receives the effect |
-| on_attacked_inflict_enemy | Triggers when you're attacked, and the attacker receives the effect |
-| on_attack_inflict_self | Triggers when you attack an enemy, and you receive the effect |
-| on_attacked_inflict_self | Triggers when you're attacked, and you receive the effect |
+| on_attack_inflict_enemy[type] | Triggers when you attack an enemy, and the enemy receives the effect. [type] is optional, but can be replaced with whatever damage type you want to exclusively trigger this effect on. (example on_attack_inflict_enemyfire only triggers on fire damage) |
+| on_attacked_inflict_enemy[type] | Triggers when you're attacked, and the attacker receives the effect. [type] is optional, but can be replaced with whatever damage type you want to exclusively trigger this effect on. (example on_attacked_inflict_enemyfire only triggers on fire damage) |
+| on_attack_inflict_self[type] | Triggers when you attack an enemy, and you receive the effect. [type] is optional, but can be replaced with whatever damage type you want to exclusively trigger this effect on. (example on_attack_inflict_selffire only triggers on fire damage) |
+| on_attacked_inflict_self[type] | Triggers when you're attacked, and you receive the effect. [type] is optional, but can be replaced with whatever damage type you want to exclusively trigger this effect on. (example on_attacked_inflict_selffire only triggers on fire damage) |
 | while_walking | Triggers every 0.5 seconds while not sneaking or sprinting |
 | while_sprinting | Triggers every 0.5 seconds while sprinting |
 | while_sneaking | Triggers every 0.5 seconds while sneaking |
@@ -69,6 +69,57 @@ A list of triggers are here:
 | while_day_or_light_and_sheltered | Triggers every 0.5 seconds while you're sheltered in some light or during daytime |
 | while_in_water | Triggers every 0.5 seconds while you're in water |
 | while_not_in_water | Triggers every 0.5 seconds while you're not touching water |
+| on_health_reached_<percentage>_<healed/harmed/both> | Triggers when your health has passed the <percentage>, either from healing, taking damage, or both. on_health_reached_0.3_harmed for example triggers when you take damage from above 30% health to below 30% health |
+| while_health_threshold_<above/below>_<percentage> | Triggers while your health is above/below the <percentage>. while_health_threshold_0.3_above for example triggers while you have above 30% health |
+| while_moon_phase_<phase> | Triggers while the moon is at a certain phase |
+| on_eat_<foodclass> | Triggers when food of a certain food class has been eaten |
+| while_in_world_<world> | Triggers while in the given world |
+| while_not_in_world_<world> | Triggers while not in the given world |
+| while_mounted | Triggers while mounting an entity |
+| while_unmounted | Triggers while not mounting an entity |
+| while_flying | Triggers while flying/gliding |
+| while_not_flying | Triggers while not flying/gliding |
+| while_blocking | Triggers while blocking | 
+| while_not_blocking | Triggers while not blocking |
+| on_parry_inflict_enemy | Triggers onto the enemy whenever you parry their attack | 
+| on_parried_inflict_enemy | Triggers onto the enemy whenever they parry your attack |
+| on_parry_inflict_self | Triggers onto yourself whenever you parry an enemy attack | 
+| on_parried_inflict_self | Triggers onto yourself whenever they parry your attack |
+| on_crit_inflict_enemy | Triggers onto the enemy whenever you critical hit them | 
+| on_critted_inflict_enemy | I think you get it |
+| on_crit_inflict_self |  | 
+| on_critted_inflict_self |  |
+| on_bleed_inflict_enemy | Triggers onto the enemy whenever you inflict them with bleeding | 
+| on_bled_inflict_enemy |  |
+| on_bleed_inflict_self |  | 
+| on_bled_inflict_self |  |
+| on_bleed_inflict_enemy | Triggers onto the enemy whenever you inflict them with bleeding | 
+| on_bled_inflict_enemy | etc. |
+| on_bleed_inflict_self |  | 
+| on_bled_inflict_self |  |
+| on_stun_inflict_enemy | Triggers onto the enemy whenever you inflict them with a stun | 
+| on_stunned_inflict_enemy | etc. |
+| on_stun_inflict_self |  | 
+| on_stunned_inflict_self |  |
+| on_collect_exp | Triggers whenever you absorb an exp orb |
+| on_block_break_<blocks> | Triggers whenever you break one of the given blocks. Example on_block_break_GRASS_BLOCK/STONE/COBBLESTONE |
+| on_block_place_<blocks> | Triggers whenever you place one of the given blocks. Example on_block_break_GRASS_BLOCK/STONE/COBBLESTONE |
+| while_potion_affected_<any/all>_<effects> | Triggers while you're affected by one or all of the given effects. Can be custom effects. Example while_potion_affected_any/POISON/REGENERATION/NIGHT_VISION/CRIT_CHANCE |
+| while_potion_unaffected_<any/all>_<effects> | Triggers while you're NOT affected by one or all of the given effects. Can be custom effects. Example while_potion_affected_any/POISON/REGENERATION/NIGHT_VISION/CRIT_CHANCE |
+| on_potion_affected_<effects> | Triggers whenever you're inflicted by one of the given effects. Can be custom effects. Example on_potion_affected_POISON/REGENERATION/NIGHT_VISION/CRIT_CHANCE |
+| while_swimming | Triggers while swimming |
+| while_not_swimming | Triggers while not swimming |
+| while_touching_water | Triggers when you're in water or outside while it's raining |
+| while_not_touching_water | Triggers when you're not in water and not outside when it's raining |
+| on_kill_<entities> | Triggers whenever you kill any of the given entity types, or on every kill if undefined |
+| while_on_fire | Triggers while on fire |
+| while_not_on_fire | Triggers while not on fire |
+| while_raining | Triggers while outside during the rain | 
+| while_not_raining | Triggers while not outside during the rain |
+| while_on_blocks_<blocks> | Triggers while having one of the given blocks under you (example while_on_blocks_DIRT/MYCELIUM/STONE) |
+| while_not_on_blocks_<blocks> | Triggers while not having one of the given blocks under you |
+| while_in_biomes_<biomes> | Triggers while being in one of the given biomes (example while_in_biomes_BEACH/BADLANDS/DESERT) |
+| while_not_in_biomes_<biomes> | Triggers while not being in one of the given biomes |
 
 (Got any suggestions for additional triggers? Let me know!)
 
