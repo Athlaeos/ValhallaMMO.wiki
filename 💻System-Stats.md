@@ -236,3 +236,24 @@ System stats are ValhallaMMO's way of collecting stats from players and entities
 | `HEAVY_ARMOR_EXP_GAIN` | Scalar | `1.0` |  |
 | `LIGHT_WEAPONS_EXP_GAIN` | Scalar | `1.0` |  |
 | `HEAVY_WEAPONS_EXP_GAIN` | Scalar | `1.0` |  |
+|  |  |  |  |
+| **The following stats are exclusive to premium** |  |  |  |
+| `MARTIAL_ARTS_EXP_GAIN` | Scalar | `1.0` |  |
+|  |  |  |  |
+| `TRADING_DISCOUNT` | Scalar | `0.0` | A discount to custom merchant trades. 0.2 would be 20% off the price of the first item. |
+| `TRAINING_DISCOUNT` | Scalar | `0.0` | A discount to a merchant's training services |
+| `SERVICE_DISCOUNT` | Scalar | `0.0` | A discount to a merchant's service discounts, like upgrading |
+| `TRADING_LUCK` | Value | `0.0` | Trading luck, affects how many trades you can get given a merchant's level |
+| `TRADING_ORDER_MAX_COUNT_MULTIPLIER` | Scalar | `0.0` | A multiplier on the max amount of items you can order |
+| `TRADING_POS_REPUTATION_MULTIPLIER` | Scalar | `1.0` | The reputation multiplier used for positive reputation values (for example, using 2.0 means if you have a positive reputation with a villager it's twice as high, but if it's negative it still uses the 1x multiplier) |
+| `TRADING_NEG_REPUTATION_MULTIPLIER` | Scalar | `1.0` | The reputation multiplier used for negative reputation values |
+| `TRADING_POS_RENOWN_MULTIPLIER` | Scalar | `1.0` | The renown multiplier used for positive renown values |
+| `TRADING_NEG_RENOWN_MULTIPLIER` | Scalar | `1.0` | The renown multiplier used for negative renown values |
+| `TRADING_USES_MULTIPLIER` | Scalar | `1.0` | A multiplier on how many times a trade can be traded |
+| `TRADING_USES_BONUS` | Value | `0.0` | An additive bonus on how many times a trade can be traded |
+| `TRADING_DELIVERY_SPEED_MULTIPLIER` | Scalar | `1.0` | The delivery speed multiplier. Higher values means a faster delivery |
+| `TRADING_SKILL_MULTIPLIER` | Scalar | `1.0` | The villager skill multiplier used for their sold items. Higher values increases quality of items |
+| `TRADING_MERCHANT_EXPERIENCE_MULTIPLIER` | Scalar | `1.0` | The merchant exp multiplier. Higher values means the villager levels up faster |
+| `TRADING_GIFT_CHANCE` | Scalar | `0.0` | The chance to get a random gift when trading |
+| `TRADING_GIFT_COOLDOWN` | Value | `0` | The cooldown (in ticks) during which a villager will not gift again |
+| `TRADING_EXP_GAIN` | Scalar | `1.0` |  |
