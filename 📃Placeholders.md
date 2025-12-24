@@ -24,6 +24,9 @@ Predefined hardcoded placeholders.
 - `%recipe_unlocked_<recipe>%` Returns true if the given recipe is craftable by the player, or false otherwise
 - `%perk_unlocked_<perk>%` Returns true if the given perk is unlocked by the player, or false otherwise
 
+### Premium only
+- `%custom_effect_#%` Where # represents a number from 1 to 10. Displays one of up to 10 custom potion effects currently active on the player.
+
 ## Leaderboard Placeholders
 - `%leaderboard_<leaderboard>_<place>%` Shows the player entry in the given leaderboard, on the given place. For example `%leaderboard_smithing_3%` shows #3 in smithing. 
 - `%leaderboard_<leaderboard>_placement%` Shows the observer's leaderboard entry in the given leaderboard. 
