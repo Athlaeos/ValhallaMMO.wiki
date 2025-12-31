@@ -70,7 +70,7 @@ A list of triggers are here:
 | while_in_water | Triggers every 0.5 seconds while you're in water |
 | while_not_in_water | Triggers every 0.5 seconds while you're not touching water |
 | on_health_reached_<percentage>_<healed/harmed/both> | Triggers when your health has passed the <percentage>, either from healing, taking damage, or both. on_health_reached_0.3_harmed for example triggers when you take damage from above 30% health to below 30% health |
-| while_health_threshold_<above/below>_<percentage> | Triggers while your health is above/below the <percentage>. while_health_threshold_0.3_above for example triggers while you have above 30% health |
+| while_health_threshold_<above/below>_<percentage> | Triggers while your health is above/below the <percentage>. while_health_threshold_above_0.3 for example triggers while you have above 30% health |
 | while_moon_phase_<phase> | Triggers while the moon is at a certain phase |
 | on_eat_<foodclass> | Triggers when food of a certain food class has been eaten |
 | while_in_world_<world> | Triggers while in the given world |
