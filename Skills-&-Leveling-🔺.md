@@ -1,4 +1,4 @@
-ValhallaMMO features 14 skills natively you can level up.
+The free version of ValhallaMMO features 14 skills natively you can level up. The premium version has 16, having Trading and Material Arts as well. 
 Each skill has a skill tree, populated with perks you can unlock to gain specific bonuses. <br>
 
 ![image](https://user-images.githubusercontent.com/35800803/222188066-c8f26796-46c4-4dc2-8415-a342b83db394.png)
@@ -21,12 +21,74 @@ Leveling any skill other than Power gives you some power experience.
 
 **Special Notes**<br>
 Leveling up in Power is the only way to get **Skill Points**, which are needed to unlock perks. 
-((unless your server has implemented alternative methods to get skill points))
+The Power skill is an indicator of your total progress through the plugin. As such, it is unaffected by experience-gain boosting stats (besides the fact other skills are easier to level, therefore making Power easier to level, too)
 
 **Perks**<br>
 The Power skill mostly just offers generic stat improvements, such as Luck, Damage, Health Regeneration, etc.
 
 </details>
+
+***
+
+# Martial Arts 💪 (Premium only)
+**Description**<br>
+Martial Arts is effectively just unarmed combat. It allows you to still deal significant damage without a weapon. 
+
+**How to gain EXP**<br>
+Deal damage. You gain a set amount of EXP per point of damage you deal.  
+
+**Tips**<br>
+Martial arts suffers from the same chunk-based EXP nerf approach that all other combat skills have. That means, you *can't use mob farms to grind this skill effectively*. The method for it checks how many times you earn EXP in a single chunk. If it exceeds an amount, the EXP you earn from it is reduced to just 5%. Move to another chunk to start earning EXP again. This effect resets on a server restart.
+
+
+**Perks**<br>
+The perks in the Martial Arts skill tree usually grant stat increases that increase things like damage, stun chance, dodge chance, and so forth. <br>
+It also grants access to certain combat abilities such as Punch Holding, Uppercut, Dropkick, and Grappling/Disarming. <br>
+- Punch Holding effectively just means that if you treat your fists as a weapon with an attack delay, its damage will increase for waiting after each punch. You can just spam-punch, no problem, but being patient will reward you with more upfront damage.<br>
+- Uppercut allows you to punch enemies into the air!<br>
+- Dropkick allows you to launch enemies away from you if you punch them while they're in the air. If they hit a wall or another entity, they take additional damage (both entities if launched into another entity). <br>
+- Grappling/Disarming allows you to hold onto an entity, without damaging them, gradually slowing them down and weakening them. If the entity has been debuffed to the fullest, they may be disarmed. Mobs will drop their held item, while player weapons are rendered unusable for some time. <br><br>
+Martial arts is unique as a combat ability in that it also has some *utility abilities*, with non-combat benefits. <br>
+This is Meditation. With Meditation, the player can meditate at the top of a mountain (high y-level) and sit on a carpet. The player will be asked what they'd like to meditate on, to which the player can answer "peace", "combat", "bounty", "skill", and "nothing". <br>
+- "Peace" will grant the player 10 minutes of the "pacification" buff. This buff makes all enemies neutral towards the player. <br>
+- "Combat" grants the player 15 minutes of damage buffs. <br>
+- "Bounty" grants the player 15 minutes of additional block drops. <br>
+- "Skill" grants the player 15 minutes of increased Smithing, Alchemy, and Enchanting power. <br>
+- "Nothing" grants the player 15 minutes of increased skill experience and experience orbs. <br><br>
+Lastly, the Martial Arts skill also holds the "Nirvana" perk, which may only be unlocked at reaching level 100 in all skills. This action is permanent, and does not disappear when entering New Game+ in Martial Arts. Nirvana grants the player **flight**, and a New Game+ perk worth of stat boosts for *every skill*. You can effectively think of it as entering New Game+ on every skill (without resetting your levels). 
+
+***
+
+# Trading 💎 (Premium only)
+See [Villager Overhaul](https://github.com/Athlaeos/ValhallaMMO/wiki/Villager-Overhaul)<br><br><br>
+**Description**<br>
+Trading deals with your relations to Villagers, currently not including bartering with Piglins. The higher your level, the more you can get from your Villagers and the higher quality items they offer. Villagers have been overhauled and rebalanced with ValhallaMMO, requiring you to treat them nicer for them want to trade with you, but also having a *lot* more interesting items available to them, at more realistic prices. 
+
+**How to gain EXP**<br>
+Trade with Villagers. You get a set amount of EXP per emerald you spend, and a variable amount of EXP for selling items based on how rare that item is to sell. Technically, it is a bit more efficient to buy cheap items as 1-emerald cost items reward 200 EXP per trade, whereas each additional emerald spent rewards 100 EXP. <br>
+Villagers still gain experience themselves, though there's currently no implementation on seeing how much. You can still tell when they level up based on their pendant material. 
+
+**Special Notes**<br>
+By default, Villagers reset their trades every day and professions like Librarians can no longer sell every enchanted book from the start. Therefore, it is much less useful to repeatedly reset a Villager's trades until you get the specific trade you want.<br><br>
+Additionally, Villagers now experience "happiness", which is a numeric stat depending on their relationship to you and their surroundings. Villagers can reject trading with you if their surroundings aren't up to par.
+
+**Tips**<br>
+Create Villager settlements and farms to trade with them. Spend your emeralds as well. You gain additional EXP multipliers for trading with high-level Villagers, maxing out at 2x exp at Master (diamond pendant) level. You also get more experience the more discounted their trades are, getting 2x experience with 25% discount. <br>
+Likewise, you get less experience for trading with price increases.<br>
+You get discounts for 3 things: Reputation, Renown, and Happiness. 10% for maxing out each, up to 30%. <br>
+- Reputation is your relation to the specific villager. It increases with trading, and cured zombie villagers get an immediate high boost in reputation.<br>
+- Renown is your relation to the village as a whole (I use "village" loosely here, renown simply affects all villagers in a large radius). It increases by winning raids, maxing out Villager happiness, and again curing zombie villagers.<br>
+- For happiness, you can shift-right-click to check up on a Villager's happiness status. More info on happiness on the Villager Overhaul page.
+
+
+**Perks**<br>
+The perks in the Trading skill tree can grant stat increases that increase things like reputation gain, default discounts, trade selection count, and Villager skill (which affects equipment and enchantment strengths). <br>
+It also enables the Villagers to access other abilities, such as Ordering, Upgrading, and Training. <br>
+- Ordering allows the player to purchase any trade the Villager has available to them (that the player has unlocked), including trades that aren't immediately accessible in their trading interface. However, it will take time for this order to arrive. The more you order, the longer it takes to arrive. You also get additional discounts for ordering a lot of a single trade (bulk discount) <br>
+- Upgrading is a somewhat limited ability at the moment, only being accessible by a few Villagers and not having a lot of options to them. Mainly, it offers the ability to repair items by smithing-type Villagers, as well as giving Librarians the ability to enchant items for you. <br>
+- Training allows Villagers to train skills for you at a cost. You pay emeralds for the amount of experience you buy, and Villagers can at most train you to level 75 in their respective skill. <br><br>
+Villagers may also randomly give you gifts as you trade with them, giving you a random trade of theirs for free. <br>
+Lastly, and most excitedly, most Villagers have access to a *black market*. Being unlocked at level 100, it unlocks additional powerful trades for these villagers that often include unique items exclusive to villagers, such as the *Royal Diamond* equipment set or foods that grant powerful buffs. 
 
 ***
 
