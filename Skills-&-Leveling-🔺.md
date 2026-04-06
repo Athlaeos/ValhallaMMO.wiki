@@ -47,7 +47,8 @@ It also grants access to certain combat abilities such as Punch Holding, Uppercu
 - Punch Holding effectively just means that if you treat your fists as a weapon with an attack delay, its damage will increase for waiting after each punch. You can just spam-punch, no problem, but being patient will reward you with more upfront damage.<br>
 - Uppercut allows you to punch enemies into the air!<br>
 - Dropkick allows you to launch enemies away from you if you punch them while they're in the air. If they hit a wall or another entity, they take additional damage (both entities if launched into another entity). <br>
-- Grappling/Disarming allows you to hold onto an entity, without damaging them, gradually slowing them down and weakening them. If the entity has been debuffed to the fullest, they may be disarmed. Mobs will drop their held item, while player weapons are rendered unusable for some time. <br><br>
+- Grappling/Disarming allows you to hold onto an entity, without damaging them, gradually slowing them down and weakening them. If the entity has been debuffed to the fullest, they may be disarmed. Mobs will drop their held item, while player weapons are rendered unusable for some time. 
+
 Martial arts is unique as a combat ability in that it also has some *utility abilities*, with non-combat benefits. <br>
 This is Meditation. With Meditation, the player can meditate at the top of a mountain (high y-level) and sit on a carpet. The player will be asked what they'd like to meditate on, to which the player can answer "peace", "combat", "bounty", "skill", and "nothing". <br>
 - "Peace" will grant the player 10 minutes of the "pacification" buff. This buff makes all enemies neutral towards the player. <br>
@@ -86,7 +87,8 @@ The perks in the Trading skill tree can grant stat increases that increase thing
 It also enables the Villagers to access other abilities, such as Ordering, Upgrading, and Training. <br>
 - Ordering allows the player to purchase any trade the Villager has available to them (that the player has unlocked), including trades that aren't immediately accessible in their trading interface. However, it will take time for this order to arrive. The more you order, the longer it takes to arrive. You also get additional discounts for ordering a lot of a single trade (bulk discount) <br>
 - Upgrading is a somewhat limited ability at the moment, only being accessible by a few Villagers and not having a lot of options to them. Mainly, it offers the ability to repair items by smithing-type Villagers, as well as giving Librarians the ability to enchant items for you. <br>
-- Training allows Villagers to train skills for you at a cost. You pay emeralds for the amount of experience you buy, and Villagers can at most train you to level 75 in their respective skill. <br><br>
+- Training allows Villagers to train skills for you at a cost. You pay emeralds for the amount of experience you buy, and Villagers can at most train you to level 75 in their respective skill.
+
 Villagers may also randomly give you gifts as you trade with them, giving you a random trade of theirs for free. <br>
 Lastly, and most excitedly, most Villagers have access to a *black market*. Being unlocked at level 100, it unlocks additional powerful trades for these villagers that often include unique items exclusive to villagers, such as the *Royal Diamond* equipment set or foods that grant powerful buffs. 
 
