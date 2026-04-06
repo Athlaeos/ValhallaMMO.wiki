@@ -49,7 +49,7 @@ It also grants access to certain combat abilities such as Punch Holding, Uppercu
 - Dropkick allows you to launch enemies away from you if you punch them while they're in the air. If they hit a wall or another entity, they take additional damage (both entities if launched into another entity). <br>
 - Grappling/Disarming allows you to hold onto an entity, without damaging them, gradually slowing them down and weakening them. If the entity has been debuffed to the fullest, they may be disarmed. Mobs will drop their held item, while player weapons are rendered unusable for some time. 
 
-Martial arts is unique as a combat ability in that it also has some *utility abilities*, with non-combat benefits. <br>
+Martial arts is unique as a combat skill in that it also has some *utility abilities*, with non-combat benefits. <br>
 This is Meditation. With Meditation, the player can meditate at the top of a mountain (high y-level) and sit on a carpet. The player will be asked what they'd like to meditate on, to which the player can answer "peace", "combat", "bounty", "skill", and "nothing". <br>
 - "Peace" will grant the player 10 minutes of the "pacification" buff. This buff makes all enemies neutral towards the player. <br>
 - "Combat" grants the player 15 minutes of damage buffs. <br>
