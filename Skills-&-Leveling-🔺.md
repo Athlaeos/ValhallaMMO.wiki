@@ -55,7 +55,8 @@ This is Meditation. With Meditation, the player can meditate at the top of a mou
 - "Combat" grants the player 15 minutes of damage buffs. <br>
 - "Bounty" grants the player 15 minutes of additional block drops. <br>
 - "Skill" grants the player 15 minutes of increased Smithing, Alchemy, and Enchanting power. <br>
-- "Nothing" grants the player 15 minutes of increased skill experience and experience orbs. <br><br>
+- "Nothing" grants the player 15 minutes of increased skill experience and experience orbs. 
+
 Lastly, the Martial Arts skill also holds the "Nirvana" perk, which may only be unlocked at reaching level 100 in all skills. This action is permanent, and does not disappear when entering New Game+ in Martial Arts. Nirvana grants the player **flight**, and a New Game+ perk worth of stat boosts for *every skill*. You can effectively think of it as entering New Game+ on every skill (without resetting your levels). 
 
 ***
