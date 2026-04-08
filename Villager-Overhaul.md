@@ -5,7 +5,7 @@ Villagers were given an overhaul with ValhallaMMO! Designed to require the playe
 ### Armorer
 **NOVICE**:
 - Sell Coal
-- Buy Tier 1 Leather-Chainmail Armor (Helmet, Chestplate, Leggings, Boots) (Leather upgrades to Chainmail at sufficient quality)
+- Buy Tier 1 Leather-Chainmail Armor (Helmet, Chestplate, Leggings, Boots) (Leather upgrades to Chainmail at sufficient quality)<br>
 **APPRENTICE**:
 - Sell Iron
 - Buy Bell
