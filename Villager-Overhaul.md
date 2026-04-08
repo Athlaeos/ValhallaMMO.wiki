@@ -5,17 +5,21 @@ Villagers were given an overhaul with ValhallaMMO! Designed to require the playe
 ### Armorer
 **NOVICE**:
 - Sell Coal
-- Buy Tier 1 Leather-Chainmail Armor (Helmet, Chestplate, Leggings, Boots) (Leather upgrades to Chainmail at sufficient quality)<br>
+- Buy Tier 1 Leather-Chainmail Armor (Helmet, Chestplate, Leggings, Boots) (Leather upgrades to Chainmail at sufficient quality)
+
 **APPRENTICE**:
 - Sell Iron
 - Buy Bell
 - Buy Tier 2 Leather-Chainmail Armor (Helmet, Chestplate, Leggings, Boots) (Leather upgrades to Chainmail at sufficient quality)
+
 **JOURNEYMAN**:
 - Sell Lava Bucket
 - Buy Enchanted Iron Armor (Helmet, Chestplate, Leggings, Boots)
+
 **EXPERT**:
 - Sell Diamond
 - Buy Enchanted Diamond Armor (Helmet, Chestplate, Leggings, Boots)
+
 **MASTER**:
 - Buy Netherite Scrap
 - (Black Market) Buy Royal Diamond Armor (Helmet, Chestplate, Leggings, Boots)
