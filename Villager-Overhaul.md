@@ -24,6 +24,8 @@ Villagers were given an overhaul with ValhallaMMO! Designed to require the playe
 - Buy Netherite Scrap
 - (Black Market) Buy Royal Diamond Armor (Helmet, Chestplate, Leggings, Boots)
 
+---
+
 ### Toolsmith
 **NOVICE**:
 - Sell Coal
@@ -31,6 +33,7 @@ Villagers were given an overhaul with ValhallaMMO! Designed to require the playe
 - Buy Tier 1 Stone-Iron Shovel (Stone upgrades to Iron at sufficient quality)
 - Buy Tier 1 Stone-Iron Pickaxe (Stone upgrades to Iron at sufficient quality)
 - Buy Tier 1 Stone-Iron Hoe (Stone upgrades to Iron at sufficient quality)
+
 **APPRENTICE**:
 - Sell Iron
 - Buy Bell
@@ -38,18 +41,21 @@ Villagers were given an overhaul with ValhallaMMO! Designed to require the playe
 - Buy Tier 2 Stone-Iron Shovel (Stone upgrades to Iron at sufficient quality)
 - Buy Tier 2 Stone-Iron Pickaxe (Stone upgrades to Iron at sufficient quality)
 - Buy Tier 2 Stone-Iron Hoe (Stone upgrades to Iron at sufficient quality)
+
 **JOURNEYMAN**:
 - Sell Flint
 - Buy Enchanted Iron Axe
 - Buy Enchanted Iron Shovel
 - Buy Enchanted Iron Pickaxe
 - Buy Enchanted Iron Hoe
+
 **EXPERT**:
 - Sell Diamond
 - Buy Enchanted Diamond Axe
 - Buy Enchanted Diamond Shovel
 - Buy Enchanted Diamond Pickaxe
 - Buy Enchanted Diamond Hoe
+
 **MASTER**:
 - Buy Netherite Scrap
 - (Black Market) Buy Royal Diamond Axe
