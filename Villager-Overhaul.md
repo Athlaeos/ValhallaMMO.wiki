@@ -1,5 +1,262 @@
 Villagers were given an overhaul with ValhallaMMO! Designed to require the player to take better care of their Villager populations and being less exploitable. 
 
+## Trades
+
+### Armorer
+**NOVICE**:
+- Sell Coal
+- Buy Tier 1 Leather-Chainmail Armor (Helmet, Chestplate, Leggings, Boots) (Leather upgrades to Chainmail at sufficient quality)
+**APPRENTICE**:
+- Sell Iron
+- Buy Bell
+- Buy Tier 2 Leather-Chainmail Armor (Helmet, Chestplate, Leggings, Boots) (Leather upgrades to Chainmail at sufficient quality)
+**JOURNEYMAN**:
+- Sell Lava Bucket
+- Buy Enchanted Iron Armor (Helmet, Chestplate, Leggings, Boots)
+**EXPERT**:
+- Sell Diamond
+- Buy Enchanted Diamond Armor (Helmet, Chestplate, Leggings, Boots)
+**MASTER**:
+- Buy Netherite Scrap
+- (Black Market) Buy Royal Diamond Armor (Helmet, Chestplate, Leggings, Boots)
+
+### Toolsmith
+**NOVICE**:
+- Sell Coal
+- Buy Tier 1 Stone-Iron Axe (Stone upgrades to Iron at sufficient quality)
+- Buy Tier 1 Stone-Iron Shovel (Stone upgrades to Iron at sufficient quality)
+- Buy Tier 1 Stone-Iron Pickaxe (Stone upgrades to Iron at sufficient quality)
+- Buy Tier 1 Stone-Iron Hoe (Stone upgrades to Iron at sufficient quality)
+**APPRENTICE**:
+- Sell Iron
+- Buy Bell
+- Buy Tier 2 Stone-Iron Axe (Stone upgrades to Iron at sufficient quality)
+- Buy Tier 2 Stone-Iron Shovel (Stone upgrades to Iron at sufficient quality)
+- Buy Tier 2 Stone-Iron Pickaxe (Stone upgrades to Iron at sufficient quality)
+- Buy Tier 2 Stone-Iron Hoe (Stone upgrades to Iron at sufficient quality)
+**JOURNEYMAN**:
+- Sell Flint
+- Buy Enchanted Iron Axe
+- Buy Enchanted Iron Shovel
+- Buy Enchanted Iron Pickaxe
+- Buy Enchanted Iron Hoe
+**EXPERT**:
+- Sell Diamond
+- Buy Enchanted Diamond Axe
+- Buy Enchanted Diamond Shovel
+- Buy Enchanted Diamond Pickaxe
+- Buy Enchanted Diamond Hoe
+**MASTER**:
+- Buy Netherite Scrap
+- (Black Market) Buy Royal Diamond Axe
+- (Black Market) Buy Royal Diamond Shovel
+- (Black Market) Buy Royal Diamond Pickaxe
+- (Black Market) Buy Royal Diamond Hoe
+
+### Weaponsmith
+**NOVICE**:
+- Sell Coal
+- Buy Stone-Iron Weapon (Sword, Morningstar, Rapier, Dagger, Spear, Warhammer, Greataxe, Axe, Knuckles) (Stone upgrades to Iron at sufficient quality)
+**APPRENTICE**:
+- Sell Iron
+- Buy Bell
+- Buy Stone-Iron Weapon (Sword, Morningstar, Rapier, Dagger, Spear, Warhammer, Greataxe, Axe, Knuckles) (Stone upgrades to Iron at sufficient quality)
+**JOURNEYMAN**:
+- Sell Flint
+- Buy Iron Weapon (Sword, Morningstar, Rapier, Dagger, Spear, Warhammer, Greataxe, Axe, Knuckles)
+**EXPERT**:
+- Sell Diamond
+- Buy Diamond Weapon (Sword, Morningstar, Rapier, Dagger, Spear, Warhammer, Greataxe, Axe, Knuckles)
+**MASTER**:
+- Buy Netherite Scrap
+- (Black Market) Buy Royal Diamond Weapon (Sword, Morningstar, Rapier, Dagger, Spear, Warhammer, Greataxe, Axe, Knuckles)
+
+### Farmer
+**NOVICE**:
+- Buy Bread
+- Sell Wheat
+- Sell Potatoes
+- Sell Carrots
+- Sell Beetroots
+**APPRENTICE**:
+- Sell Pumpkin
+- Buy Pumpkin Pie
+- Buy Apples
+- Buy Cake
+- Buy Mushroom Stew
+**JOURNEYMAN**:
+- Sell Melons
+- Buy Cookies
+- Buy Regeneration Mushroom Stew
+- Buy Night Vision Glow Berries
+- Buy Health Boost Beetroot Soup
+**EXPERT**:
+- Buy Apple Pie
+- Buy random Suspicious Stew
+**MASTER**:
+- Buy Golden Apple
+- Buy Enchanted Golden Apple
+- (Black Market) Buy Golden Apple Pie
+- (Black Market) Buy Lembas Bread
+- (Black Market) Buy Churro
+
+### Fletcher
+**NOVICE**:
+- Sell Sticks
+- Buy Flint Arrows
+- Buy Feathers
+- Buy Flint
+- Buy String
+**APPRENTICE**:
+- Sell Flint
+- Sell String
+- Buy Copper Arrows
+- Buy Tier 1 Bow
+- Buy Tier 1 Crossbow
+**JOURNEYMAN**:
+- Sell Feathers
+- Sell Tripwire Hooks
+- Buy Golden Arrows
+- Buy Tier 2 Bow
+- Buy Tier 2 Crossbow
+**EXPERT**:
+- Sell Targets
+- Buy Iron Arrows
+- Buy Tier 3 Bow
+- Buy Tier 3 Crossbow
+- Buy Poison Arrows
+- Buy Harming Arrows
+- Buy Healing Arrows
+- Buy Weakness Arrows
+- Buy Slowness Arrows
+- Buy Antiheal Arrows
+**MASTER**:
+- Buy Ender Arrows
+- (Black Market) Buy Royal Bow
+- (Black Market) Buy Royal Crossbow
+- (Black Market) Buy Incendiary Arrows
+- (Black Market) Buy Explosive Arrows
+- (Black Market) Buy Unholy Arrows
+
+### Leatherworker
+**NOVICE**:
+- Sell Leather
+- Buy Tier 1 Leather Armor (Helmet, Chestplate, Leggings, Boots)
+**APPRENTICE**:
+- Sell Flint
+- Buy Tier 2 Leather Armor (Helmet, Chestplate, Leggings, Boots)
+**JOURNEYMAN**:
+- Sell Rabbit Hide
+- Buy Saddle
+- Buy Leather Horse Armor
+- Buy Iron Horse Armor
+- Buy Golden Horse Armor
+**EXPERT**:
+- Sell Turtle Scute
+- Buy Bundle
+- Buy Turtle Armor (Helmet, Chestplate, Leggings, Boots)
+**MASTER**:
+- Buy Diamond Horse Armor
+- (Black Market) Buy Assassin Armor (Helmet, Chestplate, Leggings, Boots)
+
+### Butcher
+**NOVICE**:
+- Sell Raw Rabbit
+- Sell Raw Chicken
+- Sell Raw Pork
+- Buy Rabbit Stew
+**APPRENTICE**:
+- Sell Coal
+- Buy Cooked Chicken
+- Buy Cooked Pork
+- Buy Cooked Beef
+**JOURNEYMAN**:
+- Sell Raw Mutton
+- Sell Raw Beef
+- Buy Cleaver
+**EXPERT**:
+- Sell Dried Kelp Block
+- Buy Luxurious Stew
+- Buy Tender Steak
+- Buy Stuffed Hen
+- Buy Glazed Ribs
+**MASTER**:
+- Sell Sweet Berries
+- (Black Market) Buy Battle Burrito
+- (Black Market) Buy Aegis Stroganoff
+- (Black Market) Buy Wagyu Steak
+- (Black Market) Buy Titanic Goulash
+
+### Cleric
+**NOVICE**:
+- Sell Rotten Flesh
+- Buy Redstone Dust
+- Buy Brewing Stand
+- Buy Nether Wart
+- Buy Blaze Powder
+- Buy Glass Bottles
+**APPRENTICE**:
+- Sell Gold Ingots
+- Sell Spider Eyes
+- Buy Lapis Lazuli
+- Buy Fermented Spider Eye
+**JOURNEYMAN**:
+- Sell Rabbit Feet
+- Buy Glowstone dust
+- Buy Glistering Melon Slice
+- Buy Golden Carrot
+**EXPERT**:
+- Sell Glass Bottles
+- Sell Turtle Scute
+- Buy Ender Pearl
+- Buy Ghast Tear
+- Buy Pollen Stalks (Used in Immunity Potions)
+**MASTER**:
+- Sell Nether Wart
+- Buy Experience Bottle
+- (Black Market) Buy Bustling Fungus (Used in Healing Increase Potions)
+- (Black Market) Buy Steelblossom (Used in Smithing Potions)
+- (Black Market) Buy Shimmerleaf (Used in Enchanting Potions)
+- (Black Market) Buy Noxious Spores (Used in Vulnerability Potions)
+- (Black Market) Buy Knightreed (Used in Armor Potions)
+- (Black Market) Buy Tutor Lotus (Used in Experience Boost Potions)
+
+### Mason
+**NOVICE**:
+- Sell Clay Balls
+- Buy Stone
+- Buy Cobblestone/Mossy Cobblestone
+- Buy Mossy Stone Bricks
+- Buy Bricks
+- Buy Mud
+**APPRENTICE**:
+- Sell Stone
+- Buy Cobbled Deepslate
+- Buy Terracotta (Random Color)
+- Buy Andesite/Granite/Diorite
+- Buy Sandstone
+- Buy Tuff
+**JOURNEYMAN**:
+- Sell Andesite/Granite/Diorite
+- Buy Basalt/Calcite/Dripstone/Blackstone/Red Sandstone
+- Buy Glass
+- Buy Nether Bricks
+**EXPERT**:
+- Sell Nether Quartz
+- Buy Quartz Block
+- Buy Tinted Glass
+- Buy Prismarine/Prismarine Bricks/Dark Prismarine/Prismarine Lanterns
+- Buy Glowstone Block
+- Buy Amethyst Block
+**MASTER**:
+- Buy End Stone
+- Buy Purpur
+- Buy Obsidian
+- (Black Market) Buy Light Block
+- (Black Market) Buy Reinforced Obsidian
+
+## Mechanics
+
 ### Happiness
 Firstly, Villagers now have a "Happiness" stat, which is a numeric value dependent on their relationship to the interacting player and their environment. If they're happy, they give you discounts. If they're unhappy, they don't wanna trade with you at all! <br>
 They get happiness from varying sources:<br>
