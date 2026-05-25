@@ -94,42 +94,49 @@ Most of these custom alchemical ingredients are offered by **Master** level **Cl
 Below is the list of custom potions that can be brewed in ValhallaMMO, including their raw ingredients, base potions, and mechanical gameplay effects.
 
 ### **Potion of Learning** (Skill EXP Boost)
+Premium Only
 *   **Effect**: Amplifies all experience gained in ValhallaMMO skills (such as Farming, Mining, Woodcutting, Smithing, etc.).
 *   **Ingredient**: **Lotus** (`material-tutor-lotus`)
 *   **Base Potion**: Awkward Potion
 *   **Notes**: Can be extended (redstone dust) and empowered (glowstone dust). Amplifier and duration increases with quality.
 
 ### **Enchanting Quality Potion**
+Premium Only
 *   **Effect**: Temporarily boosts your enchanting prowess, allowing you to enchant gear with higher base quality ratings and operate anvils more effectively.
 *   **Ingredient**: **Shimmerleaf** (`material-shimmerleaf`)
 *   **Base Potion**: Awkward Potion
 *   **Notes**: Can be extended (redstone dust) and empowered (glowstone dust). Amplifier and duration increases with quality.
 
 ### **Smithing Quality Potion**
+Premium Only
 *   **Effect**: Temporarily boosts your crafting prowess, allowing you to craft items with higher base quality ratings, increasing their stats.
 *   **Ingredient**: **Tinblossom** (`material-steelblossom`)
 *   **Base Potion**: Awkward Potion
 *   **Notes**: Can be extended (redstone dust) and empowered (glowstone dust). Amplifier and duration increases with quality.
 
 ### **Healing Increase Potion**
+Premium Only
 *   **Effect**: Boosts all healing received from any source, including natural regeneration, food, and other potions.
 *   **Ingredient**: **Bustling Fungus** (`material-bustling-fungus`)
 *   **Base Potion**: Awkward Potion
 *   **Notes**: Can be extended (redstone dust) and empowered (glowstone dust). Amplifier and duration increases with quality.
 
 ### **Armor Protection Potion**
+Premium Only
 *   **Effect**: Directly increases your armor value.
 *   **Ingredient**: **Knightsreed** (`material-knightsreed`)
 *   **Base Potion**: Awkward Potion
 *   **Notes**: Can be extended (redstone dust) and empowered (glowstone dust). Amplifier and duration increases with quality.
 
 ### **Potion of Vulnerability**
+Premium Only
 *   **Effect**: A powerful poison used to make entities take significantly more damage.
 *   **Ingredient**: **Spores** (`material-noxious-spores`)
 *   **Base Potion**: Awkward Potion
 *   **Notes**: Can be extended (redstone dust) and empowered (glowstone dust). Amplifier and duration increases with quality.
 
 ### **Potion of Divine Protection** (Immunity Potion)
+Premium Only
 *   **Effect**: Increases the damage-immune time frame after an entity takes damage. Normally, entities gain 10 immunity frames, which is equal to 0.5 seconds.
 *   **Ingredient**: **Saffron** (`material-pollen-stalks`)
 *   **Base Potion**: Awkward Potion
