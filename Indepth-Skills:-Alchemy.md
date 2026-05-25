@@ -21,13 +21,13 @@ Duration and amplifier ranges will always be from 0-300 quality.
 | Turtle Master 🐢 | Slw `IV 0:30-0:40`<br>Rst `III 0:30-0:40` | Slw `IV 1:00-1:20`<br>Rst `III 1:00-1:20` | Slw `VI 0:20-0:30`<br>Rst `IV 0:20-0:30` |  |
 | Healing ❤ | `I-II` | N/A | `II-III` |  |
 | Harming 💜 | `I-II` | N/A | `II-III` |  |
-| Learning 📖 | `+10-20% 1:30-4:00` | `+10-20% 3:00-12:00` | `+20-40% 0:45-2:00 | Premium Only<br>Brewed with Tutor Lotus into Awkward Potion |
-| Enchanting 🎇 | `+10-20 1:30-4:00` | `+10-20 3:00-12:00` | `+20-40 0:45-2:00 | Premium Only<br>Brewed with Shimmerleaf into Awkward Potion |
-| Smithing ⚒ | `+10-20 1:30-4:00` | `+10-20 3:00-12:00` | `+20-40 0:45-2:00 | Premium Only<br>Brewed with Tinblossom into Awkward Potion |
-| Healing Increase 💉 | `+20-40% 1:30-4:00` | `+20-40% 3:00-12:00` | `+60-100% 0:45-2:00 | Premium Only<br>Brewed with Bustling Fungus into Awkward Potion |
-| Armor 🛡 | `+2-6 1:30-4:00` | `+2-6 3:00-12:00` | `+5-15 0:45-2:00 | Premium Only<br>Brewed with Knightreed into Awkward Potion |
-| Vulnerability 💀 | `+10-20% 1:30-4:00` | `+10-20% 3:00-12:00` | `+20-50% 0:45-2:00 | Premium Only<br>Brewed with Noxious Spores into Awkward Potion |
-| Immunity ⌚ | `+1-4 1:30-4:00` | `+1-4 3:00-12:00` | `+3-10 0:45-2:00 | Premium Only<br>Brewed with Saffron into Awkward Potion |
+| Learning 📖 | `+10-20% 1:30-4:00` | `+10-20% 3:00-12:00` | `+20-40% 0:45-2:00` | Premium Only<br>Brewed with Tutor Lotus into Awkward Potion |
+| Enchanting 🎇 | `+10-20 1:30-4:00` | `+10-20 3:00-12:00` | `+20-40 0:45-2:00` | Premium Only<br>Brewed with Shimmerleaf into Awkward Potion |
+| Smithing ⚒ | `+10-20 1:30-4:00` | `+10-20 3:00-12:00` | `+20-40 0:45-2:00` | Premium Only<br>Brewed with Tinblossom into Awkward Potion |
+| Healing Increase 💉 | `+20-40% 1:30-4:00` | `+20-40% 3:00-12:00` | `+60-100% 0:45-2:00` | Premium Only<br>Brewed with Bustling Fungus into Awkward Potion |
+| Armor 🛡 | `+2-6 1:30-4:00` | `+2-6 3:00-12:00` | `+5-15 0:45-2:00` | Premium Only<br>Brewed with Knightreed into Awkward Potion |
+| Vulnerability 💀 | `+10-20% 1:30-4:00` | `+10-20% 3:00-12:00` | `+20-50% 0:45-2:00` | Premium Only<br>Brewed with Noxious Spores into Awkward Potion |
+| Immunity ⌚ | `+1-4 1:30-4:00` | `+1-4 3:00-12:00` | `+3-10 0:45-2:00` | Premium Only<br>Brewed with Saffron into Awkward Potion |
 
 ## How to gain Alchemy quality
 
