@@ -132,8 +132,7 @@ You also get higher experience for higher levels. For example, getting Sharpness
 Lastly, you get experience for each EXP orb you spent. 
 
 **Special Notes**<br>
-❗ Enchanting experience is reduced greatly if you kill a lot of hyper-farmable mobs, such as Endermen, Guardians, Zombified Piglins. <br>
-I am aware there are other farms that avoid this debuff, I haven't implemented a better fix for it yet. 
+❗ Enchanting experience is reduced greatly if you kill a lot of mobs in the same area! Such as Endermen, Guardians, Zombified Piglins. But EVERY mob is affected by this!. <br>
 
 **Tips**<br>
 Even level 30 enchantments will have their strength greatly reduced, and so it is not recommended to level enchanting with 3rd level enchantments in the early game.<br> 
