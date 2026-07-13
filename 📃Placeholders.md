@@ -21,6 +21,21 @@ Predefined hardcoded placeholders.
 - `%difficulty_regional_rounded%` Shows the calculated area difficulty, but rounded to a whole number
 - `%party_name%` Shows your current party name
 - `%party_description%` Shows your current party description
+- `%party_current_exp%` Shows the amount of exp the party has towards the next level
+- `%party_exp_next_level%` Shows the exp required to reach the next level
+- `%party_exp_sharing_enabled%` Yes if exp sharing is enabled
+- `%party_item_sharing_enabled%` Yes if item sharing is enabled
+- `%party_leader%` The name of the party leader within the player's party
+- `%party_level_numeric%` The level of the party (in arabic numerals)
+- `%party_level_name%` The level of the party (its name)
+- `%party_level_roman%` The level of the party (in roman numerals)
+- `%party_member_capacity%` The max amount of players the party can have
+- `%party_member_count%` The current amount of players the party has
+- `%party_members%` The names of everyone in the party, separated by commas
+- `%party_members_nearby%` The names of every party member within the "stronger together" buff radius
+- `%party_members_online%` The names of every party member currently online
+- `%party_open%` Yes if the party is open to the public
+- `%party_rank%` The name of the rank of the player within their party
 - `%recipe_unlocked_<recipe>%` Returns true if the given recipe is craftable by the player, or false otherwise
 - `%perk_unlocked_<perk>%` Returns true if the given perk is unlocked by the player, or false otherwise
 
